@@ -1,0 +1,8 @@
+{
+ "bot": "DV-014",
+ "model": "sonnet-5.5",
+ "asof": 1796075089,
+ "snapshot_ts": 1796073368,
+ "views": [],
+ "note": "Dropped the BTC Deribit/Hyperliquid carry pair: I could not open any source (Deribit ticker fetch was blocked), so the views had no citable URL. Staying flat."
+}

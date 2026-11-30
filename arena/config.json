@@ -51,7 +51,7 @@
   },
   "fees": {
     "_asof": "2026-11-30",
-    "_sources": "Kalshi fee schedule (taker 0.07, maker 0.0175 on designated series; per-series fee type and multiplier read from GET /series). Polymarket: each market's own feeSchedule from the Gamma API (live on 2026-11-30: rate 0.01 on economics, politics and crypto markets, 0.05 on sports, tech and election markets, none on geopolitics); by_category below is only a conservative fallback for a market that carries no schedule. Hyperliquid and Deribit base-tier schedules. Verify monthly.",
+    "_sources": "Kalshi fee schedule (taker 0.07, maker 0.0175 on designated series; per-series fee type and multiplier read from GET /series). Polymarket: each market's own feeSchedule from the Gamma API (live on 2026-11-30: rate 0.01 on economics, politics and crypto markets, 0.05 on sports, tech and election markets, none on geopolitics); by_category below is only a conservative fallback for a market that carries no schedule. Hyperliquid base tier (perps taker 0.045%, maker 0.015%; https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees, read 2026-11-30, unchanged). Deribit Standard tier (perpetuals and futures maker 1.5 bps, taker 3.5 bps; options 3 bps of underlying capped at 12.5% of premium; https://support.deribit.com/hc/en-us/articles/25944746248989, read 2026-11-30: perp fees changed from taker 0.05% / maker 0%). Not modelled: Deribit's 0.015% delivery fee on non-daily options at expiry. Verify monthly.",
     "kalshi": {
       "taker": 0.07,
       "maker": 0.0175
@@ -78,8 +78,8 @@
       "maker": 0.00015
     },
     "drb": {
-      "perp_taker": 0.0005,
-      "perp_maker": 0.0,
+      "perp_taker": 0.00035,
+      "perp_maker": 0.00015,
       "option_rate": 0.0003,
       "option_cap_frac": 0.125
     }

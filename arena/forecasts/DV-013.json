@@ -1,0 +1,49 @@
+{
+ "bot": "DV-013",
+ "model": "opus-5.5",
+ "asof": 1796075089,
+ "snapshot_ts": 1796073368,
+ "views": [
+  {
+   "id": "DRB:BTC-PERPETUAL",
+   "why": "Long leg of a market-neutral BTC pair across venues, equal and opposite to the HL:BTC short. Deribit sets funding from mark against index, and a negative rate means shorts pay longs. Mark 58611 is about 0.05% below the 58641 index, which matches the -0.077%/day on the sheet, so this long collects funding. Horizon 1-3 days: we collect funding on both legs (about 0.1%/day combined) while the two venue marks converge on the shared index. Wrong if the Deribit premium turns positive or the spread bet",
+   "src": [
+    "https://support.deribit.com/hc/en-us/articles/31424939178397-Funding-Specifications"
+   ],
+   "expires": 1796118289,
+   "w": 0.3,
+   "stop": 0.12
+  },
+  {
+   "id": "HL:BTC",
+   "why": "Short leg of the BTC venue pair. On HL, positive funding means longs pay shorts, paid hourly from the premium to the oracle. Mark 58709 is about 0.12% above the 58641 index, the richer venue, and funding is +0.030%/day, so the short collects it. This leg also offsets the market move. No dated 2026 macro catalyst could be confirmed this shift, so I take no net direction. Wrong if HL funding turns negative or the HL premium widens.",
+   "src": [
+    "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding"
+   ],
+   "expires": 1796118289,
+   "w": -0.3,
+   "stop": 0.12
+  },
+  {
+   "id": "DRB:ETH-PERPETUAL",
+   "why": "Long leg of the ETH venue pair. The Deribit mark (1636.94) sits on the index (1636.9), inside the \u00b10.025% damper, so funding is 0 and this leg costs nothing to carry. Horizon 1-3 days. Wrong if the Deribit ETH premium turns rich or the gap to HL widens.",
+   "src": [
+    "https://support.deribit.com/hc/en-us/articles/31424939178397-Funding-Specifications"
+   ],
+   "expires": 1796118289,
+   "w": 0.15,
+   "stop": 0.12
+  },
+  {
+   "id": "HL:ETH",
+   "why": "Short leg of the ETH venue pair. The HL mark (1638.7) is about 0.11% above the index, and funding is +0.030%/day, which longs pay to shorts, so this short collects it and offsets ETH beta. It is sized at half the BTC pair because ETH implied vol is higher (61-66%). Wrong if HL funding turns negative.",
+   "src": [
+    "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding"
+   ],
+   "expires": 1796118289,
+   "w": -0.15,
+   "stop": 0.12
+  }
+ ],
+ "note": "Resubmitted with sources. These are market-neutral funding and basis pairs (long Deribit, short HL on BTC and ETH), net exposure near zero, gross 0.9. The prices and funding rates come from the sheet; the two cited pages are the venues' own funding docs, which confirm the sign conventions. Web searc"
+}
