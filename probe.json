@@ -1,0 +1,263 @@
+{
+ "ts": 1796073041,
+ "iso": "2026-11-30T21:10:41Z",
+ "calls": [
+  {
+   "name": "kalshi markets",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?limit=3&mve_filter=exclude&min_close_ts=1796073041&max_close_ts=1796677841",
+   "method": "GET",
+   "ok": true,
+   "shape": {
+    "cursor": "\"CgYI0Lzc2AYSHUtYTkNBQUZUT1RBTC0yNkRFQzA1VEVYVUdBLTY0\"",
+    "markets": [
+     "{...}",
+     "... 3 items"
+    ]
+   },
+   "ms": 48
+  },
+  {
+   "name": "kalshi markets (alt host)",
+   "url": "https://external-api.kalshi.com/trade-api/v2/markets?limit=2&status=open",
+   "method": "GET",
+   "ok": true,
+   "shape": {
+    "cursor": "\"CgwIz8y32AYQsN_mnwISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNllLM1NRSFpYMkRRTjQzVUktNFJOM1pTQkZF\"",
+    "markets": [
+     "{...}",
+     "... 2 items"
+    ]
+   },
+   "ms": 128
+  },
+  {
+   "name": "kalshi series list",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/series?category=Crypto",
+   "method": "GET",
+   "ok": true,
+   "shape": {
+    "series": [
+     "{...}",
+     "... 306 items"
+    ]
+   },
+   "ms": 22
+  },
+  {
+   "name": "kalshi perps",
+   "url": "https://external-api.kalshi.com/trade-api/v2/margin/markets?status=active",
+   "method": "GET",
+   "ok": true,
+   "shape": {
+    "markets": [
+     "{...}",
+     "... 134 items"
+    ]
+   },
+   "ms": 97
+  },
+  {
+   "name": "polymarket gamma markets",
+   "url": "https://gamma-api.polymarket.com/markets?closed=false&limit=2&order=volume24hr&ascending=false&include_tag=true",
+   "method": "GET",
+   "ok": true,
+   "shape": [
+    {
+     "id": "\"3215008\"",
+     "question": "\"Will the Fed increase interest rates by 25 bps after the December 2026 meeting?\"",
+     "conditionId": "\"0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8\"",
+     "slug": "\"will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-2026072923...",
+     "resolutionSource": "\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\"",
+     "endDate": "\"2026-12-09T23:59:00Z\"",
+     "liquidity": "\"1081926.85101\"",
+     "startDate": "\"2026-07-30T00:55:13.207782Z\"",
+     "image": "\"https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWu...",
+     "icon": "\"https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWu...",
+     "description": "\"The FED interest rates are defined in this market by the upper bound of the target federa...",
+     "outcomes": "\"[\\\"Yes\\\", \\\"No\\\"]\"",
+     "outcomePrices": "\"[\\\"0.955\\\", \\\"0.045\\\"]\"",
+     "volume": "\"16310772.344726\"",
+     "active": "true",
+     "closed": "false",
+     "createdAt": "\"2026-07-30T00:36:57.524595Z\"",
+     "updatedAt": "\"2026-11-30T21:08:59.307267Z\"",
+     "new": "false",
+     "featured": "false",
+     "submitted_by": "\"0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D\"",
+     "archived": "false",
+     "resolvedBy": "\"0x69c47De9D4D3Dad79590d61b9e05918E03775f24\"",
+     "restricted": "true",
+     "groupItemTitle": "\"25 bps increase\"",
+     "groupItemThreshold": "\"3\"",
+     "questionID": "\"0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d703\"",
+     "enableOrderBook": "true",
+     "orderPriceMinTickSize": "0.001",
+     "orderMinSize": "5",
+     "volumeNum": "16310772.344726",
+     "liquidityNum": "1081926.85101",
+     "endDateIso": "\"2026-12-09\"",
+     "startDateIso": "\"2026-07-30\"",
+     "hasReviewedDates": "true",
+     "volume24hr": "1884479.7841740001",
+     "volume1wk": "4174068.20806",
+     "volume1mo": "14030920.656395001",
+     "volume1yr": "16311689.614726001",
+     "clobTokenIds": "\"[\\\"111662129652828266889360374468657435151479595863413519836161861837506140152890\\\", \\\"94...",
+     "comboStatus": "\"disabled\"",
+     "umaBond": "\"500\"",
+     "umaReward": "\"5\"",
+     "volume24hrClob": "1884479.7841740001",
+     "volume1wkClob": "4174068.20806",
+     "volume1moClob": "14030920.656395001",
+     "volume1yrClob": "16311689.614726001",
+     "volumeClob": "16310772.344726",
+     "liquidityClob": "1081926.85101",
+     "makerBaseFee": "1000",
+     "takerBaseFee": "1000",
+     "customLiveness": "0",
+     "acceptingOrders": "true",
+     "negRisk": "true",
+     "negRiskMarketID": "\"0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700\"",
+     "negRiskRequestID": "\"0x6b156061fcf4a92d0d45dc93aacf9f2e88a78b8bad4a16e909f02abed12f18cd\"",
+     "events": [
+      "{...}",
+      "... 1 items"
+     ],
+     "ready": "false",
+     "funded": "false",
+     "acceptingOrdersTimestamp": "\"2026-07-30T00:54:12Z\""
+    },
+    "... 2 items"
+   ],
+   "ms": 241
+  },
+  {
+   "name": "hyperliquid metaAndAssetCtxs",
+   "url": "https://api.hyperliquid.xyz/info",
+   "method": "POST",
+   "ok": true,
+   "shape": [
+    {
+     "universe": [
+      "{...}",
+      "... 235 items"
+     ],
+     "marginTables": [
+      [
+       "50",
+       "... 2 items"
+      ],
+      "... 7 items"
+     ],
+     "collateralToken": "0"
+    },
+    "... 2 items"
+   ],
+   "ms": 184
+  },
+  {
+   "name": "hyperliquid candles",
+   "url": "https://api.hyperliquid.xyz/info",
+   "method": "POST",
+   "ok": true,
+   "shape": [
+    {
+     "t": "1795737600000",
+     "T": "1795823999999",
+     "s": "\"BTC\"",
+     "i": "\"1d\"",
+     "o": "\"60548.0\"",
+     "c": "\"59897.0\"",
+     "h": "\"62207.0\"",
+     "l": "\"58755.0\"",
+     "v": "\"58788.89861\"",
+     "n": "405047"
+    },
+    "... 4 items"
+   ],
+   "ms": 324
+  },
+  {
+   "name": "deribit futures BTC",
+   "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=future",
+   "method": "GET",
+   "ok": true,
+   "shape": {
+    "jsonrpc": "\"2.0\"",
+    "result": [
+     "{...}",
+     "... 13 items"
+    ],
+    "usIn": "1796073042004250",
+    "usOut": "1796073042004771",
+    "usDiff": "521",
+    "testnet": "false"
+   },
+   "ms": 135
+  },
+  {
+   "name": "deribit options BTC",
+   "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option",
+   "method": "GET",
+   "ok": true,
+   "shape": {
+    "jsonrpc": "\"2.0\"",
+    "result": [
+     "{...}",
+     "... 916 items"
+    ],
+    "usIn": "1796073042008531",
+    "usOut": "1796073042008835",
+    "usDiff": "304",
+    "testnet": "false"
+   },
+   "ms": 123
+  },
+  {
+   "name": "deribit delivery prices",
+   "url": "https://www.deribit.com/api/v2/public/get_delivery_prices?index_name=btc_usd&count=3",
+   "method": "GET",
+   "ok": true,
+   "shape": {
+    "jsonrpc": "\"2.0\"",
+    "result": {
+     "data": [
+      "{...}",
+      "... 3 items"
+     ],
+     "records_total": "2685"
+    },
+    "usIn": "1796073042543143",
+    "usOut": "1796073042546527",
+    "usDiff": "3384",
+    "testnet": "false"
+   },
+   "ms": 157
+  },
+  {
+   "name": "polymarket clob books",
+   "ok": true,
+   "shape": [
+    {
+     "market": "\"0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8\"",
+     "asset_id": "\"111662129652828266889360374468657435151479595863413519836161861837506140152890\"",
+     "timestamp": "\"1796073042626\"",
+     "hash": "\"737bde5dfd1e266651cd44ff74f0b146f6348ec3\"",
+     "bids": [
+      "{...}",
+      "... 113 items"
+     ],
+     "asks": [
+      "{...}",
+      "... 43 items"
+     ],
+     "min_order_size": "\"5\"",
+     "tick_size": "\"0.001\"",
+     "neg_risk": "true",
+     "last_trade_price": "\"0.955\""
+    },
+    "... 1 items"
+   ]
+  }
+ ]
+}
