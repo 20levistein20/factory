@@ -16,6 +16,8 @@
   --good-ink:#006c10; --crit-ink:#b02a2b; --warn-ink:#7a5200;
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif; --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
   --shadow:0 1px 2px rgba(15,27,45,.06),0 8px 24px rgba(15,27,45,.06);
+  --fx-floor-a:#d9dee7; --fx-floor-b:#d0d6e0; --fx-wall:#aab4c4; --fx-wall-2:#93a0b3; --fx-steel:#7f8ca0; --fx-steel-2:#4c586e; --fx-steel-3:#f7f9fc;
+  --fx-belt:#333c4d; --fx-belt-2:#5a667b; --fx-copper:#c67a3c; --fx-screen:#0f1b2d; --fx-shadow:rgba(15,27,45,.2); --fx-good:#3ddc5a; --fx-crit:#ff6b6b; --fx-ink:#2c3a50;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
@@ -25,6 +27,8 @@
     --kalshi:#338ced; --polymarket:#e76624; --derivs:#00a888;
     --good-ink:#5fd873; --crit-ink:#f08a8b; --warn-ink:#fbc94f;
     --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+    --fx-floor-a:#161c27; --fx-floor-b:#1a2130; --fx-wall:#2a3344; --fx-wall-2:#39445a; --fx-steel:#6f7b8f; --fx-steel-2:#414c61; --fx-steel-3:#b4bdcb;
+    --fx-belt:#0b0f16; --fx-belt-2:#2c3545; --fx-copper:#b86f36; --fx-screen:#05080d; --fx-shadow:rgba(0,0,0,.45); --fx-ink:#c7d0de;
   }
 }
 :root[data-theme="dark"]{
@@ -34,6 +38,8 @@
   --kalshi:#338ced; --polymarket:#e76624; --derivs:#00a888;
   --good-ink:#5fd873; --crit-ink:#f08a8b; --warn-ink:#fbc94f;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+  --fx-floor-a:#161c27; --fx-floor-b:#1a2130; --fx-wall:#2a3344; --fx-wall-2:#39445a; --fx-steel:#6f7b8f; --fx-steel-2:#414c61; --fx-steel-3:#b4bdcb;
+  --fx-belt:#0b0f16; --fx-belt-2:#2c3545; --fx-copper:#b86f36; --fx-screen:#05080d; --fx-shadow:rgba(0,0,0,.45); --fx-ink:#c7d0de;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -117,6 +123,13 @@ td.rank{font-family:var(--display);font-weight:700;font-size:20px;color:var(--in
 
 
 /* floor: every seat in the factory, in a fixed place */
+.fx-wrap{position:relative;padding:14px 16px 4px;overflow:hidden}
+#fx{display:block;margin:0 auto;image-rendering:pixelated;image-rendering:crisp-edges;border-radius:6px;border:1px solid var(--line)}
+.fx-tip{position:absolute;pointer-events:none;background:var(--chip);color:var(--chip-ink);border-radius:6px;padding:6px 9px;font-size:12px;line-height:1.4;max-width:240px;z-index:3;box-shadow:var(--shadow)}
+.fx-tip b{display:block;font-size:12.5px}
+.fx-legend{padding:8px 16px 16px}
+.fx-legend span{display:inline-flex;align-items:center;gap:6px}
+.fx-ic{width:28px;height:34px;image-rendering:pixelated;image-rendering:crisp-edges;flex:none}
 .floor{display:flex;flex-direction:column;gap:14px;padding:14px 16px 18px}
 .hq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .hqbox{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--surface-2);display:flex;flex-direction:column;gap:2px;min-width:0}
@@ -218,14 +231,22 @@ footer{color:var(--ink-3);font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 1
   <section class="panel">
     <header style="padding-bottom:10px">
       <div class="tabs" role="tablist">
-        <button class="tab" role="tab" data-view="floor" id="tab-floor">Floor</button>
+        <button class="tab" role="tab" data-view="factory" id="tab-factory">Factory</button>
+        <button class="tab" role="tab" data-view="floor" id="tab-floor">Seats</button>
         <button class="tab" role="tab" data-view="board" id="tab-board">Board</button>
         <button class="tab" role="tab" data-view="graveyard" id="tab-graveyard">Graveyard</button>
         <button class="tab" role="tab" data-view="rules" id="tab-rules">Rules</button>
       </div>
       <span class="muted" id="board-note"></span>
     </header>
-    <div id="view-floor"><div class="floor" id="floor"></div></div>
+    <div id="view-factory">
+      <div class="fx-wrap" id="fx-wrap">
+        <canvas id="fx" role="img" aria-label="Animated factory floor. Each robot is one bot working at its station; the Seats and Board tabs list the same bots as text."></canvas>
+        <div class="fx-tip" id="fx-tip" hidden></div>
+      </div>
+      <div class="legend fx-legend" id="fx-legend"></div>
+    </div>
+    <div id="view-floor" hidden><div class="floor" id="floor"></div></div>
     <div id="view-board" hidden>
       <div class="filters" id="filters"></div>
       <div class="scroll"><table id="board"><thead></thead><tbody></tbody></table></div>
@@ -265,8 +286,8 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const SVG = "http://www.w3.org/2000/svg";
 const svg = (tag, attrs) => { const e = document.createElementNS(SVG, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
 let D = null;
-const S = { view: "floor", desk: "all", species: "all", model: "all", sort: "rank", dir: -1, bot: null };
-const VIEWS = ["floor", "board", "graveyard", "rules"];
+const S = { view: "factory", desk: "all", species: "all", model: "all", sort: "rank", dir: -1, bot: null };
+const VIEWS = ["factory", "floor", "board", "graveyard", "rules"];
 const DESK_LABEL = { kalshi: "Kalshi", polymarket: "Polymarket", derivs: "Crypto derivatives" };
 
 /* ---------- formatting ---------- */
@@ -462,7 +483,7 @@ function renderFloor() {
   const a = D.arena, vacs = a.vacancies || {};
   const hq = el("div", "hq");
   const box = (t, l1, l2) => { const b = el("div", "hqbox"); b.append(el("b", null, t), el("div", "muted", l1), el("div", "dim", l2)); hq.append(b); };
-  box("The Clock", a.last_tick ? `Tick ${a.tick_no}, ${ago(a.last_tick)}` : "Waiting for the first tick", `Runs every bot every ${a.tick_minutes} minutes on GitHub Actions`);
+  box("The Clock", a.last_tick ? `Tick ${a.tick_no}, ${ago(a.last_tick)}` : "Waiting for the first tick", a.fast_ticks_24h ? `Fast clock: a tick every ${Math.round((a.fast_seconds || 120) / 60)} minutes, around the clock` : `Runs every bot every ${a.tick_minutes} minutes on GitHub Actions`);
   box("The Referee", `${D.graveyard.length} removed so far · ${Object.values(vacs).reduce((x, y) => x + y, 0)} open seats`, "Code that removes losers once a day");
   box("Commissioner Shannon", "Head of the arena (Fable) · reports daily at 5:41 AM Central", a.review_date ? `Desk review ${a.review_date} · decision ${a.decision_date}` : "");
   host.append(hq);
@@ -476,7 +497,7 @@ function renderFloor() {
     const mine = D.bots.filter(b => b.desk === d.id).sort((x, y) => x.id.localeCompare(y.id));
     const room = el("section", "room"), head = el("header"), h = el("h3");
     h.append(el("span", "dot " + d.id), document.createTextNode(d.label)); head.append(h);
-    if (d.manager) head.append(el("span", "muted", `${d.manager} (Fable) · shift every 2 hours`));
+    if (d.manager) head.append(el("span", "muted", `${d.manager} (Fable) · shift every hour`));
     const sp = el("div", "sp"), pnl = mine.reduce((x, b) => x + (b.pnl || 0), 0);
     const up = mine.filter(b => b.pnl > 0).length, dn = mine.filter(b => b.pnl < 0).length;
     sp.append(el("span", "muted num", `${up} up · ${dn} down`), delta(pnl, signedMoney(pnl)));
@@ -504,6 +525,259 @@ function renderFloor() {
     for (let i = 0; i < (vacs[d.id] || 0); i++) seats.append(el("div", "seat open", "Open seat"));
     room.append(seats); host.append(room);
   }
+}
+/* ---------- The factory: a pixel scene of the same data. Every robot is one bot at its station. ---------- */
+const GLY = { "0":[7,5,5,5,7],"1":[2,6,2,2,7],"2":[7,1,7,4,7],"3":[7,1,7,1,7],"4":[5,5,7,1,1],"5":[7,4,7,1,7],"6":[7,4,7,5,7],"7":[7,1,1,1,1],"8":[7,5,7,5,7],"9":[7,5,7,1,7],
+  A:[7,5,7,5,5],B:[6,5,6,5,6],C:[7,4,4,4,7],D:[6,5,5,5,6],E:[7,4,7,4,7],F:[7,4,7,4,4],G:[7,4,5,5,7],H:[5,5,7,5,5],I:[7,2,2,2,7],J:[1,1,1,5,7],K:[5,5,6,5,5],L:[4,4,4,4,7],M:[5,7,7,5,5],
+  N:[6,5,5,5,5],O:[7,5,5,5,7],P:[7,5,7,4,4],Q:[7,5,5,7,1],R:[6,5,6,5,5],S:[7,4,7,1,7],T:[7,2,2,2,2],U:[5,5,5,5,7],V:[5,5,5,5,2],W:[5,5,7,7,5],X:[5,5,2,5,5],Y:[5,5,2,2,2],Z:[7,1,2,4,7],
+  "+":[0,2,7,2,0],"-":[0,0,7,0,0],".":[0,0,0,0,2],"%":[5,1,2,4,5],":":[0,2,0,2,0],"/":[1,1,2,4,4] };
+const FX = { t: 0, pal: null, lay: null, crates: [], raf: 0, last: 0, hover: null, still: false, c: null, key: "" };
+const FX_NAME = { kalshi: "KALSHI", polymarket: "POLYMARKET", derivs: "DERIVATIVES" };
+const hsh = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0; };
+const R = (x, y, w, h, col) => { FX.c.fillStyle = col; FX.c.fillRect(Math.round(x), Math.round(y), w, h); };
+const TW = (s, k) => String(s).length * 4 * (k || 1) - (k || 1);
+function T(s, x, y, col, k) {
+  k = k || 1; FX.c.fillStyle = col; x = Math.round(x); y = Math.round(y);
+  for (const ch of String(s).toUpperCase()) {
+    const g = GLY[ch];
+    if (g) for (let r = 0; r < 5; r++) for (let b = 0; b < 3; b++) if (g[r] & (4 >> b)) FX.c.fillRect(x + b * k, y + r * k, k, k);
+    x += 4 * k;
+  }
+}
+function fxPal() {
+  const v = cssVar;
+  return { fa: v("--fx-floor-a"), fb: v("--fx-floor-b"), wall: v("--fx-wall"), wall2: v("--fx-wall-2"), steel: v("--fx-steel"), steel2: v("--fx-steel-2"), steel3: v("--fx-steel-3"),
+    belt: v("--fx-belt"), belt2: v("--fx-belt-2"), copper: v("--fx-copper"), screen: v("--fx-screen"), shadow: v("--fx-shadow"), hazard: v("--warn"), good: v("--fx-good"), crit: v("--fx-crit"),
+    ink: v("--fx-ink"), kalshi: v("--kalshi"), polymarket: v("--polymarket"), derivs: v("--derivs") };
+}
+const fxLive = b => b.status === "active" || b.status === "pending";
+function fxMode(b) {
+  if (!fxLive(b)) return "dead";
+  if (b.last_fill && D.arena.last_tick && b.last_fill >= D.arena.last_tick - 600) return "busy";
+  return (b.npos || b.nrest) ? "hold" : "idle";
+}
+const fxRet = v => { const a = Math.abs(v || 0) * 100, s = v > 0 ? "+" : v < 0 ? "-" : ""; if (a < 0.005) return "0.0%";
+  return s + (a >= 99.5 ? "99" : a >= 9.95 ? a.toFixed(0) : a >= 0.995 ? a.toFixed(1) : a.toFixed(2).slice(1)) + "%"; };
+function fxLayout() {
+  const cw = Math.max(260, $("#fx-wrap").clientWidth - 32);
+  const scale = (cw / 3 - 68) / 30 >= 10 ? 3 : 2;
+  const W = Math.floor(cw / scale), side = W < 240 ? 14 : 30, room = W - 2 * side - 8;
+  const maxFit = Math.max(3, Math.floor(room / 30)), HQH = 48, halls = [], actors = [];
+  let y = HQH;
+  for (const d of D.desks) {
+    const seats = D.bots.filter(b => b.desk === d.id).sort((p, q) => p.id.localeCompare(q.id)).map(b => ({ b }));
+    for (let i = 0; i < ((D.arena.vacancies || {})[d.id] || 0); i++) seats.push({ vac: true });
+    const n = Math.max(1, seats.length), nl = Math.max(1, Math.ceil(n / (2 * maxFit))), per = Math.ceil(n / (2 * nl));
+    const cell = Math.max(28, Math.min(40, Math.floor(room / per))), x0 = Math.floor((W - per * cell) / 2);
+    const live = seats.filter(s => s.b && fxLive(s.b)).map(s => s.b);
+    const hall = { d, y, per, cell, x0, x1: x0 + per * cell, lines: [], col: FX.pal[d.id] || FX.pal.steel,
+      pnl: live.reduce((a, b) => a + (b.pnl || 0), 0), up: live.filter(b => b.pnl > 0).length, dn: live.filter(b => b.pnl < 0).length,
+      avg: live.length ? live.reduce((a, b) => a + (b.pnl_pct || 0), 0) / live.length : 0 };
+    let ly = y + 32;
+    for (let L = 0; L < nl; L++) {
+      const line = { by: ly + 37, stamp: 0, emit: (hsh(d.id) + L * 11) % 30 };
+      hall.lines.push(line);
+      for (let r = 0; r < 2; r++) for (let i = 0; i < per; i++) {
+        const s = seats[L * 2 * per + r * per + i]; if (!s) continue;
+        const cx = x0 + i * cell + Math.floor(cell / 2);
+        Object.assign(s, { mx: cx - 13, my: r ? ly + 66 : ly, hx: cx - 6, hy: r ? ly + 50 : ly + 17, row: r, line, hall,
+          ph: s.b ? hsh(s.b.id) % 96 : 0, mode: s.b ? fxMode(s.b) : "vac" });
+        actors.push(s);
+      }
+      ly += 88;
+    }
+    hall.h = 30 + nl * 88; y += hall.h + 2; halls.push(hall);
+  }
+  FX.lay = { W, H: y, scale, side, halls, actors, HQH };
+  const cv = $("#fx"); cv.width = W; cv.height = y; cv.style.width = W * scale + "px"; cv.style.height = y * scale + "px";
+  FX.c = cv.getContext("2d"); FX.crates = []; FX.hover = null;
+}
+function drawBot(x, y, o) {
+  const P = FX.pal, f = o.f || 0;
+  if (o.pose === "dead") {                                                    // powered down, on its side
+    R(x - 1, y + 14, 14, 1, P.shadow);
+    R(x - 1, y + 9, 6, 5, P.steel); R(x, y + 10, 4, 2, P.screen);
+    R(x + 5, y + 10, 8, 4, P.steel2); R(x + 13, y + 11, 1, 1, P.steel2); R(x + 13, y + 13, 1, 1, P.steel2);
+    return;
+  }
+  const yy = y + (o.pose === "idle" ? (f >> 4) & 1 : 0), blink = (f >> 3) & 1, lamp = o.lamp || P.steel3;
+  R(x + 2, y + 15, 8, 1, P.shadow);
+  if (o.hat) { R(x + 2, yy, 8, 2, P.hazard); R(x + 1, yy + 2, 10, 1, P.hazard); }
+  else if (o.crown) { R(x + 2, yy + 1, 8, 1, P.hazard); R(x + 2, yy, 1, 1, P.hazard); R(x + 5, yy, 2, 1, P.hazard); R(x + 9, yy, 1, 1, P.hazard); }
+  else if (o.model === "o") { R(x + 3, yy, 1, 2, P.steel2); R(x + 8, yy, 1, 2, P.steel2); R(x + 3, yy, 1, 1, blink ? lamp : P.steel); R(x + 8, yy, 1, 1, blink ? P.steel : lamp); }
+  else { R(x + 5, yy + 1, 2, 1, P.steel2); R(x + 5, yy, 2, 1, blink ? lamp : P.steel); }
+  if (o.kind === "f") { R(x + 3, yy + 2, 6, 6, P.steel3); R(x + 2, yy + 3, 8, 4, P.steel3); }      // round head: forecaster
+  else R(x + 2, yy + 2, 8, 6, P.steel3);                                                             // square head: quant
+  R(x + 3, yy + 7, 6, 1, P.steel);
+  R(x + 3, yy + 4, 6, 2, P.screen);
+  if (o.kind === "f") R(x + 4 + [0, 1, 2, 1][(f >> 2) & 3], yy + 4, 2, 2, "#fff");                   // one scanning eye
+  else if (f % 44 > 1) { R(x + 4, yy + 4, 1, 2, "#fff"); R(x + 7, yy + 4, 1, 2, "#fff"); }           // two eyes, blinking
+  R(x + 5, yy + 8, 2, 1, P.steel2);
+  R(x + 2, yy + 9, 8, 5, o.body);
+  if (o.stripes) for (let i = 0; i < 8; i += 2) R(x + 2 + i, yy + 9, 1, 5, "#1b2230");
+  R(x + 5, yy + 10, 2, 2, o.chest || P.steel3);
+  const a = (f >> 1) & 1;
+  if (o.pose === "type") { R(x + 1, yy + (a ? 8 : 10), 1, 3, P.steel); R(x + 10, yy + (a ? 10 : 8), 1, 3, P.steel); }
+  else if (o.pose === "carry") { R(x + 1, yy + 10, 1, 2, P.steel); R(x + 10, yy + 10, 1, 2, P.steel); R(x + 3, yy + 10, 6, 4, o.crate || P.copper); R(x + 3, yy + 10, 6, 1, "#ffffff66"); }
+  else { R(x + 1, yy + 9, 1, 4, P.steel); R(x + 10, yy + 9, 1, 4, P.steel); }
+  const step = (o.pose === "walk" || o.pose === "carry") ? a : 2;
+  R(x + 3, y + (step === 1 ? 13 : 14), 2, 1, P.steel2); R(x + 7, y + (step === 0 ? 13 : 14), 2, 1, P.steel2);
+}
+function fxStation(s) {
+  const P = FX.pal, x = s.mx, y = s.my, b = s.b, w = 26, f = FX.t + s.ph;
+  if (s.vac) { for (const [dx, dy] of [[0, 0], [w - 3, 0], [0, 15], [w - 3, 15]]) R(x + dx, y + dy, 3, 1, P.steel); R(x, y, 1, 16, P.steel); R(x + w - 1, y, 1, 16, P.steel); T("OPEN", x + 5, y + 6, P.steel); return; }
+  const dead = s.mode === "dead";
+  R(x + 1, y + 16, w, 1, P.shadow);
+  R(x, y, w, 16, dead ? P.steel2 : P.steel); R(x, y, w, 1, P.steel3); R(x, y + 15, w, 1, P.steel2);
+  R(x + 2, y + 2, w - 4, 7, P.screen);
+  const txt = dead ? "OUT" : fxRet(b.pnl_pct);
+  T(txt, x + 2 + Math.floor((w - 4 - TW(txt)) / 2), y + 3, dead ? P.steel : txt === "0.0%" ? P.steel3 : b.pnl > 0 ? P.good : P.crit);
+  T(b.id.slice(3), x + 2, y + 10, P.screen);
+  if (s.mode === "busy" && !FX.still) R(x + 16, y + 11 + ((f >> 1) & 1), 3, 1, P.screen);                // the printer runs while it trades
+  let lamp = P.steel2;
+  if (!dead) lamp = b.badge === "on notice" ? ((f >> 2) & 1 ? P.hazard : P.steel2) : s.mode === "busy" ? ((f >> 1) & 1 ? P.good : P.steel3) : b.pnl > 0 ? P.good : b.pnl < 0 ? P.crit : P.steel3;
+  R(x + w - 5, y + 10, 3, 3, lamp);
+}
+function fxRobot(s) {
+  if (s.mode === "vac") return;
+  const P = FX.pal, b = s.b, f = FX.t + s.ph, dir = s.row ? -1 : 1;
+  const o = { body: s.hall.col, kind: b.species === "forecaster" ? "f" : "q", model: (b.model || "").startsWith("opus") ? "o" : "s", f,
+    chest: b.pnl > 0 ? P.good : b.pnl < 0 ? P.crit : P.steel3, lamp: b.badge === "on notice" ? P.hazard : "#fff" };
+  let y = s.hy;
+  if (s.mode === "dead") o.pose = "dead";
+  else if (s.mode === "busy") {
+    const k = FX.still ? 53 : f % 96;
+    if (k >= 46 && k < 54) { y += dir * Math.min(4, k - 46); o.pose = "carry"; o.crate = s.hall.col; }
+    else if (k >= 54 && k < 62) { y += dir * Math.max(0, 4 - (k - 54)); o.pose = "walk"; }
+    else o.pose = "type";
+  } else o.pose = s.mode === "hold" ? "type" : "idle";
+  drawBot(s.hx, y, o);
+  if (b.errs > 0 && s.mode !== "dead" && (f >> 2) % 3 === 0) { R(s.hx + 10, y - 1, 1, 1, P.hazard); R(s.hx + 11, y - 2, 1, 1, P.crit); }
+}
+function fxHall(h) {
+  const L = FX.lay, P = FX.pal, t = FX.t, d = h.d, y = h.y, big = L.W >= 240;
+  R(0, y, L.W, 14, P.wall); R(0, y + 13, L.W, 1, P.wall2);
+  R(0, y + 12, L.W, 1, P.copper); for (let x = 14; x < L.W; x += 40) R(x, y + 11, 2, 3, P.steel2);            // a pipe run along the wall
+  const title = FX_NAME[d.id] || String(d.label || d.id).toUpperCase(), k = big ? 2 : 1, tw = TW(title, k) + 8;
+  R(h.x0, y + 1, tw, 12, h.col); T(title, h.x0 + 4, y + (big ? 2 : 4), "#fff", k);
+  const mgr = String(d.manager || "").split(" ").pop().toUpperCase();
+  if (mgr && big) T("MGR " + mgr, h.x0 + tw + 6, y + 5, P.ink);
+  const tally = h.up + " UP " + h.dn + " DOWN";
+  if (big) T(tally, h.x1 - TW(tally), y + 5, P.ink);
+  R(0, y + 14, L.W, 16, P.fb); R(0, y + 29, L.W, 1, P.wall2);                                   // the catwalk the manager patrols
+  for (let x = 0; x < L.W; x += 8) R(x, y + 28, 4, 1, P.hazard);                                              // hazard edge
+  const span = Math.max(8, h.x1 - h.x0 - 12), per = span * 2, pos = FX.still ? span >> 1 : ((t >> 1) + hsh(d.id) % per) % per;
+  drawBot(h.x0 + (pos < span ? pos : per - pos), y + 13, { body: h.col, kind: "q", hat: 1, pose: FX.still ? "idle" : "walk", f: t >> 1, chest: "#fff" });
+  const run = d.ok !== false, sw = L.side;
+  for (const ln of h.lines) {
+    const by = ln.by, bx = h.x0 - 2, bw = h.x1 - h.x0 + 4;
+    R(bx, by, bw, 8, P.belt); R(bx, by, bw, 1, P.belt2); R(bx, by + 7, bw, 1, P.belt2);
+    for (let x = h.x0 + (run && !FX.still ? t % 6 : 0); x < h.x1 - 1; x += 6) R(x, by + 3, 2, 2, P.belt2);
+    const ix = bx - sw, px = bx + bw;                                                             // data intake, ledger press
+    for (const mx of [ix, px]) { R(mx, by - 9, sw, 26, P.steel2); R(mx, by - 9, sw, 1, P.steel); R(mx + 2, by - 7, sw - 4, 7, P.screen); R(mx, by + 17, sw + 1, 1, P.shadow); }
+    R(ix + sw - 2, by + 1, 2, 6, P.belt); R(px, by + 1, 2, 6, P.belt);
+    R(ix + 3, by + 11, 3, 3, run ? ((t >> 2) & 1 ? P.good : P.steel) : P.crit);
+    R(px + sw - 6, by + 3 + (ln.stamp ? 3 : 0), 4, 5, P.copper); R(px + sw - 5, by + 1, 2, 2 + (ln.stamp ? 3 : 0), P.steel3);
+    if (sw >= 30) {
+      T(run ? "DATA" : "DOWN", ix + 2 + Math.floor((sw - 4 - 15) / 2), by - 6, run ? P.good : P.crit);
+      const pv = (h.pnl >= 0 ? "+" : "-") + Math.min(99999, Math.round(Math.abs(h.pnl)));
+      T(pv, px + 2 + Math.floor((sw - 4 - TW(pv)) / 2), by - 6, h.pnl >= 0 ? P.good : P.crit);
+    }
+  }
+}
+function fxHQ() {
+  const L = FX.lay, P = FX.pal, t = FX.still ? 0 : FX.t, a = D.arena;
+  R(0, 0, L.W, 16, P.wall); R(0, 15, L.W, 1, P.wall2);
+  const cx = [L.W / 6, L.W / 2, 5 * L.W / 6].map(Math.round);
+  let x = cx[0] - 20;                                                                             // the Clock
+  R(x, 6, 40, 30, P.steel2); R(x, 6, 40, 1, P.steel); R(x + 1, 36, 40, 1, P.shadow); R(x + 2, 8, 36, 9, P.screen);
+  const tk = "T" + (a.tick_no || 0); T(tk, x + 2 + Math.floor((36 - TW(tk)) / 2), 10, P.good);
+  const gx = x + 9, gy = 26; R(gx - 4, gy - 4, 8, 8, P.copper); R(gx - 1, gy - 1, 2, 2, P.steel2);
+  for (const [dx, dy] of ((t >> 2) & 1 ? [[-1, -6], [-1, 4], [-6, -1], [4, -1]] : [[-6, -6], [4, -6], [-6, 4], [4, 4]])) R(gx + dx, gy + dy, 2, 2, P.copper);
+  const period = a.fast_ticks_24h ? (a.fast_seconds || 120) : (a.tick_minutes || 30) * 60;
+  const lit = a.last_tick ? Math.floor(((Date.now() / 1000 - a.last_tick) % period) / period * 10) : 0;
+  for (let i = 0; i < 10; i++) R(x + 17 + i * 2, 22, 1, 8, i <= lit ? P.good : P.steel);
+  T("CLOCK", cx[0] - 9, 40, P.ink);
+  x = cx[1] - 22;                                                                                 // the Commissioner's console
+  drawBot(cx[1] - 6, 8, { body: P.steel2, kind: "f", crown: 1, pose: "type", f: t, chest: P.hazard });
+  R(x, 22, 44, 14, P.steel2); R(x, 22, 44, 1, P.steel); R(x + 1, 36, 44, 1, P.shadow);
+  L.halls.forEach((h, i) => { const sx = x + 3 + i * 14; R(sx, 24, 10, 10, P.screen); R(sx, 24, 10, 1, h.col); R(sx + 1, 29, 8, 1, P.steel2);
+    const hg = Math.max(1, Math.min(4, Math.round(Math.abs(h.avg) * 400))); if (h.avg) R(sx + 4, h.avg > 0 ? 29 - hg : 30, 2, hg, h.avg > 0 ? P.good : P.crit); });
+  T("HQ", cx[1] - 3, 40, P.ink);
+  x = cx[2] - 20;                                                                                 // the Referee and the scrap bin
+  R(x + 22, 20, 18, 16, P.steel2); R(x + 23, 36, 18, 1, P.shadow); for (let i = 0; i < 18; i += 4) R(x + 22 + i, 20, 2, 2, P.hazard);
+  const gn = String(D.graveyard.length); T(gn, x + 22 + Math.floor((18 - TW(gn)) / 2), 26, D.graveyard.length ? P.crit : P.steel3);
+  const recent = D.graveyard.some(g => (g.ts || 0) >= D.generated - 86400);
+  drawBot(x + (recent ? (t >> 1) % 10 : 2 + [0, 1, 2, 1][(t >> 4) & 3]), 20, { body: "#f4f6f9", stripes: 1, kind: "q", model: "s", pose: recent ? "carry" : "idle", crate: P.steel, f: t, chest: P.crit, lamp: P.crit });
+  T("REFEREE", cx[2] - 13, 40, P.ink);
+}
+function fxDraw() {
+  const L = FX.lay, P = FX.pal; if (!L || !FX.c) return;
+  R(0, 0, L.W, L.H, P.fa);
+  for (let y = 0; y < L.H; y += 8) for (let x = ((y >> 3) & 1) * 8; x < L.W; x += 16) R(x, y, 8, 8, P.fb);
+  fxHQ();
+  for (const h of L.halls) fxHall(h);
+  for (const cr of FX.crates) { const y = cr.line.by + 1; R(cr.x, y, 5, 5, cr.own ? cr.hall.col : P.steel3); R(cr.x, y + 4, 5, 1, cr.own ? "#00000033" : P.steel); if (cr.own) R(cr.x + 2, y + 1, 1, 2, "#fff"); }
+  for (const s of L.actors) if (!s.row) fxStation(s);
+  for (const s of L.actors) fxRobot(s);
+  for (const s of L.actors) if (s.row) fxStation(s);
+  const s = FX.hover;
+  if (s) { const x = s.mx - 2, y = Math.min(s.my, s.hy) - 2, w = 30, h = s.row ? 36 : 37; R(x, y, w, 1, P.ink); R(x, y + h - 1, w, 1, P.ink); R(x, y, 1, h, P.ink); R(x + w - 1, y, 1, h, P.ink); }
+}
+function fxStep() {
+  const L = FX.lay; if (!L) return;
+  for (const s of L.actors) if (s.mode === "busy" && (FX.t + s.ph) % 96 === 53) FX.crates.push({ x: s.hx + 3, line: s.line, hall: s.hall, own: 1 });
+  for (const h of L.halls) for (const ln of h.lines) {
+    if (h.d.ok !== false && (FX.t + ln.emit) % 30 === 0) FX.crates.push({ x: h.x0 - 2, line: ln, hall: h, own: 0 });
+    if (ln.stamp) ln.stamp--;
+  }
+  for (const cr of FX.crates) if (cr.hall.d.ok !== false) cr.x += 1;
+  FX.crates = FX.crates.filter(cr => { if (cr.x >= cr.hall.x1 - 3) { cr.line.stamp = 4; return false; } return true; });
+}
+function fxFrame(ts) {
+  FX.raf = requestAnimationFrame(fxFrame);
+  if (!D || S.view !== "factory" || S.bot || document.hidden || ts - FX.last < 83) return;
+  FX.last = ts; FX.t++; fxStep(); fxDraw();
+}
+function fxIcon(o) {
+  const cv = el("canvas", "fx-ic"); cv.width = 14; cv.height = 17; cv.setAttribute("aria-hidden", "true");
+  const keep = FX.c; FX.c = cv.getContext("2d"); drawBot(1, 1, Object.assign({ body: FX.pal.steel2, kind: "q", model: "s", pose: "idle", f: 8 }, o)); FX.c = keep; return cv;
+}
+function fxLegend() {
+  const lg = $("#fx-legend"); lg.textContent = "";
+  const key = (o, text) => { const sp = el("span"); sp.append(fxIcon(o), document.createTextNode(text)); lg.append(sp); };
+  key({ pose: "carry", crate: FX.pal.kalshi }, "carrying a crate: filled an order in the last 10 minutes");
+  key({ pose: "type" }, "arms moving: holding positions");
+  key({ pose: "idle" }, "standing by: nothing open yet");
+  key({ pose: "dead" }, "powered down: removed by the Referee");
+  key({ kind: "q", model: "o" }, "square head: quant code");
+  key({ kind: "f", model: "s" }, "round head, one eye: live forecaster");
+  key({ model: "o" }, "two antennae Opus 5.5, one Sonnet 5.5");
+  key({ hat: 1, body: FX.pal.polymarket, chest: "#fff" }, "hard hat: desk manager (Fable)");
+}
+function fxTipFor(s, ev) {
+  const tip = $("#fx-tip"), wrap = $("#fx-wrap");
+  if (!s) { tip.hidden = true; return; }
+  const b = s.b; tip.textContent = "";
+  tip.append(el("b", null, b.id + " · " + (b.name || "")), el("div", null, modelLabel(b.model) + (b.species === "forecaster" ? " forecaster" : " quant") + " · " + (s.mode === "dead" ? "removed" : pct(b.pnl_pct))),
+    el("div", null, s.mode === "dead" ? "Removed: " + (b.reason || "") : s.mode === "busy" ? "Filled an order on the latest tick" : s.mode === "hold" ? (b.npos || 0) + " open positions" + (b.nrest ? ", " + b.nrest + " resting orders" : "") : "Waiting for a signal"));
+  tip.hidden = false;
+  const r = wrap.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
+  tip.style.left = Math.max(6, Math.min(r.width - tip.offsetWidth - 6, x + 14)) + "px"; tip.style.top = Math.max(6, y - tip.offsetHeight - 10) + "px";
+}
+function fxPick(ev) {
+  const L = FX.lay; if (!L) return null;
+  const r = $("#fx").getBoundingClientRect(), x = (ev.clientX - r.left) / r.width * L.W, y = (ev.clientY - r.top) / r.height * L.H;
+  for (const s of L.actors) if (s.b && x >= s.mx - 1 && x <= s.mx + 27 && y >= Math.min(s.my, s.hy) - 1 && y <= Math.min(s.my, s.hy) + 34) return s;
+  return null;
+}
+function renderFactory(force) {
+  const wrap = $("#fx-wrap"); if (!D || !wrap.clientWidth) return;
+  const key = wrap.clientWidth + ":" + D.generated + ":" + cssVar("--bg");
+  FX.still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (force || key !== FX.key) { FX.key = key; FX.pal = fxPal(); fxLayout(); fxLegend(); }
+  fxDraw();
+  if (!FX.still && !FX.raf) FX.raf = requestAnimationFrame(fxFrame);
 }
 function renderGrave() {
   const g = $("#grave"); g.textContent = "";
@@ -580,9 +854,12 @@ function openBot(id) {
 }
 function closeBot() { S.bot = null; $("#overlay").classList.remove("open"); }
 function setView(v) {
-  S.view = VIEWS.includes(v) ? v : "board";
+  S.view = VIEWS.includes(v) ? v : "factory";
   for (const x of VIEWS) { $("#view-" + x).hidden = x !== S.view; $("#tab-" + x).setAttribute("aria-selected", x === S.view); }
-  $("#board-note").textContent = S.view === "floor" ? "Every seat in the factory. Click a bot to open it." : ""; if (S.view === "board") renderBoard();
+  $("#board-note").textContent = S.view === "factory" ? "Live floor, drawn from the snapshot taken " + ago(D && D.generated) + ". Click a robot to open its bot."
+    : S.view === "floor" ? "Every seat in the factory. Click a bot to open it." : "";
+  if (S.view === "board") renderBoard();
+  if (S.view === "factory") renderFactory();
 }
 function route() {
   const h = (location.hash || "").replace(/^#/, "");
@@ -595,12 +872,17 @@ async function load() {
   catch (e) { if (window.__DATA__) D = window.__DATA__; else { $("#subtitle").textContent = "The scoreboard data could not be loaded. It is rebuilt at every tick; reload in a few minutes."; return; } }
   renderAll();
 }
+{ const cv = $("#fx");
+  cv.addEventListener("mousemove", e => { const s = fxPick(e); if (s !== FX.hover) { FX.hover = s; cv.style.cursor = s ? "pointer" : "default"; if (FX.still) fxDraw(); } fxTipFor(s, e); });
+  cv.addEventListener("mouseleave", () => { FX.hover = null; $("#fx-tip").hidden = true; if (FX.still) fxDraw(); });
+  cv.addEventListener("click", e => { const s = fxPick(e); if (s) { $("#fx-tip").hidden = true; location.hash = s.b.id; } });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { if (D && S.view === "factory") renderFactory(true); }); }
 for (const t of document.querySelectorAll(".tab")) t.onclick = () => { location.hash = t.dataset.view; };
 $("#d-close").onclick = () => { location.hash = S.view; };
 $("#overlay").addEventListener("click", e => { if (e.target.id === "overlay") location.hash = S.view; });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && S.bot) location.hash = S.view; });
 window.addEventListener("hashchange", route);
-let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { if (D) { renderTop(); if (S.bot) openBot(S.bot); } }, 150); });
+let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { if (D) { renderTop(); if (S.bot) openBot(S.bot); else if (S.view === "factory") renderFactory(); } }, 150); });
 setInterval(() => { if (!document.hidden && !S.bot) load(); }, 5 * 60 * 1000);
 load();
 </script>
