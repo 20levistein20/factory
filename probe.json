@@ -1,10 +1,10 @@
 {
- "ts": 1796073230,
- "iso": "2026-11-30T21:13:50Z",
+ "ts": 1796073366,
+ "iso": "2026-11-30T21:16:06Z",
  "calls": [
   {
    "name": "kalshi markets",
-   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?limit=3&mve_filter=exclude&min_close_ts=1796073230&max_close_ts=1796678030",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?limit=3&mve_filter=exclude&min_close_ts=1796073366&max_close_ts=1796678166",
    "method": "GET",
    "ok": true,
    "shape": {
@@ -14,7 +14,7 @@
      "... 3 items"
     ]
    },
-   "ms": 57
+   "ms": 106
   },
   {
    "name": "kalshi markets (alt host)",
@@ -22,13 +22,13 @@
    "method": "GET",
    "ok": true,
    "shape": {
-    "cursor": "\"CgwIjM632AYQsJ3_ngISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNkVGM1M0QVdJV1hPNktUTVQtN1dDWEJQUU02\"",
+    "cursor": "\"CgwIgs-32AYQwMC0oAISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjQzQUFUU1NNSUZNQllERlotNUUzNFdUTlRM\"",
     "markets": [
      "{...}",
      "... 2 items"
     ]
    },
-   "ms": 92
+   "ms": 229
   },
   {
    "name": "kalshi series list",
@@ -41,7 +41,7 @@
      "... 306 items"
     ]
    },
-   "ms": 53
+   "ms": 47
   },
   {
    "name": "kalshi perps",
@@ -56,10 +56,10 @@
    },
    "sample": [
     {
-     "ask": "7.0823",
-     "ask_size_fp": "3013.18",
+     "ask": "7.0821",
+     "ask_size_fp": "1573.00",
      "asset_class": "Equities",
-     "bid": "7.0790",
+     "bid": "7.0791",
      "bid_size_fp": "4000.00",
      "contract_size": "0.020000",
      "exchange_index": 1,
@@ -77,8 +77,8 @@
       "1000000": 4.9628
      },
      "liquidation_mark_price": {
-      "price": "7.0821",
-      "ts_ms": 1796073229000
+      "price": "7.0820",
+      "ts_ms": 1796073365000
      },
      "long_leverage_estimates": {
       "1000": 4.9628,
@@ -93,8 +93,8 @@
      "open_interest_notional_value_dollars": "697533.096861",
      "price": "7.0821",
      "reference_price": {
-      "price": "7.0820",
-      "ts_ms": 1796073230000
+      "price": "7.0812",
+      "ts_ms": 1796073366000
      },
      "schedule": {
       "is_open": true,
@@ -102,8 +102,8 @@
       "next_open_ts": null
      },
      "settlement_mark_price": {
-      "price": "7.0810",
-      "ts_ms": 1796073229154
+      "price": "7.0799",
+      "ts_ms": 1796073364113
      },
      "short_leverage_estimates": {
       "1000": 4.9628,
@@ -122,11 +122,11 @@
      "volume_notional_value_dollars": "258774075.451506"
     },
     {
-     "ask": "0.9403",
-     "ask_size_fp": "1062.00",
+     "ask": "0.9386",
+     "ask_size_fp": "12000.00",
      "asset_class": "Crypto",
-     "bid": "0.9398",
-     "bid_size_fp": "1595.00",
+     "bid": "0.9384",
+     "bid_size_fp": "505.00",
      "contract_size": "0.010000",
      "exchange_index": 0,
      "fractional_trading_enabled": false,
@@ -135,56 +135,56 @@
      "funding_invalid_premium_handling": "dampen",
      "funding_limit_unit": "percentage",
      "halt_sources": [],
-     "leverage_estimate": 3.4142,
+     "leverage_estimate": 3.424,
      "leverage_estimates": {
-      "1000": 3.3991,
-      "10000": 3.3415,
-      "100000": 3.0806,
-      "1000000": 2.176
+      "1000": 3.4088,
+      "10000": 3.3509,
+      "100000": 3.0885,
+      "1000000": 2.1812
      },
      "liquidation_mark_price": {
-      "price": "0.9402",
-      "ts_ms": 1796073230141
+      "price": "0.9386",
+      "ts_ms": 1796073366053
      },
      "long_leverage_estimates": {
-      "1000": 3.6039,
-      "10000": 3.5392,
-      "100000": 3.2478,
-      "1000000": 2.2582
+      "1000": 3.6141,
+      "10000": 3.5491,
+      "100000": 3.2562,
+      "1000000": 2.2635
      },
      "market_id": "01a045f4-92f6-79d4-8348-ba28f8d76d3b",
      "market_version": 1,
      "minimum_quantity": "1.00",
-     "open_interest": "73181.00",
-     "open_interest_notional_value_dollars": "68468.143600",
-     "price": "0.9356",
+     "open_interest": "82762.00",
+     "open_interest_notional_value_dollars": "77663.860800",
+     "price": "0.9384",
      "reference_price": {
-      "price": "0.9406",
-      "ts_ms": 1796073230000
+      "price": "0.9391",
+      "ts_ms": 1796073366000
      },
      "schedule": null,
      "settlement_mark_price": {
-      "price": "0.9404",
-      "ts_ms": 1796073229154
+      "price": "0.9390",
+      "ts_ms": 1796073364113
      },
      "short_leverage_estimates": {
-      "1000": 3.3991,
-      "10000": 3.3415,
-      "100000": 3.0806,
-      "1000000": 2.176
+      "1000": 3.4088,
+      "10000": 3.3509,
+      "100000": 3.0885,
+      "1000000": 2.1812
      },
      "status": "active",
      "tick_size": "0.0001",
      "ticker": "KXAAVEPERP",
      "title": "0.01 AAVE",
      "underlying_multiplier": "1.000000",
-     "volume": "31652480.00",
-     "volume_24h": "328108.00",
-     "volume_24h_notional_value_dollars": "301119.015500",
-     "volume_notional_value_dollars": "43012284.733600"
+     "volume": "31662061.00",
+     "volume_24h": "325658.00",
+     "volume_24h_notional_value_dollars": "299086.365700",
+     "volume_notional_value_dollars": "43021279.694400"
     }
    ],
-   "ms": 90
+   "ms": 126
   },
   {
    "name": "polymarket gamma markets",
@@ -1011,7 +1011,7 @@
      }
     }
    ],
-   "ms": 152
+   "ms": 117
   },
   {
    "name": "hyperliquid metaAndAssetCtxs",
@@ -1035,7 +1035,7 @@
     },
     "... 2 items"
    ],
-   "ms": 208
+   "ms": 403
   },
   {
    "name": "hyperliquid candles",
@@ -1057,7 +1057,7 @@
     },
     "... 4 items"
    ],
-   "ms": 193
+   "ms": 206
   },
   {
    "name": "deribit futures BTC",
@@ -1070,12 +1070,12 @@
      "{...}",
      "... 13 items"
     ],
-    "usIn": "1796073230020405",
-    "usOut": "1796073230020964",
-    "usDiff": "559",
+    "usIn": "1796073366046245",
+    "usOut": "1796073366046790",
+    "usDiff": "545",
     "testnet": "false"
    },
-   "ms": 134
+   "ms": 171
   },
   {
    "name": "deribit options BTC",
@@ -1088,12 +1088,12 @@
      "{...}",
      "... 916 items"
     ],
-    "usIn": "1796073230006462",
-    "usOut": "1796073230006693",
-    "usDiff": "231",
+    "usIn": "1796073366000443",
+    "usOut": "1796073366000571",
+    "usDiff": "128",
     "testnet": "false"
    },
-   "ms": 116
+   "ms": 130
   },
   {
    "name": "deribit delivery prices",
@@ -1109,12 +1109,12 @@
      ],
      "records_total": "2685"
     },
-    "usIn": "1796073231279804",
-    "usOut": "1796073231280344",
-    "usDiff": "540",
+    "usIn": "1796073367772310",
+    "usOut": "1796073367775546",
+    "usDiff": "3236",
     "testnet": "false"
    },
-   "ms": 108
+   "ms": 149
   },
   {
    "name": "polymarket clob books",
@@ -1123,20 +1123,20 @@
     {
      "market": "\"0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8\"",
      "asset_id": "\"111662129652828266889360374468657435151479595863413519836161861837506140152890\"",
-     "timestamp": "\"1796073231235\"",
-     "hash": "\"1d0475aaeee4ce80ea6cc31dfcf72d1ff0e97f89\"",
+     "timestamp": "\"1796073366923\"",
+     "hash": "\"519352ba6223e58c20303e5962aba4157b6fc815\"",
      "bids": [
       "{...}",
       "... 112 items"
      ],
      "asks": [
       "{...}",
-      "... 42 items"
+      "... 41 items"
      ],
      "min_order_size": "\"5\"",
      "tick_size": "\"0.001\"",
      "neg_risk": "true",
-     "last_trade_price": "\"0.955\""
+     "last_trade_price": "\"0.044\""
     },
     "... 1 items"
    ]
