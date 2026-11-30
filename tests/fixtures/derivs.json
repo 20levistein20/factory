@@ -1,0 +1,501 @@
+{
+ "hl": [
+  {
+   "universe": [
+    {
+     "name": "BTC",
+     "szDecimals": 5,
+     "maxLeverage": 40
+    },
+    {
+     "name": "ETH",
+     "szDecimals": 4,
+     "maxLeverage": 25
+    },
+    {
+     "name": "SOL",
+     "szDecimals": 2,
+     "maxLeverage": 20
+    },
+    {
+     "name": "DEAD",
+     "szDecimals": 0,
+     "maxLeverage": 3,
+     "isDelisted": true
+    },
+    {
+     "name": "TINY",
+     "szDecimals": 0,
+     "maxLeverage": 3
+    }
+   ],
+   "marginTables": [],
+   "collateralToken": 0
+  },
+  [
+   {
+    "dayNtlVlm": "2100000000.0",
+    "funding": "0.0000125",
+    "impactPxs": [
+     "94990.0",
+     "95012.0"
+    ],
+    "markPx": "95001.0",
+    "midPx": "95000.5",
+    "openInterest": "28000.5",
+    "oraclePx": "94995.0",
+    "premium": "0.00005",
+    "prevDayPx": "93800.0"
+   },
+   {
+    "dayNtlVlm": "900000000.0",
+    "funding": "-0.0000310",
+    "impactPxs": [
+     "3398.1",
+     "3399.9"
+    ],
+    "markPx": "3399.0",
+    "midPx": "3399.0",
+    "openInterest": "410000.0",
+    "oraclePx": "3400.0",
+    "premium": "-0.0003",
+    "prevDayPx": "3450.0"
+   },
+   {
+    "dayNtlVlm": "300000000.0",
+    "funding": "0.0000900",
+    "impactPxs": null,
+    "markPx": "180.10",
+    "midPx": null,
+    "openInterest": "5000000.0",
+    "oraclePx": "180.00",
+    "premium": null,
+    "prevDayPx": "175.0"
+   },
+   {
+    "dayNtlVlm": "0.0",
+    "funding": "0.0",
+    "impactPxs": null,
+    "markPx": "1.0",
+    "midPx": null,
+    "openInterest": "0.0",
+    "oraclePx": "1.0",
+    "premium": null,
+    "prevDayPx": "1.0"
+   },
+   {
+    "dayNtlVlm": "15000.0",
+    "funding": "0.0001",
+    "impactPxs": [
+     "0.5",
+     "0.6"
+    ],
+    "markPx": "0.55",
+    "midPx": "0.55",
+    "openInterest": "100.0",
+    "oraclePx": "0.55",
+    "premium": "0.0",
+    "prevDayPx": "0.5"
+   }
+  ]
+ ],
+ "drb": {
+  "BTC": {
+   "future": {
+    "jsonrpc": "2.0",
+    "result": [
+     {
+      "instrument_name": "BTC-PERPETUAL",
+      "bid_price": 94998.5,
+      "ask_price": 94999.0,
+      "mark_price": 94998.9,
+      "estimated_delivery_price": 95000.0,
+      "funding_8h": 4e-05,
+      "current_funding": 8e-05,
+      "open_interest": 900000000,
+      "volume_usd": 1200000000.0
+     },
+     {
+      "instrument_name": "BTC-25DEC26",
+      "bid_price": 95400.0,
+      "ask_price": 95410.0,
+      "mark_price": 95405.0,
+      "estimated_delivery_price": 95000.0,
+      "open_interest": 100000000,
+      "volume_usd": 30000000.0
+     },
+     {
+      "instrument_name": "BTC_USDC-PERPETUAL",
+      "bid_price": 94990.0,
+      "ask_price": 95010.0,
+      "mark_price": 95000.0,
+      "estimated_delivery_price": 95000.0,
+      "funding_8h": 0.0,
+      "current_funding": 0.0,
+      "open_interest": 1,
+      "volume_usd": 1.0
+     }
+    ]
+   },
+   "option": {
+    "jsonrpc": "2.0",
+    "result": [
+     {
+      "instrument_name": "BTC-11DEC26-95000-C",
+      "base_currency": "BTC",
+      "quote_currency": "BTC",
+      "bid_price": 0.0305,
+      "ask_price": 0.032,
+      "mid_price": null,
+      "mark_price": 0.0312,
+      "mark_iv": 52.4,
+      "underlying_price": 95100.0,
+      "underlying_index": "BTC-11DEC26",
+      "interest_rate": 0.0,
+      "open_interest": 120.5,
+      "volume": 33.1,
+      "volume_usd": 51000.0,
+      "estimated_delivery_price": 95000.0,
+      "creation_timestamp": 1796000000000,
+      "last": 0.0312,
+      "high": null,
+      "low": null,
+      "price_change": null
+     },
+     {
+      "instrument_name": "BTC-11DEC26-95000-P",
+      "base_currency": "BTC",
+      "quote_currency": "BTC",
+      "bid_price": 0.029,
+      "ask_price": 0.0305,
+      "mid_price": null,
+      "mark_price": 0.0298,
+      "mark_iv": 52.4,
+      "underlying_price": 95100.0,
+      "underlying_index": "BTC-11DEC26",
+      "interest_rate": 0.0,
+      "open_interest": 120.5,
+      "volume": 33.1,
+      "volume_usd": 51000.0,
+      "estimated_delivery_price": 95000.0,
+      "creation_timestamp": 1796000000000,
+      "last": 0.0298,
+      "high": null,
+      "low": null,
+      "price_change": null
+     },
+     {
+      "instrument_name": "BTC-11DEC26-100000-C",
+      "base_currency": "BTC",
+      "quote_currency": "BTC",
+      "bid_price": 0.011,
+      "ask_price": 0.012,
+      "mid_price": null,
+      "mark_price": 0.0115,
+      "mark_iv": 54.0,
+      "underlying_price": 95100.0,
+      "underlying_index": "BTC-11DEC26",
+      "interest_rate": 0.0,
+      "open_interest": 120.5,
+      "volume": 33.1,
+      "volume_usd": 51000.0,
+      "estimated_delivery_price": 95000.0,
+      "creation_timestamp": 1796000000000,
+      "last": 0.0115,
+      "high": null,
+      "low": null,
+      "price_change": null
+     },
+     {
+      "instrument_name": "BTC-11DEC26-90000-P",
+      "base_currency": "BTC",
+      "quote_currency": "BTC",
+      "bid_price": 0.0105,
+      "ask_price": 0.0116,
+      "mid_price": null,
+      "mark_price": 0.011,
+      "mark_iv": 56.5,
+      "underlying_price": 95100.0,
+      "underlying_index": "BTC-11DEC26",
+      "interest_rate": 0.0,
+      "open_interest": 120.5,
+      "volume": 33.1,
+      "volume_usd": 51000.0,
+      "estimated_delivery_price": 95000.0,
+      "creation_timestamp": 1796000000000,
+      "last": 0.011,
+      "high": null,
+      "low": null,
+      "price_change": null
+     },
+     {
+      "instrument_name": "BTC-11DEC26-200000-C",
+      "base_currency": "BTC",
+      "quote_currency": "BTC",
+      "bid_price": 0.0001,
+      "ask_price": 0.0002,
+      "mid_price": null,
+      "mark_price": 0.0001,
+      "mark_iv": 110.0,
+      "underlying_price": 95100.0,
+      "underlying_index": "BTC-11DEC26",
+      "interest_rate": 0.0,
+      "open_interest": 120.5,
+      "volume": 33.1,
+      "volume_usd": 51000.0,
+      "estimated_delivery_price": 95000.0,
+      "creation_timestamp": 1796000000000,
+      "last": 0.0001,
+      "high": null,
+      "low": null,
+      "price_change": null
+     },
+     {
+      "instrument_name": "BTC-27MAR27-95000-C",
+      "base_currency": "BTC",
+      "quote_currency": "BTC",
+      "bid_price": 0.11,
+      "ask_price": 0.115,
+      "mid_price": null,
+      "mark_price": 0.112,
+      "mark_iv": 58.0,
+      "underlying_price": 95100.0,
+      "underlying_index": "BTC-11DEC26",
+      "interest_rate": 0.0,
+      "open_interest": 120.5,
+      "volume": 33.1,
+      "volume_usd": 51000.0,
+      "estimated_delivery_price": 95000.0,
+      "creation_timestamp": 1796000000000,
+      "last": 0.112,
+      "high": null,
+      "low": null,
+      "price_change": null
+     },
+     {
+      "instrument_name": "BTC_USDC-11DEC26-95000-C",
+      "base_currency": "BTC",
+      "quote_currency": "BTC",
+      "bid_price": 2900.0,
+      "ask_price": 3000.0,
+      "mid_price": null,
+      "mark_price": 2950.0,
+      "mark_iv": 52.0,
+      "underlying_price": 95100.0,
+      "underlying_index": "BTC-11DEC26",
+      "interest_rate": 0.0,
+      "open_interest": 120.5,
+      "volume": 33.1,
+      "volume_usd": 51000.0,
+      "estimated_delivery_price": 95000.0,
+      "creation_timestamp": 1796000000000,
+      "last": 2950.0,
+      "high": null,
+      "low": null,
+      "price_change": null
+     },
+     {
+      "instrument_name": "BTC-11DEC26-97000-C",
+      "base_currency": "BTC",
+      "quote_currency": "BTC",
+      "bid_price": null,
+      "ask_price": null,
+      "mid_price": null,
+      "mark_price": 0.02,
+      "mark_iv": 53.0,
+      "underlying_price": 95100.0,
+      "underlying_index": "BTC-11DEC26",
+      "interest_rate": 0.0,
+      "open_interest": 120.5,
+      "volume": 33.1,
+      "volume_usd": 51000.0,
+      "estimated_delivery_price": 95000.0,
+      "creation_timestamp": 1796000000000,
+      "last": 0.02,
+      "high": null,
+      "low": null,
+      "price_change": null
+     }
+    ]
+   },
+   "dlv": {
+    "jsonrpc": "2.0",
+    "result": {
+     "data": [
+      {
+       "date": "2026-12-01",
+       "delivery_price": 94810.55
+      },
+      {
+       "date": "2026-11-30",
+       "delivery_price": 93990.1
+      }
+     ],
+     "records_total": 2
+    }
+   }
+  },
+  "ETH": {
+   "future": {
+    "jsonrpc": "2.0",
+    "result": [
+     {
+      "instrument_name": "ETH-PERPETUAL",
+      "bid_price": 3398.9,
+      "ask_price": 3399.1,
+      "mark_price": 3399.0,
+      "estimated_delivery_price": 3400.0,
+      "funding_8h": -0.0001,
+      "current_funding": -0.00012,
+      "open_interest": 300000000,
+      "volume_usd": 500000000.0
+     }
+    ]
+   },
+   "option": {
+    "jsonrpc": "2.0",
+    "result": []
+   },
+   "dlv": {
+    "jsonrpc": "2.0",
+    "result": {
+     "data": []
+    }
+   }
+  }
+ },
+ "candles": [
+  {
+   "t": 1795262820000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90000",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1795349220000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90100",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1795435620000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90200",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1795522020000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90300",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1795608420000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90400",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1795694820000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90500",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1795781220000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90600",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1795867620000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90700",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1795954020000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90800",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1796040420000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "90900",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  },
+  {
+   "t": 1796126820000,
+   "T": 0,
+   "s": "BTC",
+   "i": "1d",
+   "o": "1",
+   "c": "91000",
+   "h": "1",
+   "l": "1",
+   "v": "1",
+   "n": 1
+  }
+ ]
+}

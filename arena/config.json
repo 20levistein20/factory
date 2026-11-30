@@ -1,0 +1,166 @@
+{
+  "_doc": "Arena parameters. Managers may tune values here; every change is a commit with a reason. Fees carry an asof date and must be re-verified monthly.",
+  "start_cash": 10000.0,
+  "desks": {
+    "kalshi": {
+      "plant": "ka",
+      "target_bots": 20,
+      "label": "Kalshi"
+    },
+    "polymarket": {
+      "plant": "po",
+      "target_bots": 20,
+      "label": "Polymarket"
+    },
+    "derivs": {
+      "plant": "dv",
+      "target_bots": 20,
+      "label": "Crypto derivatives"
+    }
+  },
+  "tick": {
+    "minutes": 30,
+    "history_ticks": 48,
+    "snapshot_retention_days": 7,
+    "strategy_timeout_s": 2.0,
+    "max_orders_per_tick": 25
+  },
+  "execution": {
+    "fill_fraction": 0.5,
+    "maker_trade_through_fraction": 0.25,
+    "default_option_top_size": 5.0,
+    "perp_fallback_half_spread_bps": 5.0,
+    "max_resting_orders": 30,
+    "max_order_ttl_ticks": 96
+  },
+  "risk": {
+    "binary": {
+      "max_market_frac": 0.2,
+      "max_event_frac": 0.35,
+      "max_positions": 40
+    },
+    "derivs": {
+      "max_gross_leverage": 3.0,
+      "max_inst_leverage": 1.5,
+      "max_long_option_premium_frac": 0.25,
+      "max_short_option_margin_frac": 0.6,
+      "short_option_margin_pct": 0.15,
+      "short_option_min_margin_pct": 0.1,
+      "max_positions": 40
+    }
+  },
+  "fees": {
+    "_asof": "2026-11-30",
+    "_sources": "Kalshi fee schedule (taker 0.07, maker 0.0175 on designated series); Polymarket docs trading/fees (taker by category, makers free); Hyperliquid and Deribit base-tier schedules. Verify monthly.",
+    "kalshi": {
+      "taker": 0.07,
+      "maker": 0.0175
+    },
+    "polymarket": {
+      "default_rate": 0.05,
+      "default_exponent": 1.0,
+      "by_category": {
+        "crypto": 0.07,
+        "sports": 0.05,
+        "finance": 0.04,
+        "politics": 0.04,
+        "economics": 0.05,
+        "culture": 0.05,
+        "weather": 0.05,
+        "mentions": 0.04,
+        "tech": 0.04,
+        "geopolitics": 0.0,
+        "other": 0.05
+      }
+    },
+    "hl": {
+      "taker": 0.00045,
+      "maker": 0.00015
+    },
+    "drb": {
+      "perp_taker": 0.0005,
+      "perp_maker": 0.0,
+      "option_rate": 0.0003,
+      "option_cap_frac": 0.125
+    }
+  },
+  "universe": {
+    "kalshi": {
+      "base": "https://api.elections.kalshi.com/trade-api/v2",
+      "base_alt": "https://external-api.kalshi.com/trade-api/v2",
+      "horizon_days": 21,
+      "max_pages": 25,
+      "max_markets": 500,
+      "min_vol24": 50,
+      "max_spread": 0.2,
+      "series_always": [
+        "KXBTCD",
+        "KXBTC",
+        "KXETHD",
+        "KXETH",
+        "KXFED",
+        "KXCPI",
+        "KXHIGHNY",
+        "KXHIGHCHI"
+      ]
+    },
+    "polymarket": {
+      "gamma": "https://gamma-api.polymarket.com",
+      "clob": "https://clob.polymarket.com",
+      "max_pages": 4,
+      "page_size": 500,
+      "max_markets": 400,
+      "min_vol24": 2000,
+      "min_liquidity": 1000,
+      "horizon_days": 120,
+      "book_levels": 5
+    },
+    "derivs": {
+      "hl": "https://api.hyperliquid.xyz/info",
+      "drb": "https://www.deribit.com/api/v2",
+      "hl_max_perps": 60,
+      "hl_min_vol24": 2000000,
+      "drb_currencies": [
+        "BTC",
+        "ETH"
+      ],
+      "drb_option_max_days": 45,
+      "drb_option_moneyness": 0.35,
+      "kalshi_perps_reference": true
+    }
+  },
+  "scoring": {
+    "bar_hours": 24,
+    "min_bars_sharpe": 5,
+    "prov_bar_hours": 4,
+    "min_bars_prov": 12,
+    "annualization_days": 365
+  },
+  "referee": {
+    "min_eval_days": 7,
+    "max_culls_per_day_per_desk": 1,
+    "kill_drawdown": 0.3,
+    "bust_equity_frac": 0.5,
+    "idle_days": 5,
+    "max_consecutive_errors": 6,
+    "idle_min_forecasts": 6
+  },
+  "paper_bar": {
+    "_doc": "A bot becomes a real-money CANDIDATE only when every line holds. Set before any results existed (hard rule 6: paper before money).",
+    "min_days": 30,
+    "min_closed_trades": 50,
+    "min_sharpe": 1.5,
+    "min_dsr": 0.95,
+    "max_drawdown": 0.15
+  },
+  "llm": {
+    "forecasters_per_shift": 3,
+    "builders_per_shift_max": 2,
+    "forecast_max_markets": 12,
+    "forecast_ttl_hours": 12,
+    "models": [
+      "opus-5.5",
+      "sonnet-5.5"
+    ]
+  }
+}

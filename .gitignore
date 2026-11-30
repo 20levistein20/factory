@@ -1,0 +1,5 @@
+# the engine's data branch is checked out here by scripts/sync_data.sh
+/data/
+__pycache__/
+*.pyc
+.pytest_cache/

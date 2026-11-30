@@ -1,0 +1,666 @@
+{
+ "gamma": [
+  {
+   "id": "501",
+   "question": "Will Bitcoin be above $95,000 on December 2?",
+   "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001f5",
+   "slug": "m-501",
+   "endDate": "2026-12-02T16:07:00Z",
+   "outcomes": "[\"Yes\", \"No\"]",
+   "outcomePrices": "[\"0.41\", \"0.59\"]",
+   "clobTokenIds": "[\"111\", \"112\"]",
+   "active": true,
+   "closed": false,
+   "archived": false,
+   "acceptingOrders": true,
+   "enableOrderBook": true,
+   "bestBid": 0.4,
+   "bestAsk": 0.42,
+   "lastTradePrice": 0.41,
+   "spread": 0.02,
+   "volume": "7500000.0",
+   "volumeNum": 7500000.0,
+   "volume24hr": 250000.0,
+   "liquidity": "90000.0",
+   "liquidityNum": 90000.0,
+   "orderMinSize": 5,
+   "orderPriceMinTickSize": 0.01,
+   "feesEnabled": true,
+   "negRisk": false,
+   "description": "This market resolves to Yes if the stated condition holds at the end date.",
+   "tags": [
+    {
+     "id": "1",
+     "label": "Crypto",
+     "slug": "crypto"
+    }
+   ],
+   "events": [
+    {
+     "id": "7501",
+     "slug": "ev-7501",
+     "title": "Event",
+     "negRisk": false
+    }
+   ],
+   "feeSchedule": {
+    "exponent": 1,
+    "rate": 0.07,
+    "takerOnly": true,
+    "rebateRate": 0.2
+   }
+  },
+  {
+   "id": "502",
+   "question": "Will a ceasefire be announced in Region X by December 31?",
+   "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001f6",
+   "slug": "m-502",
+   "endDate": "2026-12-30T16:07:00Z",
+   "outcomes": "[\"Yes\", \"No\"]",
+   "outcomePrices": "[\"0.13\", \"0.87\"]",
+   "clobTokenIds": "[\"121\", \"122\"]",
+   "active": true,
+   "closed": false,
+   "archived": false,
+   "acceptingOrders": true,
+   "enableOrderBook": true,
+   "bestBid": 0.12,
+   "bestAsk": 0.14,
+   "lastTradePrice": 0.13,
+   "spread": 0.02,
+   "volume": "3600000.0",
+   "volumeNum": 3600000.0,
+   "volume24hr": 120000.0,
+   "liquidity": "40000.0",
+   "liquidityNum": 40000.0,
+   "orderMinSize": 5,
+   "orderPriceMinTickSize": 0.01,
+   "feesEnabled": false,
+   "negRisk": false,
+   "description": "This market resolves to Yes if the stated condition holds at the end date.",
+   "tags": [
+    {
+     "id": "1",
+     "label": "Geopolitics",
+     "slug": "geopolitics"
+    }
+   ],
+   "events": [
+    {
+     "id": "7502",
+     "slug": "ev-7502",
+     "title": "Event",
+     "negRisk": false
+    }
+   ]
+  },
+  {
+   "id": "503",
+   "question": "Lakers vs. Celtics",
+   "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001f7",
+   "slug": "m-503",
+   "endDate": "2026-12-01T21:07:00Z",
+   "outcomes": "[\"Lakers\", \"Celtics\"]",
+   "outcomePrices": "[\"0.55\", \"0.45\"]",
+   "clobTokenIds": "[\"131\", \"132\"]",
+   "active": true,
+   "closed": false,
+   "archived": false,
+   "acceptingOrders": true,
+   "enableOrderBook": true,
+   "bestBid": 0.55,
+   "bestAsk": 0.56,
+   "lastTradePrice": 0.55,
+   "spread": 0.01,
+   "volume": "24000000.0",
+   "volumeNum": 24000000.0,
+   "volume24hr": 800000.0,
+   "liquidity": "150000.0",
+   "liquidityNum": 150000.0,
+   "orderMinSize": 5,
+   "orderPriceMinTickSize": 0.01,
+   "feesEnabled": true,
+   "negRisk": false,
+   "description": "This market resolves to Yes if the stated condition holds at the end date.",
+   "tags": [
+    {
+     "id": "1",
+     "label": "Sports",
+     "slug": "sports"
+    },
+    {
+     "id": "1",
+     "label": "NBA",
+     "slug": "nba"
+    }
+   ],
+   "events": [
+    {
+     "id": "7503",
+     "slug": "ev-7503",
+     "title": "Event",
+     "negRisk": false
+    }
+   ],
+   "feeSchedule": {
+    "exponent": 1,
+    "rate": 0.05,
+    "takerOnly": true,
+    "rebateRate": 0.2
+   }
+  },
+  {
+   "id": "504",
+   "question": "Who wins the Alpha primary?",
+   "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001f8",
+   "slug": "m-504",
+   "endDate": "2026-12-14T00:07:00Z",
+   "outcomes": "[\"Yes\", \"No\"]",
+   "outcomePrices": "[\"0.31\", \"0.69\"]",
+   "clobTokenIds": "[\"141\", \"142\"]",
+   "active": true,
+   "closed": false,
+   "archived": false,
+   "acceptingOrders": true,
+   "enableOrderBook": true,
+   "bestBid": 0.3,
+   "bestAsk": 0.32,
+   "lastTradePrice": 0.31,
+   "spread": 0.02,
+   "volume": "1800000.0",
+   "volumeNum": 1800000.0,
+   "volume24hr": 60000.0,
+   "liquidity": "20000.0",
+   "liquidityNum": 20000.0,
+   "orderMinSize": 5,
+   "orderPriceMinTickSize": 0.01,
+   "feesEnabled": true,
+   "negRisk": true,
+   "description": "This market resolves to Yes if the stated condition holds at the end date.",
+   "tags": [
+    {
+     "id": "1",
+     "label": "Politics",
+     "slug": "politics"
+    }
+   ],
+   "events": [
+    {
+     "id": "9001",
+     "slug": "ev-9001",
+     "title": "Event",
+     "negRisk": true
+    }
+   ],
+   "feeSchedule": {
+    "exponent": 1,
+    "rate": 0.04,
+    "takerOnly": true,
+    "rebateRate": 0.2
+   },
+   "groupItemTitle": "Candidate A"
+  },
+  {
+   "id": "505",
+   "question": "Who wins the Alpha primary?",
+   "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001f9",
+   "slug": "m-505",
+   "endDate": "2026-12-14T00:07:00Z",
+   "outcomes": "[\"Yes\", \"No\"]",
+   "outcomePrices": "[\"0.46\", \"0.54\"]",
+   "clobTokenIds": "[\"151\", \"152\"]",
+   "active": true,
+   "closed": false,
+   "archived": false,
+   "acceptingOrders": true,
+   "enableOrderBook": true,
+   "bestBid": 0.45,
+   "bestAsk": 0.47,
+   "lastTradePrice": 0.46,
+   "spread": 0.02,
+   "volume": "2100000.0",
+   "volumeNum": 2100000.0,
+   "volume24hr": 70000.0,
+   "liquidity": "22000.0",
+   "liquidityNum": 22000.0,
+   "orderMinSize": 5,
+   "orderPriceMinTickSize": 0.01,
+   "feesEnabled": true,
+   "negRisk": true,
+   "description": "This market resolves to Yes if the stated condition holds at the end date.",
+   "tags": [
+    {
+     "id": "1",
+     "label": "Politics",
+     "slug": "politics"
+    }
+   ],
+   "events": [
+    {
+     "id": "9001",
+     "slug": "ev-9001",
+     "title": "Event",
+     "negRisk": true
+    }
+   ],
+   "feeSchedule": {
+    "exponent": 1,
+    "rate": 0.04,
+    "takerOnly": true,
+    "rebateRate": 0.2
+   },
+   "groupItemTitle": "Candidate B"
+  },
+  {
+   "id": "506",
+   "question": "Will Ethereum reach $4,000 in December?",
+   "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001fa",
+   "slug": "m-506",
+   "endDate": "2026-12-31T12:07:00Z",
+   "outcomes": "[\"Yes\", \"No\"]",
+   "outcomePrices": "[\"0.21\", \"0.79\"]",
+   "clobTokenIds": "[\"161\", \"162\"]",
+   "active": true,
+   "closed": false,
+   "archived": false,
+   "acceptingOrders": true,
+   "enableOrderBook": true,
+   "bestBid": 0.2,
+   "bestAsk": 0.23,
+   "lastTradePrice": 0.21,
+   "spread": 0.03,
+   "volume": "1200000.0",
+   "volumeNum": 1200000.0,
+   "volume24hr": 40000.0,
+   "liquidity": "9000.0",
+   "liquidityNum": 9000.0,
+   "orderMinSize": 5,
+   "orderPriceMinTickSize": 0.01,
+   "feesEnabled": true,
+   "negRisk": false,
+   "description": "This market resolves to Yes if the stated condition holds at the end date.",
+   "tags": [
+    {
+     "id": "1",
+     "label": "Crypto",
+     "slug": "crypto"
+    }
+   ],
+   "events": [
+    {
+     "id": "7506",
+     "slug": "ev-7506",
+     "title": "Event",
+     "negRisk": false
+    }
+   ],
+   "feeSchedule": {
+    "exponent": 1,
+    "rate": 0.07,
+    "takerOnly": true,
+    "rebateRate": 0.2
+   }
+  },
+  {
+   "id": "507",
+   "question": "Tiny market nobody trades",
+   "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001fb",
+   "slug": "m-507",
+   "endDate": "2026-12-14T00:07:00Z",
+   "outcomes": "[\"Yes\", \"No\"]",
+   "outcomePrices": "[\"0.55\", \"0.45\"]",
+   "clobTokenIds": "[\"171\", \"172\"]",
+   "active": true,
+   "closed": false,
+   "archived": false,
+   "acceptingOrders": true,
+   "enableOrderBook": true,
+   "bestBid": 0.5,
+   "bestAsk": 0.6,
+   "lastTradePrice": 0.55,
+   "spread": 0.1,
+   "volume": "360.0",
+   "volumeNum": 360.0,
+   "volume24hr": 12.0,
+   "liquidity": "30.0",
+   "liquidityNum": 30.0,
+   "orderMinSize": 5,
+   "orderPriceMinTickSize": 0.01,
+   "feesEnabled": true,
+   "negRisk": false,
+   "description": "This market resolves to Yes if the stated condition holds at the end date.",
+   "tags": [
+    {
+     "id": "1",
+     "label": "Culture",
+     "slug": "culture"
+    }
+   ],
+   "events": [
+    {
+     "id": "7507",
+     "slug": "ev-7507",
+     "title": "Event",
+     "negRisk": false
+    }
+   ],
+   "feeSchedule": {
+    "exponent": 1,
+    "rate": 0.05,
+    "takerOnly": true,
+    "rebateRate": 0.2
+   }
+  },
+  {
+   "id": "508",
+   "question": "Three-way market",
+   "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001fc",
+   "slug": "m-508",
+   "endDate": "2026-12-05T16:07:00Z",
+   "outcomes": "[\"A\", \"B\", \"C\"]",
+   "outcomePrices": "[\"0.35\", \"0.65\"]",
+   "clobTokenIds": "[\"181\", \"182\", \"183\"]",
+   "active": true,
+   "closed": false,
+   "archived": false,
+   "acceptingOrders": true,
+   "enableOrderBook": true,
+   "bestBid": 0.3,
+   "bestAsk": 0.4,
+   "lastTradePrice": 0.35,
+   "spread": 0.1,
+   "volume": "2700000.0",
+   "volumeNum": 2700000.0,
+   "volume24hr": 90000.0,
+   "liquidity": "9000.0",
+   "liquidityNum": 9000.0,
+   "orderMinSize": 5,
+   "orderPriceMinTickSize": 0.01,
+   "feesEnabled": true,
+   "negRisk": false,
+   "description": "This market resolves to Yes if the stated condition holds at the end date.",
+   "tags": [
+    {
+     "id": "1",
+     "label": "Culture",
+     "slug": "culture"
+    }
+   ],
+   "events": [
+    {
+     "id": "7508",
+     "slug": "ev-7508",
+     "title": "Event",
+     "negRisk": false
+    }
+   ],
+   "feeSchedule": {
+    "exponent": 1,
+    "rate": 0.05,
+    "takerOnly": true,
+    "rebateRate": 0.2
+   }
+  }
+ ],
+ "books": [
+  {
+   "market": "0xabc",
+   "asset_id": "111",
+   "timestamp": "1796000000000",
+   "hash": "h",
+   "bids": [
+    {
+     "price": "0.37",
+     "size": "4000"
+    },
+    {
+     "price": "0.39",
+     "size": "1500"
+    },
+    {
+     "price": "0.4",
+     "size": "800"
+    }
+   ],
+   "asks": [
+    {
+     "price": "0.46",
+     "size": "5000"
+    },
+    {
+     "price": "0.43",
+     "size": "900"
+    },
+    {
+     "price": "0.42",
+     "size": "600"
+    }
+   ],
+   "min_order_size": "5",
+   "tick_size": "0.01",
+   "neg_risk": false,
+   "last_trade_price": "0.41"
+  },
+  {
+   "market": "0xabc",
+   "asset_id": "121",
+   "timestamp": "1796000000000",
+   "hash": "h",
+   "bids": [
+    {
+     "price": "0.1",
+     "size": "9000"
+    },
+    {
+     "price": "0.12",
+     "size": "2500"
+    }
+   ],
+   "asks": [
+    {
+     "price": "0.16",
+     "size": "3000"
+    },
+    {
+     "price": "0.14",
+     "size": "1200"
+    }
+   ],
+   "min_order_size": "5",
+   "tick_size": "0.01",
+   "neg_risk": false,
+   "last_trade_price": "0.41"
+  },
+  {
+   "market": "0xabc",
+   "asset_id": "131",
+   "timestamp": "1796000000000",
+   "hash": "h",
+   "bids": [
+    {
+     "price": "0.54",
+     "size": "20000"
+    },
+    {
+     "price": "0.55",
+     "size": "9000"
+    }
+   ],
+   "asks": [
+    {
+     "price": "0.57",
+     "size": "15000"
+    },
+    {
+     "price": "0.56",
+     "size": "7000"
+    }
+   ],
+   "min_order_size": "5",
+   "tick_size": "0.01",
+   "neg_risk": false,
+   "last_trade_price": "0.41"
+  },
+  {
+   "market": "0xabc",
+   "asset_id": "141",
+   "timestamp": "1796000000000",
+   "hash": "h",
+   "bids": [
+    {
+     "price": "0.3",
+     "size": "700"
+    }
+   ],
+   "asks": [
+    {
+     "price": "0.32",
+     "size": "650"
+    }
+   ],
+   "min_order_size": "5",
+   "tick_size": "0.01",
+   "neg_risk": false,
+   "last_trade_price": "0.41"
+  },
+  {
+   "market": "0xabc",
+   "asset_id": "151",
+   "timestamp": "1796000000000",
+   "hash": "h",
+   "bids": [
+    {
+     "price": "0.45",
+     "size": "900"
+    }
+   ],
+   "asks": [
+    {
+     "price": "0.47",
+     "size": "800"
+    }
+   ],
+   "min_order_size": "5",
+   "tick_size": "0.01",
+   "neg_risk": false,
+   "last_trade_price": "0.41"
+  },
+  {
+   "market": "0xabc",
+   "asset_id": "161",
+   "timestamp": "1796000000000",
+   "hash": "h",
+   "bids": [
+    {
+     "price": "0.2",
+     "size": "300"
+    }
+   ],
+   "asks": [
+    {
+     "price": "0.23",
+     "size": "280"
+    }
+   ],
+   "min_order_size": "5",
+   "tick_size": "0.01",
+   "neg_risk": false,
+   "last_trade_price": "0.41"
+  }
+ ],
+ "held": {
+  "true": [
+   {
+    "id": "490",
+    "question": "Old resolved market",
+    "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001ea",
+    "slug": "m-490",
+    "endDate": "2026-11-30T06:07:00Z",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"1\", \"0\"]",
+    "clobTokenIds": "[\"901\", \"902\"]",
+    "active": true,
+    "closed": true,
+    "archived": false,
+    "acceptingOrders": false,
+    "enableOrderBook": true,
+    "bestBid": 0.0,
+    "bestAsk": 1.0,
+    "lastTradePrice": 1.0,
+    "spread": 1.0,
+    "volume": "0.0",
+    "volumeNum": 0.0,
+    "volume24hr": 0.0,
+    "liquidity": "0.0",
+    "liquidityNum": 0.0,
+    "orderMinSize": 5,
+    "orderPriceMinTickSize": 0.01,
+    "feesEnabled": true,
+    "negRisk": false,
+    "description": "This market resolves to Yes if the stated condition holds at the end date.",
+    "tags": [
+     {
+      "id": "1",
+      "label": "Politics",
+      "slug": "politics"
+     }
+    ],
+    "events": [
+     {
+      "id": "7490",
+      "slug": "ev-7490",
+      "title": "Event",
+      "negRisk": false
+     }
+    ],
+    "umaResolutionStatus": "resolved"
+   },
+   {
+    "id": "491",
+    "question": "Old resolved no",
+    "conditionId": "0x00000000000000000000000000000000000000000000000000000000000001eb",
+    "slug": "m-491",
+    "endDate": "2026-11-30T06:07:00Z",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0\", \"1\"]",
+    "clobTokenIds": "[\"903\", \"904\"]",
+    "active": true,
+    "closed": true,
+    "archived": false,
+    "acceptingOrders": false,
+    "enableOrderBook": true,
+    "bestBid": 0.0,
+    "bestAsk": 1.0,
+    "lastTradePrice": 0.0,
+    "spread": 1.0,
+    "volume": "0.0",
+    "volumeNum": 0.0,
+    "volume24hr": 0.0,
+    "liquidity": "0.0",
+    "liquidityNum": 0.0,
+    "orderMinSize": 5,
+    "orderPriceMinTickSize": 0.01,
+    "feesEnabled": true,
+    "negRisk": false,
+    "description": "This market resolves to Yes if the stated condition holds at the end date.",
+    "tags": [
+     {
+      "id": "1",
+      "label": "Politics",
+      "slug": "politics"
+     }
+    ],
+    "events": [
+     {
+      "id": "7491",
+      "slug": "ev-7491",
+      "title": "Event",
+      "negRisk": false
+     }
+    ],
+    "umaResolutionStatus": "resolved"
+   }
+  ],
+  "false": []
+ }
+}
