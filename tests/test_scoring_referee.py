@@ -111,4 +111,5 @@ def test_referee_idle_rule_and_vacancies():
     acc2 = {"F0": {"pos": {}, "orders": [], "fc_n": 1}, "F1": {"pos": {}, "orders": [], "fc_n": 9, "fc_at_fill": 2}}
     assert [(b, r) for b, r, _ in referee.daily_cull(c, roster2, {}, stats2, acc2, now)] == [("F1", "idle")]
     v = referee.vacancies(c, roster, {"D0": {"status": "culled"}})
-    assert v == {"kalshi": 20, "polymarket": 20, "derivs": 18}
+    n = c["desks"]["derivs"]["target_bots"]
+    assert v == {"kalshi": c["desks"]["kalshi"]["target_bots"], "polymarket": c["desks"]["polymarket"]["target_bots"], "derivs": n - 2}
