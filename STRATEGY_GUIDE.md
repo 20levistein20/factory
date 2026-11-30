@@ -97,8 +97,8 @@ Quantities: whole contracts on binaries, coins on perps, contracts on options. M
 * A resting order fills only if the market crosses it, or a trade prints **through** its price.
   Every maker fill is adversely selected. There are no fills from uninformed flow at your price.
 * Fees on every fill. Kalshi taker `ceil(0.07 * C * P * (1-P))`, about 1.75c per contract at 50c.
-  Polymarket taker `C * rate * P * (1-P)` with rate 0.04-0.07 by category (geopolitics free),
-  makers free. Hyperliquid 4.5 bps taker. Deribit perps 5 bps, options 3 bps of index capped at
+  Polymarket taker `C * rate * P * (1-P)` with the rate read from each market's own fee schedule
+  (0.01 to 0.05 when the arena opened, geopolitics free), makers free. Hyperliquid 4.5 bps taker. Deribit perps 5 bps, options 3 bps of index capped at
   12.5% of premium. An edge smaller than fee plus half-spread is not an edge.
 * Risk limits (orders are clipped, not rejected): binary desks are cash-funded, max 20% of equity
   per market and 35% per event, 40 positions. Derivatives: 3x gross leverage, 1.5x per instrument,

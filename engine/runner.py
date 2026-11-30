@@ -147,7 +147,18 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
                     write_json(cache_p, cache)
             except Exception:
                 pass
-        snapshot = fetch_all(cfg, now, held_ids(accounts), cache.get("series"), http)
+        far_p = st.data / "cache" / "kalshi_far.json"
+        far = read_json(far_p, {"ts": 0, "tickers": []})
+        if now - far.get("ts", 0) > 86400:        # once a day: find the liquid markets beyond the near window
+            try:
+                from .adapters import kalshi
+                found = kalshi.discover_far(cfg, now, http)
+                if found["tickers"] or not far.get("tickers"):
+                    far = dict(found, ts=now)
+                    write_json(far_p, far)
+            except Exception:
+                pass
+        snapshot = fetch_all(cfg, now, held_ids(accounts), cache.get("series"), http, far.get("tickers") or ())
     snap = snapshot
     snap["ts"] = now
     view = build_view(snap)

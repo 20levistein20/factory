@@ -19,10 +19,10 @@ def _guard(fn, *a, **k):
                 "ms": int((time.time() - t0) * 1000)}
 
 
-def fetch_all(cfg, now, must=(), series_meta=None, http=http_json):
+def fetch_all(cfg, now, must=(), series_meta=None, http=http_json, kalshi_far=()):
     must = set(must)
     with ThreadPoolExecutor(max_workers=3) as ex:
-        fk = ex.submit(_guard, kalshi.fetch, cfg, now, must, series_meta, http)
+        fk = ex.submit(_guard, kalshi.fetch, cfg, now, must, series_meta, http, kalshi_far)
         fp = ex.submit(_guard, polymarket.fetch, cfg, now, must, http)
         fd = ex.submit(_guard, derivs.fetch, cfg, now, must, http, kalshi.fetch_perps_reference)
         k, p, d = fk.result(), fp.result(), fd.result()

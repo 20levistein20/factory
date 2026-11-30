@@ -149,8 +149,37 @@ def fetch_series_meta(cfg, http=http_json):
     return out
 
 
-def fetch(cfg, now, must=(), series_meta=None, http=http_json):
-    """Returns {'ok', 'markets', 'resolved', 'rules', 'stats', 'err'}."""
+def discover_far(cfg, now, http=http_json):
+    """Tickers of the most traded markets closing AFTER the near window. Kalshi lists tens of thousands of
+    open markets and cannot sort by volume, so the per-tick scan only covers the next few days; this
+    slower pass runs once a day and its result is fetched by ticker on every tick."""
+    u = cfg["universe"]["kalshi"]
+    params = {"limit": 1000, "mve_filter": "exclude", "min_close_ts": int(now + u["horizon_days"] * 86400),
+              "max_close_ts": int(now + u["far_days"] * 86400)}
+    best, cursor, pages, seen = [], "", 0, 0
+    for _ in range(u["discovery_max_pages"]):
+        q = dict(params)
+        if cursor:
+            q["cursor"] = cursor
+        try:
+            j = _get(u["base"], u.get("base_alt"), "/markets", q, http)
+        except HttpError:
+            break
+        pages += 1
+        for m in j.get("markets") or []:
+            seen += 1
+            v = fnum(m.get("volume_24h_fp"), 0.0)
+            if m.get("status") == "active" and v >= u["discovery_min_vol24"] and m.get("ticker"):
+                best.append((v, m["ticker"]))
+        cursor = j.get("cursor") or ""
+        if not cursor:
+            break
+    best.sort(reverse=True)
+    return {"tickers": [t for _, t in best[: u["discovery_keep"]]], "pages": pages, "seen": seen, "truncated": bool(cursor)}
+
+
+def fetch(cfg, now, must=(), series_meta=None, http=http_json, far=()):
+    """Returns {'ok', 'markets', 'resolved', 'rules', 'stats', 'err'}. `far` = tickers from discover_far."""
     u = cfg["universe"]["kalshi"]
     t0 = time.time()
     stats = {"pages": 0, "raw": 0, "truncated": False}
@@ -186,6 +215,16 @@ def fetch(cfg, now, must=(), series_meta=None, http=http_json):
                     always.add(m["ticker"])
         except HttpError:
             stats.setdefault("series_errors", []).append(s)
+    far = [t for t in far if t not in raw]
+    for i in range(0, len(far), 100):
+        try:
+            j = _get(u["base"], u.get("base_alt"), "/markets", {"tickers": ",".join(far[i:i + 100]), "limit": 1000}, http)
+            for m in j.get("markets") or []:
+                if m.get("ticker"):
+                    raw[m["ticker"]] = m
+        except HttpError:
+            stats["far_errors"] = stats.get("far_errors", 0) + 1
+    stats["far"] = len(far)
     stats["raw"] = len(raw)
     # held markets that are no longer listed: fetch them for quotes and results
     resolved = {}

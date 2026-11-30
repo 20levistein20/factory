@@ -51,7 +51,7 @@
   },
   "fees": {
     "_asof": "2026-11-30",
-    "_sources": "Kalshi fee schedule (taker 0.07, maker 0.0175 on designated series); Polymarket docs trading/fees (taker by category, makers free); Hyperliquid and Deribit base-tier schedules. Verify monthly.",
+    "_sources": "Kalshi fee schedule (taker 0.07, maker 0.0175 on designated series; per-series fee type and multiplier read from GET /series). Polymarket: each market's own feeSchedule from the Gamma API (live on 2026-11-30: rate 0.01 on economics, politics and crypto markets, 0.05 on sports, tech and election markets, none on geopolitics); by_category below is only a conservative fallback for a market that carries no schedule. Hyperliquid and Deribit base-tier schedules. Verify monthly.",
     "kalshi": {
       "taker": 0.07,
       "maker": 0.0175
@@ -88,8 +88,8 @@
     "kalshi": {
       "base": "https://api.elections.kalshi.com/trade-api/v2",
       "base_alt": "https://external-api.kalshi.com/trade-api/v2",
-      "horizon_days": 14,
-      "max_pages": 60,
+      "horizon_days": 3,
+      "max_pages": 40,
       "max_markets": 500,
       "min_vol24": 50,
       "max_spread": 0.2,
@@ -102,7 +102,11 @@
         "KXCPI",
         "KXHIGHNY",
         "KXHIGHCHI"
-      ]
+      ],
+      "far_days": 400,
+      "discovery_max_pages": 100,
+      "discovery_min_vol24": 200,
+      "discovery_keep": 400
     },
     "polymarket": {
       "gamma": "https://gamma-api.polymarket.com",

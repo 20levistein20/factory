@@ -109,3 +109,14 @@ def test_fetch_all_survives_a_dead_venue():
     snap = fetch_all(cfg(), NOW, http=flaky)
     h = health_of(snap)
     assert h["kalshi"]["ok"] and h["derivs"]["ok"] and not h["polymarket"]["ok"] and "boom" in h["polymarket"]["err"]
+
+
+def test_kalshi_far_discovery_ranks_by_volume_and_fetch_uses_it():
+    http = fake_http()
+    c = cfg()
+    found = kalshi.discover_far(c, NOW, http)
+    assert found["pages"] == 2 and not found["truncated"]
+    assert found["tickers"][:2] == ["KXNFLGAME-26DEC06-KC", "KXFED-26DEC-T3.75"]      # 250k and 33k contracts in 24h
+    assert "KXDEAD-26DEC-NOBID" not in found["tickers"]                                # under the discovery volume floor
+    out = kalshi.fetch(c, NOW, far=["KXOLD-26NOV30-YES"], http=http)                   # a far ticker is fetched by name
+    assert out["ok"] and out["stats"]["far"] == 1
