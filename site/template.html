@@ -115,6 +115,33 @@ td.rank{font-family:var(--display);font-weight:700;font-size:20px;color:var(--in
 .spark{display:block}
 .empty{padding:28px 16px;color:var(--ink-2);text-align:center}
 
+
+/* floor: every seat in the factory, in a fixed place */
+.floor{display:flex;flex-direction:column;gap:14px;padding:14px 16px 18px}
+.hq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hqbox{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--surface-2);display:flex;flex-direction:column;gap:2px;min-width:0}
+.hqbox b{font-family:var(--display);font-size:17px;text-transform:uppercase;letter-spacing:.02em}
+.room{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.room > header{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:10px 12px;background:var(--surface-2);border-bottom:1px solid var(--line-soft)}
+.room > header h3{display:flex;align-items:center;gap:8px;text-transform:uppercase}
+.room > header .sp{margin-left:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.seats{display:grid;grid-template-columns:repeat(auto-fill,minmax(136px,1fr));gap:8px;padding:12px}
+.seat{border:1px solid var(--line);border-radius:8px;padding:8px 9px;background:var(--surface);cursor:pointer;display:flex;flex-direction:column;gap:5px;text-align:left;min-width:0;font:inherit;color:inherit}
+.seat:hover{border-color:var(--ink-3);background:var(--surface-2)}
+.seat .row{display:flex;align-items:center;gap:5px;justify-content:space-between;min-width:0}
+.seat .who{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.lamp{width:9px;height:9px;border-radius:50%;flex:none;background:var(--ink-3)}
+.lamp.up{background:var(--good)} .lamp.down{background:var(--crit)}
+.tag{font-size:10.5px;font-weight:600;letter-spacing:.03em;border:1px solid var(--line);border-radius:4px;padding:0 4px;color:var(--ink-2);white-space:nowrap}
+.tag.live{background:var(--chip);color:var(--chip-ink);border-color:var(--chip)}
+.seat .nm{font-size:12.5px;font-weight:600;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:2.5em}
+.seat .spark{width:100%;height:22px}
+.seat.notice{border-color:var(--warn);box-shadow:inset 3px 0 0 var(--warn)}
+.seat.dead{border-style:dashed;color:var(--ink-3)}
+.seat.open{border-style:dashed;align-items:center;justify-content:center;color:var(--ink-3);cursor:default;min-height:112px;font-size:12.5px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--ink-2);font-size:12.5px;align-items:center}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+
 /* league */
 .league{display:flex;flex-direction:column;gap:14px}
 .lg h3{margin-bottom:6px}
@@ -163,7 +190,7 @@ td.rank{font-family:var(--display);font-weight:700;font-size:20px;color:var(--in
 .grave p{margin:0;max-width:70ch}
 footer{color:var(--ink-3);font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
 [hidden]{display:none !important}
-@media (max-width:980px){ .kpis{grid-template-columns:repeat(3,minmax(0,1fr))} .two{grid-template-columns:minmax(0,1fr)} .stats{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media (max-width:980px){ .hq{grid-template-columns:minmax(0,1fr)} .kpis{grid-template-columns:repeat(3,minmax(0,1fr))} .two{grid-template-columns:minmax(0,1fr)} .stats{grid-template-columns:repeat(3,minmax(0,1fr))} }
 @media (max-width:640px){
   .wrap{padding:16px 16px 40px} h1{font-size:32px} .kpis{grid-template-columns:repeat(2,minmax(0,1fr))} .kpi .value{font-size:28px}
   .stamp{align-items:flex-start} .hide-s{display:none} th,td{padding:8px 6px} .bot{min-width:150px}
@@ -188,6 +215,25 @@ footer{color:var(--ink-3);font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 1
   <div id="banner" class="banner" hidden></div>
   <div class="desks" id="desks"></div>
   <div class="grid kpis" id="kpis"></div>
+  <section class="panel">
+    <header style="padding-bottom:10px">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" data-view="floor" id="tab-floor">Floor</button>
+        <button class="tab" role="tab" data-view="board" id="tab-board">Board</button>
+        <button class="tab" role="tab" data-view="graveyard" id="tab-graveyard">Graveyard</button>
+        <button class="tab" role="tab" data-view="rules" id="tab-rules">Rules</button>
+      </div>
+      <span class="muted" id="board-note"></span>
+    </header>
+    <div id="view-floor"><div class="floor" id="floor"></div></div>
+    <div id="view-board" hidden>
+      <div class="filters" id="filters"></div>
+      <div class="scroll"><table id="board"><thead></thead><tbody></tbody></table></div>
+      <div class="empty" id="board-empty" hidden>No bots match these filters.</div>
+    </div>
+    <div id="view-graveyard" hidden><div class="body"><div class="grave" id="grave"></div></div></div>
+    <div id="view-rules" hidden><div class="body"><div class="rules" id="rules"></div></div></div>
+  </section>
   <div class="grid two">
     <section class="panel">
       <header><h2>Arena profit and loss</h2><span class="muted" id="curve-note"></span></header>
@@ -198,23 +244,6 @@ footer{color:var(--ink-3);font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 1
       <div class="body league" id="league"></div>
     </section>
   </div>
-  <section class="panel">
-    <header style="padding-bottom:10px">
-      <div class="tabs" role="tablist">
-        <button class="tab" role="tab" data-view="board" id="tab-board">Board</button>
-        <button class="tab" role="tab" data-view="graveyard" id="tab-graveyard">Graveyard</button>
-        <button class="tab" role="tab" data-view="rules" id="tab-rules">Rules</button>
-      </div>
-      <span class="muted" id="board-note"></span>
-    </header>
-    <div id="view-board">
-      <div class="filters" id="filters"></div>
-      <div class="scroll"><table id="board"><thead></thead><tbody></tbody></table></div>
-      <div class="empty" id="board-empty" hidden>No bots match these filters.</div>
-    </div>
-    <div id="view-graveyard" hidden><div class="body"><div class="grave" id="grave"></div></div></div>
-    <div id="view-rules" hidden><div class="body"><div class="rules" id="rules"></div></div></div>
-  </section>
   <footer>
     <span>No real orders are placed. Every fill is simulated against quotes that were displayed at the time, with venue fees.</span>
     <span id="foot"></span>
@@ -236,8 +265,8 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const SVG = "http://www.w3.org/2000/svg";
 const svg = (tag, attrs) => { const e = document.createElementNS(SVG, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
 let D = null;
-const S = { view: "board", desk: "all", species: "all", model: "all", sort: "rank", dir: -1, bot: null };
-const VIEWS = ["board", "graveyard", "rules"];
+const S = { view: "floor", desk: "all", species: "all", model: "all", sort: "rank", dir: -1, bot: null };
+const VIEWS = ["floor", "board", "graveyard", "rules"];
 const DESK_LABEL = { kalshi: "Kalshi", polymarket: "Polymarket", derivs: "Crypto derivatives" };
 
 /* ---------- formatting ---------- */
@@ -279,7 +308,7 @@ function lineChart(host, pts, opt) {
     ax.append(svg("line", { class: "gridline", x1: m.l, x2: W - m.r, y1: y(t), y2: y(t) }));
     const tx = svg("text", { x: m.l - 8, y: y(t) + 4, "text-anchor": "end" }); tx.textContent = opt.fmt(t); ax.append(tx);
   }
-  const span = xs[xs.length - 1] - xs[0], nx = Math.max(2, Math.min(6, Math.floor((W - m.l - m.r) / 110)));
+  const span = xs[xs.length - 1] - xs[0], nx = Math.max(1, Math.min(6, Math.floor((W - m.l - m.r) / (span < 3 * 86400 ? 190 : 110))));
   for (let i = 0; i <= nx; i++) {
     const t = xs[0] + span * i / nx, tx = svg("text", { x: x(t), y: H - 6, "text-anchor": i === 0 ? "start" : i === nx ? "end" : "middle" });
     tx.textContent = dt(t, span < 3 * 86400); ax.append(tx);
@@ -428,6 +457,54 @@ function renderBoard() {
   const hasProv = rows.some(b => b.sharpe == null && b.sharpe_prov != null);
   $("#board-note").textContent = S.view === "board" ? "Ranked by Sharpe once a bot has 5 daily bars, newer bots by return." + (hasProv ? " * provisional" : "") : "";
 }
+function renderFloor() {
+  const host = $("#floor"); host.textContent = "";
+  const a = D.arena, vacs = a.vacancies || {};
+  const hq = el("div", "hq");
+  const box = (t, l1, l2) => { const b = el("div", "hqbox"); b.append(el("b", null, t), el("div", "muted", l1), el("div", "dim", l2)); hq.append(b); };
+  box("The Clock", a.last_tick ? `Tick ${a.tick_no}, ${ago(a.last_tick)}` : "Waiting for the first tick", `Runs every bot every ${a.tick_minutes} minutes on GitHub Actions`);
+  box("The Referee", `${D.graveyard.length} removed so far · ${Object.values(vacs).reduce((x, y) => x + y, 0)} open seats`, "Code that removes losers once a day");
+  box("Commissioner Shannon", "Head of the arena (Fable) · reports daily at 5:41 AM Central", a.review_date ? `Desk review ${a.review_date} · decision ${a.decision_date}` : "");
+  host.append(hq);
+  const lg = el("div", "legend");
+  const key = (node, text) => { const sp = el("span"); sp.append(node, document.createTextNode(text)); lg.append(sp); };
+  key(el("i", "lamp up"), "making money"); key(el("i", "lamp down"), "losing money"); key(el("i", "lamp"), "flat");
+  key(el("span", "tag", "Q"), "quant code"); key(el("span", "tag", "F"), "live forecaster"); key(el("span", "tag", "O"), "Opus 5.5"); key(el("span", "tag", "S"), "Sonnet 5.5");
+  key(el("span", "tag live", "traded"), "filled on the last tick");
+  host.append(lg);
+  for (const d of D.desks) {
+    const mine = D.bots.filter(b => b.desk === d.id).sort((x, y) => x.id.localeCompare(y.id));
+    const room = el("section", "room"), head = el("header"), h = el("h3");
+    h.append(el("span", "dot " + d.id), document.createTextNode(d.label)); head.append(h);
+    if (d.manager) head.append(el("span", "muted", `${d.manager} (Fable) · shift every 2 hours`));
+    const sp = el("div", "sp"), pnl = mine.reduce((x, b) => x + (b.pnl || 0), 0);
+    const up = mine.filter(b => b.pnl > 0).length, dn = mine.filter(b => b.pnl < 0).length;
+    sp.append(el("span", "muted num", `${up} up · ${dn} down`), delta(pnl, signedMoney(pnl)));
+    if (d.ok != null) { const p = el("span", "pill " + (d.ok ? "good" : "bad")); p.append(el("i", null, d.ok ? "✓" : "✕"), document.createTextNode(d.ok ? "Data ok" : "Data down")); sp.append(p); }
+    head.append(sp); room.append(head);
+    const seats = el("div", "seats");
+    for (const b of mine) {
+      const dead = !(b.status === "active" || b.status === "pending");
+      const busy = !dead && b.last_fill && a.last_tick && b.last_fill >= a.last_tick - 90;
+      const t = el("button", "seat" + (dead ? " dead" : "") + (b.badge === "on notice" ? " notice" : "")); t.type = "button";
+      t.setAttribute("aria-label", `${b.id} ${b.name}, ${dead ? "removed" : pct(b.pnl_pct)}`);
+      t.onclick = () => { location.hash = b.id; };
+      const r1 = el("div", "row"), who = el("span", "who"), tags = el("span"); tags.style.display = "flex"; tags.style.gap = "4px";
+      who.append(el("i", "lamp " + (dead ? "" : b.pnl > 0 ? "up" : b.pnl < 0 ? "down" : "")), document.createTextNode(b.id));
+      const sg = el("span", "tag", b.species === "forecaster" ? "F" : "Q"); sg.title = b.species === "forecaster" ? "Live forecaster" : "Quant code";
+      const mg = el("span", "tag", (b.model || "").startsWith("opus") ? "O" : (b.model || "").startsWith("sonnet") ? "S" : "–"); mg.title = modelLabel(b.model);
+      tags.append(sg, mg);
+      r1.append(who, tags);
+      const r3 = el("div", "row");
+      if (dead) r3.append(el("span", "dim", "Removed: " + (b.reason || "")));
+      else { r3.append(delta(b.pnl_pct, pct(b.pnl_pct))); if (busy) r3.append(el("span", "tag live", "traded")); else if (b.badge === "on notice") r3.append(el("span", "tag", "on notice")); else if (b.npos) r3.append(el("span", "dim num", b.npos + " open")); }
+      t.append(r1, el("div", "nm", b.name || b.id), r3, spark(b.curve, a.start_cash));
+      seats.append(t);
+    }
+    for (let i = 0; i < (vacs[d.id] || 0); i++) seats.append(el("div", "seat open", "Open seat"));
+    room.append(seats); host.append(room);
+  }
+}
 function renderGrave() {
   const g = $("#grave"); g.textContent = "";
   if (!D.graveyard.length) { g.append(el("div", "empty", "No bot has been removed yet. The Referee makes its first cuts once bots are 7 days old.")); return; }
@@ -505,14 +582,14 @@ function closeBot() { S.bot = null; $("#overlay").classList.remove("open"); }
 function setView(v) {
   S.view = VIEWS.includes(v) ? v : "board";
   for (const x of VIEWS) { $("#view-" + x).hidden = x !== S.view; $("#tab-" + x).setAttribute("aria-selected", x === S.view); }
-  $("#board-note").textContent = ""; if (S.view === "board") renderBoard();
+  $("#board-note").textContent = S.view === "floor" ? "Every seat in the factory. Click a bot to open it." : ""; if (S.view === "board") renderBoard();
 }
 function route() {
   const h = (location.hash || "").replace(/^#/, "");
   if (D && D.bots.some(b => b.id === h)) { openBot(h); return; }
   closeBot(); setView(h || S.view);
 }
-function renderAll() { ranked(); renderTop(); renderLeague(); renderFilters(); renderBoard(); renderGrave(); renderRules(); route(); }
+function renderAll() { ranked(); renderTop(); renderLeague(); renderFloor(); renderFilters(); renderBoard(); renderGrave(); renderRules(); route(); }
 async function load() {
   try { const r = await fetch("data.json", { cache: "no-store" }); if (!r.ok) throw new Error(r.status); D = await r.json(); }
   catch (e) { if (window.__DATA__) D = window.__DATA__; else { $("#subtitle").textContent = "The scoreboard data could not be loaded. It is rebuilt at every tick; reload in a few minutes."; return; } }
