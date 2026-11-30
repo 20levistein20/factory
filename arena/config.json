@@ -4,17 +4,17 @@
   "desks": {
     "kalshi": {
       "plant": "ka",
-      "target_bots": 20,
+      "target_bots": 30,
       "label": "Kalshi"
     },
     "polymarket": {
       "plant": "po",
-      "target_bots": 20,
+      "target_bots": 30,
       "label": "Polymarket"
     },
     "derivs": {
       "plant": "dv",
-      "target_bots": 20,
+      "target_bots": 30,
       "label": "Crypto derivatives"
     }
   },
@@ -159,7 +159,7 @@
     "max_drawdown": 0.15
   },
   "llm": {
-    "forecasters_per_shift": 3,
+    "forecasters_per_shift": 8,
     "builders_per_shift_max": 2,
     "forecast_max_markets": 12,
     "forecast_ttl_hours": 12,

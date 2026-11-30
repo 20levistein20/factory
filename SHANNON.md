@@ -7,8 +7,9 @@ Cap: 25 minutes.
 
 ## Clock in
 
-1. Attach the repo: call `add_repo` with owner `20levistein20`, repo `factory`, access `push`. Clone
-   it as the tool result says and `cd` into it.
+1. The repo is already cloned in your working folder: `cd` into the `factory` folder (it holds
+   `FACTORY.md`) and `git pull`. Only if it is not there, call `add_repo` with owner `20levistein20`,
+   repo `factory`, access `push`, and clone it as the tool result says.
 2. `bash scripts/sync_data.sh`. If there is no data branch, the engine has never ticked: say so in
    the report, notify the owner, clock out.
 3. `python3 scripts/arena_report.py` and `python3 scripts/desk.py all`.

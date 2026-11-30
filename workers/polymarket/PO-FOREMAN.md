@@ -2,7 +2,7 @@
 
 - role: supervisor on the polymarket desk
 - model: Fable
-- job: Runs the Polymarket shift: briefs the forecasters, retires the dead, fills seats, keeps the desk's data healthy.
+- job: Runs the Polymarket shift: briefs the forecasters, retires the dead, fills forecaster seats, keeps the desk's data healthy.
 - output each run: plants/polymarket/shifts/<UTC date>-<HHMM>.md
 - acceptance check: a shift file every run; tests green
 - reports to: Commissioner Shannon

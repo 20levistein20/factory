@@ -13,9 +13,9 @@ driven by Opus 5.5 and Sonnet 5.5 agents. No real orders, no credentials, no sec
 
 | Desk | Manager | Seats |
 |---|---|---|
-| Kalshi | Foreman Keynes, every 2 hours | 12 quant bots, 8 forecasters |
-| Polymarket | Foreman Bayes, every 2 hours | 12 quant bots, 8 forecasters |
-| Crypto derivatives | Foreman Black, every 2 hours | 12 quant bots, 8 strategists |
+| Kalshi | Foreman Keynes, every hour, plus a Lab every hour | 22 quant bots, 8 forecasters |
+| Polymarket | Foreman Bayes, every hour, plus a Lab every hour | 22 quant bots, 8 forecasters |
+| Crypto derivatives | Foreman Black, every hour, plus a Lab every hour | 22 quant bots, 8 strategists |
 
 Commissioner Shannon reports daily in `reports/`.
 

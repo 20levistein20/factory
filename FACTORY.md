@@ -14,9 +14,9 @@ HQ      Commissioner Shannon (Fable, daily)      reads every desk, keeps the kil
         The Clock (GitHub Actions, every 30 min) pulls live data, runs all 60 bots, records everything
 
 Desk                    Manager (Fable, every 2 h)   Seats
-ka  Kalshi              Foreman Keynes               12 quant + 8 forecasters
-po  Polymarket          Foreman Bayes                12 quant + 8 forecasters
-dv  Crypto derivatives  Foreman Black                12 quant + 8 strategists
+ka  Kalshi              Foreman Keynes               22 quant + 8 forecasters
+po  Polymarket          Foreman Bayes                22 quant + 8 forecasters
+dv  Crypto derivatives  Foreman Black                22 quant + 8 strategists
 ```
 
 Each desk also has a researcher (`XX-R`, Sonnet 5.5, every third shift) and a processor (`XX-P1`,
@@ -145,11 +145,18 @@ No first-dollar date is set. The earliest a bot can clear the paper bar is 2026-
 
 ## Usage
 
-The 60 bots trade on GitHub Actions and cost no Claude usage. Usage is spent by 37 scheduled
-sessions a day: each desk manager every 2 hours (36) and the Head once. A manager shift spawns
-3 forecaster agents, plus up to 2 builders when seats are open and a researcher every third shift.
-To spend less, change the three managers' schedules to every 4 or 6 hours, or lower
-`llm.forecasters_per_shift` in `arena/config.json`.
+The bots trade on GitHub Actions and cost no Claude usage. While the repository is public the fast
+loop (`.github/workflows/loop.yml`) ticks every 2 minutes around the clock: every bot is marked,
+settled and kill-checked, resting orders fill, and forecasters plus the quant bots cleared by the
+churn test (`scripts/cadence_check.py`) act. The other quant bots act on the 30-minute slow clock.
+While the repository is private the half-hourly `tick.yml` is the engine instead.
+
+Claude usage is spent by 145 scheduled sessions a day: each desk manager every hour, each desk Lab
+every hour, and the Head once. A manager shift briefs all 8 forecaster agents. A Lab shift runs two
+researchers and two builders. The owner asked for this ("working nonstop until the usage runs
+out"), so the sessions will use whatever the plan allows and will pause when it is spent.
+To spend less: pause the three Lab schedules first, then move the managers to every 2 or 4 hours,
+or lower `llm.forecasters_per_shift` in `arena/config.json`.
 
 ## The screen
 

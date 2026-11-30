@@ -76,6 +76,18 @@ def main(strict):
                                 (f"{pre}-R researcher", "researcher"), (f"{pre}-P1 processor", "processor"), ("Retire the dead", "the retired")):
                 if needle not in every:
                     errs.append(f"{desk}: no shift step for {who} in {mf.name}")
+        lab = d.get("lab")
+        if lab:
+            lf = ROOT / (lab.get("file") or "missing")
+            if not lf.exists():
+                errs.append(f"{desk}: lab file {lab.get('file')} is missing")
+            else:
+                lt = lf.read_text(encoding="utf-8")
+                for s in ("## Clock in", "## Every shift", "## Rules", "## Clock out", f"{PREFIX[desk]}-R researcher", "Builders", f"{PREFIX[desk]}-P1 processor", "Seat or bench"):
+                    if s not in lt:
+                        errs.append(f"{desk}: {lf.name} has no '{s}'")
+            if strict and not lab.get("trigger_id"):
+                errs.append(f"{desk}: the lab has no schedule")
         for f in ("LESSONS.md", "NOTES.md", "verdicts.jsonl"):
             if not (ROOT / "plants" / desk / f).exists():
                 errs.append(f"{desk}: plants/{desk}/{f} is missing")

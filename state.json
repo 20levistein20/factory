@@ -82,8 +82,8 @@
    "manager": "Foreman Keynes",
    "manager_file": "plants/kalshi/KEYNES.md",
    "schedule": {
-    "cadence": "every 2 hours",
-    "cron": "CRON_TZ=America/Chicago 14 */2 * * *",
+    "cadence": "every hour",
+    "cron": "14 * * * *",
     "cap_minutes": 25,
     "trigger_id": "trig_01TYYJck7a6pDpKxMhywJPUp",
     "enabled": true,
@@ -95,7 +95,7 @@
     "name": "Foreman Keynes",
     "role": "supervisor",
     "model": "fable",
-    "job": "Runs the Kalshi shift: briefs the forecasters, retires the dead, fills seats, keeps the desk's data healthy.",
+    "job": "Runs the Kalshi shift: briefs the forecasters, retires the dead, fills forecaster seats, keeps the desk's data healthy.",
     "output": "plants/kalshi/shifts/<UTC date>-<HHMM>.md",
     "check": "a shift file every run; tests green",
     "reports_to": "Commissioner Shannon",
@@ -128,14 +128,14 @@
    },
    "minions": {
     "source": "arena/roster.json",
-    "seats": 20,
+    "seats": 30,
     "mix": {
-     "quant": 12,
+     "quant": 22,
      "forecaster": 8
     },
     "models": {
-     "opus-5.5": 10,
-     "sonnet-5.5": 10
+     "opus-5.5": 15,
+     "sonnet-5.5": 15
     }
    },
    "processing": {
@@ -152,7 +152,20 @@
     "edit a seated strategy file",
     "present simulated results as performance"
    ],
-   "data_terms": "Kalshi public Trade API v2 market-data endpoints (no authentication); docs.kalshi.com"
+   "data_terms": "Kalshi public Trade API v2 market-data endpoints (no authentication); docs.kalshi.com",
+   "lab": {
+    "file": "plants/kalshi/LAB.md",
+    "job": "Runs two researchers and two builders every hour, admits their strategies, seats them in open quant seats and keeps a bench of challengers.",
+    "output": "plants/kalshi/lab/<UTC date>-<HHMM>.md",
+    "check": "a lab file every hour; every seated strategy has a ship verdict",
+    "model": "fable",
+    "cadence": "every hour",
+    "cron": "44 * * * *",
+    "cap_minutes": 25,
+    "trigger_id": null,
+    "enabled": false,
+    "name": "Arena: Kalshi lab"
+   }
   },
   "polymarket": {
    "plant": "po",
@@ -171,8 +184,8 @@
    "manager": "Foreman Bayes",
    "manager_file": "plants/polymarket/BAYES.md",
    "schedule": {
-    "cadence": "every 2 hours",
-    "cron": "CRON_TZ=America/Chicago 54 */2 * * *",
+    "cadence": "every hour",
+    "cron": "54 * * * *",
     "cap_minutes": 25,
     "trigger_id": "trig_01DpyCtaKcVtQUrf3NsGMQU1",
     "enabled": true,
@@ -184,7 +197,7 @@
     "name": "Foreman Bayes",
     "role": "supervisor",
     "model": "fable",
-    "job": "Runs the Polymarket shift: briefs the forecasters, retires the dead, fills seats, keeps the desk's data healthy.",
+    "job": "Runs the Polymarket shift: briefs the forecasters, retires the dead, fills forecaster seats, keeps the desk's data healthy.",
     "output": "plants/polymarket/shifts/<UTC date>-<HHMM>.md",
     "check": "a shift file every run; tests green",
     "reports_to": "Commissioner Shannon",
@@ -217,14 +230,14 @@
    },
    "minions": {
     "source": "arena/roster.json",
-    "seats": 20,
+    "seats": 30,
     "mix": {
-     "quant": 12,
+     "quant": 22,
      "forecaster": 8
     },
     "models": {
-     "opus-5.5": 10,
-     "sonnet-5.5": 10
+     "opus-5.5": 15,
+     "sonnet-5.5": 15
     }
    },
    "processing": {
@@ -241,7 +254,20 @@
     "edit a seated strategy file",
     "present simulated results as performance"
    ],
-   "data_terms": "Polymarket Gamma and CLOB public read endpoints; docs.polymarket.com, within published rate limits"
+   "data_terms": "Polymarket Gamma and CLOB public read endpoints; docs.polymarket.com, within published rate limits",
+   "lab": {
+    "file": "plants/polymarket/LAB.md",
+    "job": "Runs two researchers and two builders every hour, admits their strategies, seats them in open quant seats and keeps a bench of challengers.",
+    "output": "plants/polymarket/lab/<UTC date>-<HHMM>.md",
+    "check": "a lab file every hour; every seated strategy has a ship verdict",
+    "model": "fable",
+    "cadence": "every hour",
+    "cron": "24 * * * *",
+    "cap_minutes": 25,
+    "trigger_id": null,
+    "enabled": false,
+    "name": "Arena: Polymarket lab"
+   }
   },
   "derivs": {
    "plant": "dv",
@@ -260,8 +286,8 @@
    "manager": "Foreman Black",
    "manager_file": "plants/derivs/BLACK.md",
    "schedule": {
-    "cadence": "every 2 hours",
-    "cron": "CRON_TZ=America/Chicago 34 1-23/2 * * *",
+    "cadence": "every hour",
+    "cron": "34 * * * *",
     "cap_minutes": 25,
     "trigger_id": "trig_01JG29UMk8Fuin7uzcTHgE8r",
     "enabled": true,
@@ -273,7 +299,7 @@
     "name": "Foreman Black",
     "role": "supervisor",
     "model": "fable",
-    "job": "Runs the Crypto derivatives shift: briefs the strategists, retires the dead, fills seats, keeps the desk's data healthy.",
+    "job": "Runs the Crypto derivatives shift: briefs the strategists, retires the dead, fills forecaster seats, keeps the desk's data healthy.",
     "output": "plants/derivs/shifts/<UTC date>-<HHMM>.md",
     "check": "a shift file every run; tests green",
     "reports_to": "Commissioner Shannon",
@@ -306,14 +332,14 @@
    },
    "minions": {
     "source": "arena/roster.json",
-    "seats": 20,
+    "seats": 30,
     "mix": {
-     "quant": 12,
+     "quant": 22,
      "forecaster": 8
     },
     "models": {
-     "opus-5.5": 10,
-     "sonnet-5.5": 10
+     "opus-5.5": 15,
+     "sonnet-5.5": 15
     }
    },
    "processing": {
@@ -330,7 +356,20 @@
     "edit a seated strategy file",
     "present simulated results as performance"
    ],
-   "data_terms": "Hyperliquid public info API and Deribit public API v2 (official, unauthenticated market data); Kalshi margin market data as reference"
+   "data_terms": "Hyperliquid public info API and Deribit public API v2 (official, unauthenticated market data); Kalshi margin market data as reference",
+   "lab": {
+    "file": "plants/derivs/LAB.md",
+    "job": "Runs two researchers and two builders every hour, admits their strategies, seats them in open quant seats and keeps a bench of challengers.",
+    "output": "plants/derivs/lab/<UTC date>-<HHMM>.md",
+    "check": "a lab file every hour; every seated strategy has a ship verdict",
+    "model": "fable",
+    "cadence": "every hour",
+    "cron": "4 * * * *",
+    "cap_minutes": 25,
+    "trigger_id": null,
+    "enabled": false,
+    "name": "Arena: Crypto derivatives lab"
+   }
   }
  },
  "went_live": "2026-11-30T21:10Z (first tick on GitHub Actions)"
