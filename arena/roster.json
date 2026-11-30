@@ -981,6 +981,34 @@
    "author": "Sonnet 5.5 strategist, briefed every shift",
    "gen": 1,
    "seated": 1796071184
+  },
+  {
+   "id": "PO-021",
+   "name": "PM sports line coherence",
+   "desk": "polymarket",
+   "species": "quant",
+   "module": "arena.strategies.polymarket.sports_line_coherence",
+   "model": "opus-5.5",
+   "thesis": "Basketball spread and total ladders on Polymarket sit in separate thin books, so individual legs go stale off the smooth margin/total curve implied by their siblings; buying the cheap side of an off-curve leg (maker when the gap is under the fee) earns the gap as siblings and settlement pull it back. Wrong if, over 100+ fills, average settlement or exit value minus entry cost is below zero, i.e. the fitted sibling curve is no better a forecast than the leg's own quote.",
+   "params": {},
+   "cadence": "fast",
+   "author": "opus-5.5 agent",
+   "gen": 1,
+   "seated": 1796078073
+  },
+  {
+   "id": "PO-022",
+   "name": "Deadline decay NO",
+   "desk": "polymarket",
+   "species": "quant",
+   "module": "arena.strategies.polymarket.deadline_decay",
+   "model": "sonnet-5.5",
+   "thesis": "YES on mid-priced 'by <date>' questions (0.13-0.50) decays more slowly than the odds of nothing happening, so a small diversified basket of N tokens earns carry as deadlines pass. Wrong if the realised YES hit rate on our entries is not below the average YES mid paid, net of fees.",
+   "params": {},
+   "cadence": "fast",
+   "author": "sonnet-5.5 agent",
+   "gen": 1,
+   "seated": 1796078104
   }
  ]
 }
