@@ -1,0 +1,8 @@
+{
+ "bot": "DV-018",
+ "model": "sonnet-5.5",
+ "asof": 1796078394,
+ "snapshot_ts": 1796076849,
+ "views": [],
+ "note": "Flat: no one-sided positioning into this week's data (BTC funding at the +0.030 baseline, Deribit slightly negative, flat IV term structure); the December FOMC is Dec 7-9, past the one-week window, and fees of 0.045% a side make small event bets negative expectancy."
+}

@@ -1,39 +1,8 @@
 {
  "bot": "DV-015",
  "model": "opus-5.5",
- "asof": 1796074699,
- "snapshot_ts": 1796073368,
- "views": [
-  {
-   "id": "HL:SUI",
-   "why": "SUI's monthly vesting unlock falls on the 1st of each month. The Dec 1, 2025 tranche was 55.54M SUI, so Dec 1, 2026 is ~24h away and should add about 1.5% of float as supply. Short into and through the date, with SOL as the beta hedge. Shorts also collect funding (+0.022%/day). I have not seen the 2026 tranche size at the source: the figure is from last year's same monthly schedule. Wrong if SUI outperforms SOL by 8% through the unlock. Drop the view after Dec 2. Sized small because SUI volume i",
-   "src": [
-    "https://www.kucoin.com/news/flash/nine-major-token-unlocks-scheduled-for-dec-1-7-including-sui-ethena-and-capx"
-   ],
-   "expires": 1796117899,
-   "w": -0.1,
-   "stop": 0.08
-  },
-  {
-   "id": "HL:ENA",
-   "why": "Ethena's monthly team/investor vesting unlock lands around the 2nd of each month. The Dec 2, 2025 tranche was 94.19M ENA. That supply hits Dec 2, 2026 into a market already weak for alts (ENA flat on the day, BTC 58.6k). Short collects +0.03%/day funding. The size and date for 2026 are inferred from the recurring schedule, not confirmed. Wrong if ENA outperforms SOL by 8%. Drop the view after Dec 3.",
-   "src": [
-    "https://www.kucoin.com/news/flash/nine-major-token-unlocks-scheduled-for-dec-1-7-including-sui-ethena-and-capx"
-   ],
-   "expires": 1796117899,
-   "w": -0.08,
-   "stop": 0.08
-  },
-  {
-   "id": "HL:SOL",
-   "why": "This is the beta hedge for the SUI and ENA unlock shorts. BTC and ETH are not on the sheet, and SOL is the most liquid large-cap L1 here ($131m volume), so the book bets on the unlocks rather than on market direction. It pays 0.03%/day funding, roughly offset by the funding the two shorts collect. Close it when the shorts close. Wrong if SOL falls 10%: hitting this stop means a broad sell-off is swamping the pair.",
-   "src": [
-    "https://www.kucoin.com/news/flash/nine-major-token-unlocks-scheduled-for-dec-1-7-including-sui-ethena-and-capx"
-   ],
-   "expires": 1796117899,
-   "w": 0.18,
-   "stop": 0.1
-  }
- ],
- "note": "Small hedged unlock pair (short SUI Dec 1 and ENA Dec 2 vs long SOL). The 2026 unlock sizes are inferred from last year's monthly schedule and not confirmed at the source. Not shorting WLFI: -1.5%/day funding makes it too costly to short."
+ "asof": 1796078394,
+ "snapshot_ts": 1796076849,
+ "views": [],
+ "note": "Flat: closing SOL long, SUI and ENA shorts. SUI (12.97M, 0.31%, Dec 1) and ENA (40.63M, 0.38%, Dec 2) unlocks are too small to move price and fall due within 48h, and I found no dated SOL catalyst (Alpenglow went live Oct 21). The 9.92M HYPE 'unlock' on Dec 6 is the modelled schedule; Labs actually "
 }

@@ -1,49 +1,52 @@
 {
  "bot": "DV-013",
  "model": "opus-5.5",
- "asof": 1796075089,
- "snapshot_ts": 1796073368,
+ "asof": 1796078394,
+ "snapshot_ts": 1796076849,
  "views": [
   {
-   "id": "DRB:BTC-PERPETUAL",
-   "why": "Long leg of a market-neutral BTC pair across venues, equal and opposite to the HL:BTC short. Deribit sets funding from mark against index, and a negative rate means shorts pay longs. Mark 58611 is about 0.05% below the 58641 index, which matches the -0.077%/day on the sheet, so this long collects funding. Horizon 1-3 days: we collect funding on both legs (about 0.1%/day combined) while the two venue marks converge on the shared index. Wrong if the Deribit premium turns positive or the spread bet",
-   "src": [
-    "https://support.deribit.com/hc/en-us/articles/31424939178397-Funding-Specifications"
-   ],
-   "expires": 1796118289,
-   "w": 0.3,
-   "stop": 0.12
-  },
-  {
    "id": "HL:BTC",
-   "why": "Short leg of the BTC venue pair. On HL, positive funding means longs pay shorts, paid hourly from the premium to the oracle. Mark 58709 is about 0.12% above the 58641 index, the richer venue, and funding is +0.030%/day, so the short collects it. This leg also offsets the market move. No dated 2026 macro catalyst could be confirmed this shift, so I take no net direction. Wrong if HL funding turns negative or the HL premium widens.",
+   "why": "Short leg of a hedged BTC funding carry, held with the DRB long and re-stated so it stays open. HL longs pay +0.030%/day and DRB shorts pay 0.017%/day (DRB funding -0.017), so the pair earns about 0.047%/day on $4.5k a leg with almost no market exposure. HL trades about 0.16% over DRB, so the basis is also in our favour. Horizon is open-ended, and leaving the weights unchanged avoids paying fees again. Wrong if HL funding turns negative or DRB funding goes clearly positive for more than a day, o",
    "src": [
-    "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding"
+    "https://www.tftc.io/bitcoin-etf-flows/november-2026",
+    "https://eurasiabusinessnews.com/2026/11/30/crypto-market-today-november-30-2026-bitcoin-ends-its-worst-month-since-2022-below-60000/"
    ],
-   "expires": 1796118289,
+   "expires": 1796121594,
    "w": -0.3,
-   "stop": 0.12
+   "stop": 0.05
   },
   {
-   "id": "DRB:ETH-PERPETUAL",
-   "why": "Long leg of the ETH venue pair. The Deribit mark (1636.94) sits on the index (1636.9), inside the \u00b10.025% damper, so funding is 0 and this leg costs nothing to carry. Horizon 1-3 days. Wrong if the Deribit ETH premium turns rich or the gap to HL widens.",
+   "id": "DRB:BTC-PERPETUAL",
+   "why": "Long leg of the BTC carry. DRB funding is negative (-0.017%/day), so a long here is paid and the HL short is paid too. Shorts are crowded on Deribit after eight straight weekly losses, Fear & Greed at 19 and record ETF outflows of about $5.8B for November. That leaves the long leg as the one that gets paid, while the net market move stays hedged into ISM (Dec 1), ADP and ISM services (Dec 2-3) and NFP (Dec 4). Wrong if DRB funding flips rich and positive.",
    "src": [
-    "https://support.deribit.com/hc/en-us/articles/31424939178397-Funding-Specifications"
+    "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
+    "https://www.tftc.io/bitcoin-etf-flows/november-2026"
    ],
-   "expires": 1796118289,
-   "w": 0.15,
-   "stop": 0.12
+   "expires": 1796121594,
+   "w": 0.3,
+   "stop": 0.05
   },
   {
    "id": "HL:ETH",
-   "why": "Short leg of the ETH venue pair. The HL mark (1638.7) is about 0.11% above the index, and funding is +0.030%/day, which longs pay to shorts, so this short collects it and offsets ETH beta. It is sized at half the BTC pair because ETH implied vol is higher (61-66%). Wrong if HL funding turns negative.",
+   "why": "Short leg of a hedged ETH funding carry against the DRB long. HL ETH longs pay +0.030%/day and DRB funding is flat, so the pair earns about 0.03%/day on $2.25k a leg. The pair is kept small because ETH implied vol is 59-64% and ETF outflows ran nine straight sessions (Farside, about -$1.36B in November), which could bring venue dislocations. Wrong if HL funding falls to zero or below, or if the basis moves more than 0.5% against us.",
    "src": [
-    "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding"
+    "https://crypto.news/ethereum-price-november-2026-etf-outflows/"
    ],
-   "expires": 1796118289,
+   "expires": 1796121594,
    "w": -0.15,
-   "stop": 0.12
+   "stop": 0.06
+  },
+  {
+   "id": "DRB:ETH-PERPETUAL",
+   "why": "Long leg of the ETH carry, so the hedged book has no net ETH exposure. I take no outright direction on ETH: it is oversold at the lower Bollinger band, but the trend is still down, with liquidity clusters at $1,590 and $1,800-1,875, and its next catalyst (Glamsterdam on the Hoodi testnet) is not until Dec 16. Wrong if DRB ETH funding turns materially positive.",
+   "src": [
+    "https://crypto.news/ethereum-price-november-2026-etf-outflows/",
+    "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026"
+   ],
+   "expires": 1796121594,
+   "w": 0.15,
+   "stop": 0.06
   }
  ],
- "note": "Resubmitted with sources. These are market-neutral funding and basis pairs (long Deribit, short HL on BTC and ETH), net exposure near zero, gross 0.9. The prices and funding rates come from the sheet; the two cited pages are the venues' own funding docs, which confirm the sign conventions. Web searc"
+ "note": "Kept both funding-carry pairs (short HL / long DRB in BTC and ETH) at the same weights. No outright direction: a Fed hike on Dec 9 is fully priced, and extreme fear (F&G 19) plus record ETF outflows make NFP on Dec 4 a two-sided risk."
 }

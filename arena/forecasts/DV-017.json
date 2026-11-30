@@ -1,0 +1,22 @@
+{
+ "bot": "DV-017",
+ "model": "opus-5.5",
+ "asof": 1796078394,
+ "snapshot_ts": 1796076849,
+ "views": [
+  {
+   "id": "DRB:BTC-PERPETUAL",
+   "why": "Event: US November payrolls on Fri Dec 4, 8:30 ET (consensus 90k vs 165k prior, ADP seen at 80k). The Dec 9 FOMC 25bp hike is about 99% priced, and about 66% odds of 50bp by January. Positioning is one-sided bearish: Fear & Greed at 11, a record $5.78B of November spot ETF outflows over eight straight outflow days, a heavy Deribit put book (put/call 0.81-0.89, clusters at 60k and below), and negative Deribit perp funding, so longs collect it. The MSCI deletion of MSTR took effect at today's clos",
+   "src": [
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "https://analysisofficial.substack.com/p/global-macro-week-ahead-nov-30dec",
+    "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+    "https://crypto.news/bitcoin-price-etf-outflows-market-bottom/"
+   ],
+   "expires": 1796121594,
+   "w": 0.2,
+   "stop": 0.06
+  }
+ ],
+ "note": "Small long BTC into Dec 4 payrolls via the Deribit perp (negative funding) because positioning is extreme fear and the Fed hike is priced; it lapses after the print. Skipped WLFI despite -1.9%/day funding, since that is a Binance ADL fallout with idiosyncratic risk outside my beat. FOMC Dec 9 and CP"
+}

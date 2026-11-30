@@ -164,3 +164,20 @@ def test_live_fast_tick_requotes_the_last_universe(tmp_path):
     assert not any("gamma-api" in u for u in light)            # no metadata scan on a fast tick
     assert not any("min_close_ts" in u for u in light)         # and no forty-page Kalshi scan
     assert s["health"]["kalshi"]["n"] >= 4 and s["health"]["polymarket"]["n"] >= 5
+
+
+def test_sheet_gives_a_beat_that_excludes_the_majors_its_hedge_legs(tmp_path):
+    import sheet
+    bot = {"id": "DV-F1", "name": "alts", "desk": "derivs", "species": "forecaster", "module": "engine.forecast_trader",
+           "cls": "ForecastTrader", "model": "opus-5.5", "beat": {"exclude_unds": ["BTC", "ETH"]}}
+    root = make_root(tmp_path, [bot])
+    data = tmp_path / "data"
+    run_tick(root, data, now=NOW, http=fake_http(), build_site=False)
+    st = Store(root, data)
+    text, err = sheet.build(bot, st, 24, NOW)
+    assert err is None
+    body, _, hedge = text.partition("Hedge legs")
+    assert "HL:BTC |" not in body and "HL:ETH |" not in body     # the beat's own table stays off the majors
+    assert "HL:BTC |" in hedge and "HL:ETH |" in hedge           # but the pair legs its method asks for are on the sheet
+    plain, _ = sheet.build(dict(bot, beat={}), st, 24, NOW)
+    assert "Hedge legs" not in plain and "HL:BTC |" in plain     # a beat with no exclusion is unchanged

@@ -37,17 +37,25 @@ def build(bot, st, n, now):
     lines = [f"# Market sheet for {bot['id']} \"{bot.get('name')}\"  (snapshot {iso(snap['ts'])}, now {iso(now)})", ""]
     if bot["desk"] == "derivs":
         d = snap["desks"].get("derivs") or {}
-        perps = [i for i in d.get("insts", []) if i["kind"] == "perp" and (not beat.get("unds") or i["und"] in beat["unds"])
-                 and i["und"] not in (beat.get("exclude_unds") or [])]
-        perps.sort(key=lambda i: -(i.get("vol24") or 0))
-        lines.append("id | mark | 24h % | funding %/day | 24h volume $m | your position | your last view")
-        lines.append("---|---|---|---|---|---|---")
-        for i in perps[:n]:
+        allp = sorted((i for i in d.get("insts", []) if i["kind"] == "perp"), key=lambda i: -(i.get("vol24") or 0))
+        off = beat.get("exclude_unds") or []
+        perps = [i for i in allp if (not beat.get("unds") or i["und"] in beat["unds"]) and i["und"] not in off]
+        head = ["id | mark | 24h % | funding %/day | 24h volume $m | your position | your last view", "---|---|---|---|---|---|---"]
+
+        def row(i):
             ch = (i["mark"] / i["prev"] - 1) * 100 if i.get("prev") else None
             pos = acct["pos"].get(i["id"], {}).get("q", 0)
             pv = prev.get(i["id"], {})
-            lines.append(f"{i['id']} | {i['mark']:.6g} | {'' if ch is None else f'{ch:+.1f}'} | {(i.get('fund') or 0) * 2400:+.3f} | "
-                         f"{(i.get('vol24') or 0) / 1e6:.0f} | {pos:.4g} | {pv.get('w', '')}")
+            return (f"{i['id']} | {i['mark']:.6g} | {'' if ch is None else f'{ch:+.1f}'} | {(i.get('fund') or 0) * 2400:+.3f} | "
+                    f"{(i.get('vol24') or 0) / 1e6:.0f} | {pos:.4g} | {pv.get('w', '')}")
+
+        lines += head + [row(i) for i in perps[:n]]
+        # A beat that excludes underlyings (the altcoin beat excludes BTC and ETH) still needs them as the
+        # other side of a pair: its method says to hedge, and the brief allows only ids on the sheet.
+        hedges = [i for i in allp if i["und"] in off]
+        if hedges:
+            lines += ["", "Hedge legs (off your beat: list one only as the other side of a pair with a perp above):"]
+            lines += head + [row(i) for i in hedges]
         ix = d.get("index") or {}
         lines += ["", "Index: " + ", ".join(f"{k} {v:,.6g}" for k, v in list(ix.items())[:8])]
         opts = [o for o in d.get("insts", []) if o["kind"] == "option" and o.get("iv")]

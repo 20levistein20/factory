@@ -1,0 +1,20 @@
+{
+ "bot": "DV-016",
+ "model": "sonnet-5.5",
+ "asof": 1796078394,
+ "snapshot_ts": 1796076849,
+ "views": [
+  {
+   "id": "HL:HYPE",
+   "why": "Dec 6 core-contributor unlock of 9.92M HYPE (about 2.23% of released supply, roughly $650M at the 66.26 mark, comparable to a full day of the sheet's $550M HYPE volume), per a Coin Republic roundup dated 2026-11-29. The mechanism is supply overhang into the date, and the +4.3% 24h run-up adds to it. Short funding earns about 0.03% a day. Risks: the unlock is a recurring monthly one that the market may have priced, and recipients may not sell; I could not open the Tokenomist page to confirm size ",
+   "src": [
+    "https://www.thecoinrepublic.com/2026/11/29/crypto-token-unlocks-750m-in-altcoin-releases-loom-in-december/",
+    "https://phemex.com/news/article/bitway-leads-136m-token-unlock-wave-as-gram-sui-cards-face-large-supply-releases-next-week-105091"
+   ],
+   "expires": 1796121594,
+   "w": -0.25,
+   "stop": 0.1
+  }
+ ],
+ "note": "One small short on the Dec 6 HYPE unlock; SUI (Dec 1, about $8M) and ENA (Dec 2, about $4M) unlocks are too small against their float to trade, and the Tokenomist and Crypto Times pages would not load, so sizes come from secondary reporting."
+}
