@@ -216,18 +216,22 @@ def fetch(cfg, now, must=(), series_meta=None, http=http_json):
             continue
         if n["yb"] is None and n["ya"] is None:
             continue
-        keep = t in always or t in need
+        two_sided = n["yb"] is not None and n["ya"] is not None
+        keep = t in need or (t in always and (two_sided or (n["vol24"] or 0) >= u["min_vol24"]))
         if not keep:
             if (n["vol24"] or 0) < u["min_vol24"]:
                 continue
-            if n["yb"] is not None and n["ya"] is not None and n["ya"] - n["yb"] > u["max_spread"]:
+            if two_sided and n["ya"] - n["yb"] > u["max_spread"]:
                 continue
         cands.append((keep, n, m))
     cands.sort(key=lambda x: (not x[0], -(x[1]["vol24"] or 0)))
     out = []
+    ranked = 0
     for keep, n, m in cands:
-        if len(out) >= u["max_markets"] and not keep:
-            continue
+        if not keep:
+            if ranked >= u["max_markets"]:      # the cap applies to the volume-ranked scan, not to must-keep markets
+                continue
+            ranked += 1
         out.append(n)
         rp = (m.get("rules_primary") or "").strip()
         if rp:

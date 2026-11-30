@@ -88,8 +88,8 @@
     "kalshi": {
       "base": "https://api.elections.kalshi.com/trade-api/v2",
       "base_alt": "https://external-api.kalshi.com/trade-api/v2",
-      "horizon_days": 21,
-      "max_pages": 25,
+      "horizon_days": 14,
+      "max_pages": 60,
       "max_markets": 500,
       "min_vol24": 50,
       "max_spread": 0.2,
@@ -107,8 +107,8 @@
     "polymarket": {
       "gamma": "https://gamma-api.polymarket.com",
       "clob": "https://clob.polymarket.com",
-      "max_pages": 4,
-      "page_size": 500,
+      "max_pages": 8,
+      "page_size": 100,
       "max_markets": 400,
       "min_vol24": 2000,
       "min_liquidity": 1000,

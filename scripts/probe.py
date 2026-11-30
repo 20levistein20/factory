@@ -38,7 +38,7 @@ if __name__ == "__main__":
         ("kalshi markets (alt host)", f"{k['base_alt']}/markets?limit=2&status=open", "GET", None),
         ("kalshi series list", f"{k['base']}/series?category=Crypto", "GET", None),
         ("kalshi perps", f"{k['base_alt']}/margin/markets?status=active", "GET", None),
-        ("polymarket gamma markets", f"{pm['gamma']}/markets?closed=false&limit=2&order=volume24hr&ascending=false&include_tag=true", "GET", None),
+        ("polymarket gamma markets", f"{pm['gamma']}/markets?closed=false&limit=40&order=volume24hr&ascending=false&include_tag=true", "GET", None),
         ("hyperliquid metaAndAssetCtxs", dv["hl"], "POST", {"type": "metaAndAssetCtxs"}),
         ("hyperliquid candles", dv["hl"], "POST", {"type": "candleSnapshot", "req": {"coin": "BTC", "interval": "1d", "startTime": (now - 3 * 86400) * 1000, "endTime": now * 1000}}),
         ("deribit futures BTC", f"{dv['drb']}/public/get_book_summary_by_currency?currency=BTC&kind=future", "GET", None),
@@ -58,6 +58,10 @@ if __name__ == "__main__":
                     token = json.loads(j[0].get("clobTokenIds") or "[]")[0]
                 except (ValueError, IndexError, TypeError):
                     token = None
+                rec["fee_fields"] = [{"q": (m.get("question") or "")[:60], "tags": [t.get("label") for t in (m.get("tags") or [])][:5],
+                                      **{k: m.get(k) for k in m if "fee" in k.lower()}} for m in j[:40]]
+            if name == "kalshi perps" and isinstance(j, dict):
+                rec["sample"] = (j.get("markets") or [])[:2]
         except HttpError as e:
             rec.update({"ok": False, "status": e.status, "err": str(e)[:300]})
         except Exception as e:
