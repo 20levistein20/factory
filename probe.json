@@ -1,20 +1,20 @@
 {
- "ts": 1796073366,
- "iso": "2026-11-30T21:16:06Z",
+ "ts": 1796076846,
+ "iso": "2026-11-30T22:14:06Z",
  "calls": [
   {
    "name": "kalshi markets",
-   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?limit=3&mve_filter=exclude&min_close_ts=1796073366&max_close_ts=1796678166",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?limit=3&mve_filter=exclude&min_close_ts=1796076846&max_close_ts=1796681646",
    "method": "GET",
    "ok": true,
    "shape": {
-    "cursor": "\"CgYI0Lzc2AYSHUtYTkNBQUZUT1RBTC0yNkRFQzA1VEVYVUdBLTY0\"",
+    "cursor": "\"CgYI0Lzc2AYSHUtYTkNBQUZUT1RBTC0yNkRFQzA1VEVYVUdBLTY3\"",
     "markets": [
      "{...}",
      "... 3 items"
     ]
    },
-   "ms": 106
+   "ms": 208
   },
   {
    "name": "kalshi markets (alt host)",
@@ -22,13 +22,13 @@
    "method": "GET",
    "ok": true,
    "shape": {
-    "cursor": "\"CgwIgs-32AYQwMC0oAISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjQzQUFUU1NNSUZNQllERlotNUUzNFdUTlRM\"",
+    "cursor": "\"CgwIreq32AYQmOXJmwISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNkRPT000TTZVQzZFN1JMN0YtUFpOVEtHQ0dE\"",
     "markets": [
      "{...}",
      "... 2 items"
     ]
    },
-   "ms": 229
+   "ms": 197
   },
   {
    "name": "kalshi series list",
@@ -41,7 +41,7 @@
      "... 306 items"
     ]
    },
-   "ms": 47
+   "ms": 174
   },
   {
    "name": "kalshi perps",
@@ -56,11 +56,11 @@
    },
    "sample": [
     {
-     "ask": "7.0821",
-     "ask_size_fp": "1573.00",
+     "ask": "7.2527",
+     "ask_size_fp": "2500.00",
      "asset_class": "Equities",
-     "bid": "7.0791",
-     "bid_size_fp": "4000.00",
+     "bid": "6.9000",
+     "bid_size_fp": "8.00",
      "contract_size": "0.020000",
      "exchange_index": 1,
      "fractional_trading_enabled": true,
@@ -77,8 +77,8 @@
       "1000000": 4.9628
      },
      "liquidation_mark_price": {
-      "price": "7.0820",
-      "ts_ms": 1796073365000
+      "price": "7.0735",
+      "ts_ms": 1796076845000
      },
      "long_leverage_estimates": {
       "1000": 4.9628,
@@ -89,21 +89,21 @@
      "market_id": "01a1a27b-4e12-74e9-9f59-0a07638c098e",
      "market_version": 1,
      "minimum_quantity": "0.01",
-     "open_interest": "98492.41",
-     "open_interest_notional_value_dollars": "697533.096861",
-     "price": "7.0821",
+     "open_interest": "97476.04",
+     "open_interest_notional_value_dollars": "689574.749772",
+     "price": "7.0743",
      "reference_price": {
-      "price": "7.0812",
-      "ts_ms": 1796073366000
+      "price": "7.0736",
+      "ts_ms": 1796076846000
      },
      "schedule": {
-      "is_open": true,
-      "next_close_ts": 1796076000,
-      "next_open_ts": null
+      "is_open": false,
+      "next_close_ts": null,
+      "next_open_ts": 1796079600
      },
      "settlement_mark_price": {
-      "price": "7.0799",
-      "ts_ms": 1796073364113
+      "price": "7.0743",
+      "ts_ms": 1796076844115
      },
      "short_leverage_estimates": {
       "1000": 4.9628,
@@ -116,17 +116,17 @@
      "ticker": "KXAAPLPERP",
      "title": "AAPL",
      "underlying_multiplier": "1.000000",
-     "volume": "36824298.95",
-     "volume_24h": "1706753.93",
-     "volume_24h_notional_value_dollars": "12193516.336754",
-     "volume_notional_value_dollars": "258774075.451506"
+     "volume": "36830880.08",
+     "volume_24h": "1713335.06",
+     "volume_24h_notional_value_dollars": "12240043.591764",
+     "volume_notional_value_dollars": "258820602.706516"
     },
     {
-     "ask": "0.9386",
-     "ask_size_fp": "12000.00",
+     "ask": "0.9500",
+     "ask_size_fp": "12705.00",
      "asset_class": "Crypto",
-     "bid": "0.9384",
-     "bid_size_fp": "505.00",
+     "bid": "0.9493",
+     "bid_size_fp": "1406.00",
      "contract_size": "0.010000",
      "exchange_index": 0,
      "fractional_trading_enabled": false,
@@ -135,56 +135,56 @@
      "funding_invalid_premium_handling": "dampen",
      "funding_limit_unit": "percentage",
      "halt_sources": [],
-     "leverage_estimate": 3.424,
+     "leverage_estimate": 3.4547,
      "leverage_estimates": {
-      "1000": 3.4088,
-      "10000": 3.3509,
-      "100000": 3.0885,
-      "1000000": 2.1812
+      "1000": 3.4392,
+      "10000": 3.3818,
+      "100000": 3.116,
+      "1000000": 2.1993
      },
      "liquidation_mark_price": {
-      "price": "0.9386",
-      "ts_ms": 1796073366053
+      "price": "0.9496",
+      "ts_ms": 1796076846176
      },
      "long_leverage_estimates": {
-      "1000": 3.6141,
-      "10000": 3.5491,
-      "100000": 3.2562,
-      "1000000": 2.2635
+      "1000": 3.6465,
+      "10000": 3.5819,
+      "100000": 3.2852,
+      "1000000": 2.2822
      },
      "market_id": "01a045f4-92f6-79d4-8348-ba28f8d76d3b",
      "market_version": 1,
      "minimum_quantity": "1.00",
-     "open_interest": "82762.00",
-     "open_interest_notional_value_dollars": "77663.860800",
-     "price": "0.9384",
+     "open_interest": "146646.00",
+     "open_interest_notional_value_dollars": "138903.091200",
+     "price": "0.9472",
      "reference_price": {
-      "price": "0.9391",
-      "ts_ms": 1796073366000
+      "price": "0.9499",
+      "ts_ms": 1796076846000
      },
      "schedule": null,
      "settlement_mark_price": {
-      "price": "0.9390",
-      "ts_ms": 1796073364113
+      "price": "0.9483",
+      "ts_ms": 1796076844115
      },
      "short_leverage_estimates": {
-      "1000": 3.4088,
-      "10000": 3.3509,
-      "100000": 3.0885,
-      "1000000": 2.1812
+      "1000": 3.4392,
+      "10000": 3.3818,
+      "100000": 3.116,
+      "1000000": 2.1993
      },
      "status": "active",
      "tick_size": "0.0001",
      "ticker": "KXAAVEPERP",
      "title": "0.01 AAVE",
      "underlying_multiplier": "1.000000",
-     "volume": "31662061.00",
-     "volume_24h": "325658.00",
-     "volume_24h_notional_value_dollars": "299086.365700",
-     "volume_notional_value_dollars": "43021279.694400"
+     "volume": "31748103.00",
+     "volume_24h": "398276.00",
+     "volume_24h_notional_value_dollars": "367892.762000",
+     "volume_notional_value_dollars": "43102289.742700"
     }
    ],
-   "ms": 126
+   "ms": 192
   },
   {
    "name": "polymarket gamma markets",
@@ -199,18 +199,18 @@
      "slug": "\"will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-2026072923...",
      "resolutionSource": "\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\"",
      "endDate": "\"2026-12-09T23:59:00Z\"",
-     "liquidity": "\"1109086.46545\"",
+     "liquidity": "\"1091088.97088\"",
      "startDate": "\"2026-07-30T00:55:13.207782Z\"",
      "image": "\"https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWu...",
      "icon": "\"https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWu...",
      "description": "\"The FED interest rates are defined in this market by the upper bound of the target federa...",
      "outcomes": "\"[\\\"Yes\\\", \\\"No\\\"]\"",
-     "outcomePrices": "\"[\\\"0.9555\\\", \\\"0.0445\\\"]\"",
-     "volume": "\"16310772.344726\"",
+     "outcomePrices": "\"[\\\"0.9525\\\", \\\"0.0475\\\"]\"",
+     "volume": "\"16317377.080670001\"",
      "active": "true",
      "closed": "false",
      "createdAt": "\"2026-07-30T00:36:57.524595Z\"",
-     "updatedAt": "\"2026-11-30T21:12:59.580094Z\"",
+     "updatedAt": "\"2026-11-30T22:12:59.445435Z\"",
      "new": "false",
      "featured": "false",
      "submitted_by": "\"0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D\"",
@@ -223,25 +223,25 @@
      "enableOrderBook": "true",
      "orderPriceMinTickSize": "0.001",
      "orderMinSize": "5",
-     "volumeNum": "16310772.344726",
-     "liquidityNum": "1109086.46545",
+     "volumeNum": "16317377.080670001",
+     "liquidityNum": "1091088.97088",
      "endDateIso": "\"2026-12-09\"",
      "startDateIso": "\"2026-07-30\"",
      "hasReviewedDates": "true",
-     "volume24hr": "1884479.7841740001",
-     "volume1wk": "4174068.20806",
-     "volume1mo": "14030920.656395001",
-     "volume1yr": "16311689.614726001",
+     "volume24hr": "1889146.3834660002",
+     "volume1wk": "4175921.596787",
+     "volume1mo": "13981221.081151001",
+     "volume1yr": "16317377.080670003",
      "clobTokenIds": "\"[\\\"111662129652828266889360374468657435151479595863413519836161861837506140152890\\\", \\\"94...",
      "comboStatus": "\"disabled\"",
      "umaBond": "\"500\"",
      "umaReward": "\"5\"",
-     "volume24hrClob": "1884479.7841740001",
-     "volume1wkClob": "4174068.20806",
-     "volume1moClob": "14030920.656395001",
-     "volume1yrClob": "16311689.614726001",
-     "volumeClob": "16310772.344726",
-     "liquidityClob": "1109086.46545",
+     "volume24hrClob": "1889146.3834660002",
+     "volume1wkClob": "4175921.596787",
+     "volume1moClob": "13981221.081151001",
+     "volume1yrClob": "16317377.080670003",
+     "volumeClob": "16317377.080670001",
+     "liquidityClob": "1091088.97088",
      "makerBaseFee": "1000",
      "takerBaseFee": "1000",
      "customLiveness": "0",
@@ -380,26 +380,6 @@
      }
     },
     {
-     "q": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
-     "tags": [
-      "Spain Elections",
-      "World Elections",
-      "Spain",
-      "Politics",
-      "Elections"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "politics_fees",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.01,
-      "takerOnly": true,
-      "rebateRate": 0.25
-     }
-    },
-    {
      "q": "Will the Fed decrease interest rates by 25 bps after the Dec",
      "tags": [
       "Fed",
@@ -420,12 +400,31 @@
      }
     },
     {
-     "q": "Will AC Milan win on 2026-11-30?",
+     "q": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
+     "tags": [
+      "Spain Elections",
+      "World Elections",
+      "Spain",
+      "Politics",
+      "Elections"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "politics_fees",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     }
+    },
+    {
+     "q": "Panthers vs. Buccaneers",
      "tags": [
       "Sports",
-      "Games",
-      "Soccer",
-      "sea"
+      "NFL",
+      "Games"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -459,11 +458,12 @@
      }
     },
     {
-     "q": "Panthers vs. Buccaneers",
+     "q": "Lakers vs. Rockets",
      "tags": [
       "Sports",
-      "NFL",
-      "Games"
+      "NBA",
+      "Games",
+      "Basketball"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -477,12 +477,12 @@
      }
     },
     {
-     "q": "Lakers vs. Rockets",
+     "q": "Will Getafe CF win on 2026-11-30?",
      "tags": [
       "Sports",
-      "NBA",
       "Games",
-      "Basketball"
+      "Soccer",
+      "La Liga"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -515,23 +515,22 @@
      }
     },
     {
-     "q": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spai",
+     "q": "Extended FDV above $150M one day after launch?",
      "tags": [
-      "Spain Elections",
-      "World Elections",
-      "Spain",
-      "Politics",
-      "Elections"
+      "Crypto",
+      "FDV",
+      "Pre-Market",
+      "Extended"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
      "feesEnabled": true,
-     "feeType": "politics_fees",
+     "feeType": "crypto_fees_v2",
      "feeSchedule": {
       "exponent": 1,
       "rate": 0.01,
       "takerOnly": true,
-      "rebateRate": 0.25
+      "rebateRate": 0.2
      }
     },
     {
@@ -542,38 +541,6 @@
       "Hormuz",
       "Politics",
       "Geopolitics"
-     ],
-     "feesEnabled": false,
-     "feeType": null
-    },
-    {
-     "q": "AI lab announces Riemann Hypothesis solution in 2026?",
-     "tags": [
-      "AI",
-      "Math",
-      "Tech",
-      "Science",
-      "Millennium Prize"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "tech_fees",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.25
-     }
-    },
-    {
-     "q": "Israel x Iran ceasefire continues through November 30?",
-     "tags": [
-      "Iran",
-      "Israel",
-      "Geopolitics",
-      "Israel x Iran",
-      "Israel Election"
      ],
      "feesEnabled": false,
      "feeType": null
@@ -599,40 +566,23 @@
      }
     },
     {
-     "q": "Angers: Manon Leonard vs Teodora Kostovic",
+     "q": "AI lab announces Riemann Hypothesis solution in 2026?",
      "tags": [
-      "Tennis",
-      "Sports",
-      "Games"
+      "AI",
+      "Math",
+      "Tech",
+      "Science",
+      "Millennium Prize"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
      "feesEnabled": true,
-     "feeType": "sports_fees_v3",
+     "feeType": "tech_fees",
      "feeSchedule": {
       "exponent": 1,
       "rate": 0.05,
       "takerOnly": true,
-      "rebateRate": 0.15
-     }
-    },
-    {
-     "q": "Will RCD Espanyol de Barcelona win on 2026-11-30?",
-     "tags": [
-      "Sports",
-      "Games",
-      "Soccer",
-      "La Liga"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "sports_fees_v3",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.15
+      "rebateRate": 0.25
      }
     },
     {
@@ -655,23 +605,54 @@
      }
     },
     {
-     "q": "Will Gavin Newsom win the 2028 Democratic presidential nomin",
+     "q": "Israel x Iran ceasefire continues through November 30?",
      "tags": [
-      "Primaries",
-      "Parent For Derivative",
-      "2028 Election",
-      "United States",
-      "Politics"
+      "Iran",
+      "Israel",
+      "Geopolitics",
+      "Israel x Iran",
+      "Israel Election"
+     ],
+     "feesEnabled": false,
+     "feeType": null
+    },
+    {
+     "q": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spai",
+     "tags": [
+      "Spain Elections",
+      "World Elections",
+      "Spain",
+      "Politics",
+      "Elections"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
      "feesEnabled": true,
-     "feeType": "politics_elections_fees",
+     "feeType": "politics_fees",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     }
+    },
+    {
+     "q": "Will RCD Espanyol de Barcelona vs. Getafe CF end in a draw?",
+     "tags": [
+      "Sports",
+      "Games",
+      "Soccer",
+      "La Liga"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
      "feeSchedule": {
       "exponent": 1,
       "rate": 0.05,
       "takerOnly": true,
-      "rebateRate": 0.25
+      "rebateRate": 0.15
      }
     },
     {
@@ -733,12 +714,11 @@
      }
     },
     {
-     "q": "Will Be\u015fikta\u015f JK win on 2026-11-30?",
+     "q": "Quito: Zhibek Kulambayeva vs Martina Colmegna",
      "tags": [
+      "Tennis",
       "Sports",
-      "Games",
-      "Soccer",
-      "S\u00fcper Lig"
+      "Games"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -749,44 +729,6 @@
       "rate": 0.05,
       "takerOnly": true,
       "rebateRate": 0.15
-     }
-    },
-    {
-     "q": "Will Getafe CF win on 2026-11-30?",
-     "tags": [
-      "Sports",
-      "Games",
-      "Soccer",
-      "La Liga"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "sports_fees_v3",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.15
-     }
-    },
-    {
-     "q": "Extended FDV above $150M one day after launch?",
-     "tags": [
-      "Crypto",
-      "FDV",
-      "Pre-Market",
-      "Extended"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "crypto_fees_v2",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.01,
-      "takerOnly": true,
-      "rebateRate": 0.2
      }
     },
     {
@@ -821,26 +763,6 @@
      }
     },
     {
-     "q": "Will Ro Khanna win the 2028 US Presidential Election?",
-     "tags": [
-      "President",
-      "Parent For Derivative",
-      "2028 Election",
-      "United States",
-      "Politics"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "politics_elections_fees",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.25
-     }
-    },
-    {
      "q": "Counter-Strike: Nemiga vs MIBR (BO3) - PGL Major Singapore S",
      "tags": [
       "Esports",
@@ -861,6 +783,26 @@
      }
     },
     {
+     "q": "Will Ro Khanna win the 2028 US Presidential Election?",
+     "tags": [
+      "President",
+      "Parent For Derivative",
+      "2028 Election",
+      "United States",
+      "Politics"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "politics_elections_fees",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     }
+    },
+    {
      "q": "Will David Lisnard win the 2027 French presidential election",
      "tags": [
       "Politics",
@@ -876,6 +818,76 @@
      "feeSchedule": {
       "exponent": 1,
       "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.25
+     }
+    },
+    {
+     "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+     "tags": [
+      "Israel Election",
+      "Politics",
+      "Elections",
+      "Middle East",
+      "Israel"
+     ],
+     "feesEnabled": false,
+     "feeType": null
+    },
+    {
+     "q": "Will Sport Lisboa e Benfica win on 2026-11-30?",
+     "tags": [
+      "Sports",
+      "Games",
+      "Soccer",
+      "Primeira Liga"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+     }
+    },
+    {
+     "q": "Blackhawks vs. Jets",
+     "tags": [
+      "Sports",
+      "NHL",
+      "Games",
+      "Hockey"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+     }
+    },
+    {
+     "q": "Will Chuck Schumer be the next Senate Majority Leader?",
+     "tags": [
+      "Control & Seats",
+      "Post Election",
+      "Politics",
+      "Trump",
+      "Elections"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "politics_fees",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
       "takerOnly": true,
       "rebateRate": 0.25
      }
@@ -901,12 +913,12 @@
      }
     },
     {
-     "q": "Be\u015fikta\u015f JK vs. Galatasaray SK: O/U 2.5",
+     "q": "Will FC Famalic\u00e3o win on 2026-11-30?",
      "tags": [
       "Sports",
-      "Soccer",
       "Games",
-      "S\u00fcper Lig"
+      "Soccer",
+      "Primeira Liga"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -920,12 +932,12 @@
      }
     },
     {
-     "q": "Will Cagliari Calcio win on 2026-11-30?",
+     "q": "Pelicans vs. Kings",
      "tags": [
       "Sports",
+      "NBA",
       "Games",
-      "Soccer",
-      "sea"
+      "Basketball"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -959,26 +971,6 @@
      }
     },
     {
-     "q": "Will Chuck Schumer be the next Senate Majority Leader?",
-     "tags": [
-      "Control & Seats",
-      "Post Election",
-      "Politics",
-      "Trump",
-      "Elections"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "politics_fees",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.01,
-      "takerOnly": true,
-      "rebateRate": 0.25
-     }
-    },
-    {
      "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel",
      "tags": [
       "Israel Election",
@@ -991,27 +983,27 @@
      "feeType": null
     },
     {
-     "q": "Will Portland Trail Blazers win the 2027 NBA Finals?",
+     "q": "Will Bitcoin dip to $55,000 on November 30?",
      "tags": [
-      "NBA Tip-Off",
-      "NBA Finals",
-      "NBA",
-      "Sports",
-      "Basketball"
+      "Crypto",
+      "Crypto Prices",
+      "Recurring",
+      "Hide From New",
+      "Bitcoin"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
      "feesEnabled": true,
-     "feeType": "sports_fees_v3",
+     "feeType": "crypto_fees_v2",
      "feeSchedule": {
       "exponent": 1,
-      "rate": 0.05,
+      "rate": 0.01,
       "takerOnly": true,
-      "rebateRate": 0.15
+      "rebateRate": 0.2
      }
     }
    ],
-   "ms": 117
+   "ms": 317
   },
   {
    "name": "hyperliquid metaAndAssetCtxs",
@@ -1035,7 +1027,7 @@
     },
     "... 2 items"
    ],
-   "ms": 403
+   "ms": 413
   },
   {
    "name": "hyperliquid candles",
@@ -1057,7 +1049,7 @@
     },
     "... 4 items"
    ],
-   "ms": 206
+   "ms": 254
   },
   {
    "name": "deribit futures BTC",
@@ -1070,12 +1062,12 @@
      "{...}",
      "... 13 items"
     ],
-    "usIn": "1796073366046245",
-    "usOut": "1796073366046790",
-    "usDiff": "545",
+    "usIn": "1796076848016643",
+    "usOut": "1796076848017243",
+    "usDiff": "600",
     "testnet": "false"
    },
-   "ms": 171
+   "ms": 236
   },
   {
    "name": "deribit options BTC",
@@ -1088,12 +1080,12 @@
      "{...}",
      "... 916 items"
     ],
-    "usIn": "1796073366000443",
-    "usOut": "1796073366000571",
-    "usDiff": "128",
+    "usIn": "1796076848021976",
+    "usOut": "1796076848022196",
+    "usDiff": "220",
     "testnet": "false"
    },
-   "ms": 130
+   "ms": 239
   },
   {
    "name": "deribit delivery prices",
@@ -1109,12 +1101,12 @@
      ],
      "records_total": "2685"
     },
-    "usIn": "1796073367772310",
-    "usOut": "1796073367775546",
-    "usDiff": "3236",
+    "usIn": "1796076848704281",
+    "usOut": "1796076848707470",
+    "usDiff": "3189",
     "testnet": "false"
    },
-   "ms": 149
+   "ms": 236
   },
   {
    "name": "polymarket clob books",
@@ -1123,11 +1115,11 @@
     {
      "market": "\"0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8\"",
      "asset_id": "\"111662129652828266889360374468657435151479595863413519836161861837506140152890\"",
-     "timestamp": "\"1796073366923\"",
-     "hash": "\"519352ba6223e58c20303e5962aba4157b6fc815\"",
+     "timestamp": "\"1796076844382\"",
+     "hash": "\"31a5820031f216ed0fbe311d602c95f96e368ef0\"",
      "bids": [
       "{...}",
-      "... 112 items"
+      "... 109 items"
      ],
      "asks": [
       "{...}",
@@ -1136,7 +1128,7 @@
      "min_order_size": "\"5\"",
      "tick_size": "\"0.001\"",
      "neg_risk": "true",
-     "last_trade_price": "\"0.044\""
+     "last_trade_price": "\"0.952\""
     },
     "... 1 items"
    ]
