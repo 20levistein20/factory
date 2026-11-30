@@ -155,6 +155,7 @@ def build(st, cfg, roster, now, view=None):
     live = [b for b in bots if b["status"] in ("active", "pending")]
     elapsed_days = (now - tstate["first_ts"]) / 86400.0 if tstate.get("first_ts") else 0.0
     expected = min(1440 / cfg["tick"]["minutes"], max(1.0, elapsed_days * 1440 / cfg["tick"]["minutes"]))
+    expected = max(expected, min(landed, 1440 / cfg["tick"]["minutes"]))     # forced ticks never make the ratio exceed 1
     data = {
         "generated": now, "generated_iso": iso(now),
         "arena": {
