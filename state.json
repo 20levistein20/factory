@@ -162,8 +162,8 @@
     "cadence": "every hour",
     "cron": "44 * * * *",
     "cap_minutes": 25,
-    "trigger_id": null,
-    "enabled": false,
+    "trigger_id": "trig_018M6mTQAzd2T1UxJykCSziA",
+    "enabled": true,
     "name": "Arena: Kalshi lab"
    }
   },
@@ -264,8 +264,8 @@
     "cadence": "every hour",
     "cron": "24 * * * *",
     "cap_minutes": 25,
-    "trigger_id": null,
-    "enabled": false,
+    "trigger_id": "trig_01QqBExkKJvu4FDYWKXX5xYu",
+    "enabled": true,
     "name": "Arena: Polymarket lab"
    }
   },
@@ -366,8 +366,8 @@
     "cadence": "every hour",
     "cron": "4 * * * *",
     "cap_minutes": 25,
-    "trigger_id": null,
-    "enabled": false,
+    "trigger_id": "trig_01Gf91kr2FoQofE24uTbwh8K",
+    "enabled": true,
     "name": "Arena: Crypto derivatives lab"
    }
   }
