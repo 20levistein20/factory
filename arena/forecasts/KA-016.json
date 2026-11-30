@@ -1,0 +1,8 @@
+{
+ "bot": "KA-016",
+ "model": "sonnet-5.5",
+ "asof": 1796077367,
+ "snapshot_ts": 1796076849,
+ "forecasts": [],
+ "note": "No edge found: Senate Dem leader vote is Dec 1 by secret ballot (Van Hollen claims ~15, public count ~5 plus 6 anti-Schumer, market looks fair); Huang testimony scheduled Dec 1 so 0.99 is fair; shutdown 0.28 consistent with stopgap-likely reporting but unverified."
+}

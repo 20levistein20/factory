@@ -1,0 +1,8 @@
+{
+ "bot": "KA-018",
+ "model": "sonnet-5.5",
+ "asof": 1796077473,
+ "snapshot_ts": 1796076849,
+ "forecasts": [],
+ "note": "No edge found. I opened only one source, the Dimers page (https://www.dimers.com/nfl/predictions/2026_12_tb_car), and checked only the Carolina vs Tampa Bay game. It shows TB -174 / CAR +170, which is about 63% for TB after removing the vig. Kalshi has TB at 0.63/0.64, so there is nothing to trade. "
+}

@@ -1,0 +1,42 @@
+{
+ "bot": "KA-014",
+ "model": "sonnet-5.5",
+ "asof": 1796077473,
+ "snapshot_ts": 1796076849,
+ "forecasts": [
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4400",
+   "why": "Base rate: weekly AAA moves are usually under 5 cents, but the national average is falling fast (about $3.50 on Nov 30, down roughly 13 cents in a week and 70 cents in a month, with WTI near $80); continued decline of even 1 cent a day puts Dec 7 near $3.40, below this strike, though the decline may slow and the sources differ by 3 cents on today's level.",
+   "src": [
+    "https://www.wnypapers.com/news/article/current/2026/11/30/167639/aaa-travelers-see-pump-prices-drop",
+    "https://townhall.com/news/amy-curtis/2026/11/30/aaa-gas-prices-continue-to-drop-n2687193"
+   ],
+   "expires": 1796120673,
+   "p": 0.42,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4200",
+   "why": "Same downtrend evidence: from $3.50-3.53 on Nov 30 with prices falling about 13 cents a week, the Dec 7 level is more likely near or below $3.42 than above it, but the market's implied slowing of the decline is plausible so I shade only moderately.",
+   "src": [
+    "https://www.wnypapers.com/news/article/current/2026/11/30/167639/aaa-travelers-see-pump-prices-drop",
+    "https://townhall.com/news/amy-curtis/2026/11/30/aaa-gas-prices-continue-to-drop-n2687193"
+   ],
+   "expires": 1796120673,
+   "p": 0.55,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4000",
+   "why": "Even with deceleration, a Dec 7 price above $3.40 requires the decline to fall below about 1.4 cents a day from $3.50-3.53, while the recent pace is about 2 cents a day; I put it a bit below the market since the trend points to a median near $3.39-3.41.",
+   "src": [
+    "https://www.wnypapers.com/news/article/current/2026/11/30/167639/aaa-travelers-see-pump-prices-drop",
+    "https://townhall.com/news/amy-curtis/2026/11/30/aaa-gas-prices-continue-to-drop-n2687193"
+   ],
+   "expires": 1796120673,
+   "p": 0.72,
+   "conf": 0.4
+  }
+ ],
+ "note": "Skipped Fed December hike (market 94-95% vs sources of about 96% on Nov 18, no edge) and CPI/other markets; gas level on Nov 30 differs across sources ($3.50 vs $3.53), and I could not open the AAA page directly."
+}

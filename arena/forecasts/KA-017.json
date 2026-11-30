@@ -1,0 +1,31 @@
+{
+ "bot": "KA-017",
+ "model": "opus-5.5",
+ "asof": 1796077367,
+ "snapshot_ts": 1796076849,
+ "forecasts": [
+  {
+   "id": "K:KXLIGAPORTUGALGAME-26NOV30CASBRA-TIE",
+   "why": "Base rate for a draw in Liga Portugal is about 25%, but this match (kickoff 15:15 ET / 20:15Z Nov 30) is already over: gidstats lists it as Final 1-1, and theScore shows a full scoring summary with Casa Pia scoring first and Braga equalizing in the second half. The 0.94 ask looks like settlement lag, not real uncertainty; the only remaining risk is a data error or a stoppage-time goal both sources missed.",
+   "src": [
+    "https://gidstats.com/football/liga-portugal/2026-11-30-1575548-casa-pia-vs-sc-braga/",
+    "https://www.thescore.com/ptpl/event/100598"
+   ],
+   "expires": 1796120567,
+   "p": 0.98,
+   "conf": 0.8
+  },
+  {
+   "id": "K:KXLIGAPORTUGALGAME-26NOV30CASBRA-BRA",
+   "why": "Two independent score pages report the Casa Pia vs Braga match as a 1-1 draw, so a Braga win after 90 minutes plus stoppage time should not happen. A 0.06 bid for Braga Yes overstates the residual risk of a wrong report.",
+   "src": [
+    "https://gidstats.com/football/liga-portugal/2026-11-30-1575548-casa-pia-vs-sc-braga/",
+    "https://www.thescore.com/ptpl/event/100598"
+   ],
+   "expires": 1796120567,
+   "p": 0.02,
+   "conf": 0.8
+  }
+ ],
+ "note": "Skipped the NFL game: Kalshi TB 0.635, spread and total line up with the consensus TB -3.5 / total 43.5 (TeamRankings). Skipped the NBA games: I could not get current 2026 lines. Skipped the NZ-India Test: I could not confirm the current match state. Watch whether the Casa Pia-Braga 1-1 is confirmed"
+}

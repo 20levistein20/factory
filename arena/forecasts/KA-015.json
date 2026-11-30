@@ -1,0 +1,32 @@
+{
+ "bot": "KA-015",
+ "model": "opus-5.5",
+ "asof": 1796077367,
+ "snapshot_ts": 1796076849,
+ "forecasts": [
+  {
+   "id": "K:KXGOVTSHUTDOWN-26DEC12",
+   "why": "Base rate: five of the six December funding deadlines since 2018 ended with a CR or full-year bills, so roughly 15-20%. 2026 has already had two lapses, and some Senate Democrats want limits on Iran-war funding, which pushes the estimate up. Against that, the White House has sent CR anomalies with a CR through March, appropriators like Rounds and DeLauro expect a stopgap, and Democrats who take the majority on Jan 3 have little reason to force a lame-duck shutdown. A short overnight lapse would ",
+   "src": [
+    "https://governmentshutdowntracker.com/funding-deadline/",
+    "https://www.newsweek.com/us-government-shutdown-december-deadline-12778991"
+   ],
+   "expires": 1796120567,
+   "p": 0.21,
+   "conf": 0.3
+  },
+  {
+   "id": "K:KXTRUMPADMINLEAVE-26DEC31-KDIA",
+   "why": "Base rate: an acting head with no forced deadline usually stays for a one-month window. Reports from Nov 10 and Nov 20 say Sara Brenner is under consideration to replace Diamantas, but nothing has happened in about 20 days. Per BioPharma Dive via CASRAI, the withdrawal of Overton's nomination restarts his 210-day Vacancies Act clock, so no statutory deadline forces him out before 2027. Brenner now works at HHS, not FDA, which may complicate her installation. 66% seems too high for a possibility ",
+   "src": [
+    "https://insights.citeline.com/hbw-insight/health/policy-and-regulation/regulation/us-fda-may-get-another-acting-commissioner-before-democrats-control-confirmation-4XVLCZH54FAZHN666GR3TECGNI/",
+    "https://casrai.org/news/fda-commissioner-nominee-overton-withdrawn-acting-leadership-2026",
+    "https://www.biocentury.com/article/661541/overton-confirmation-unlikely-brenner-under-consideration-as-acting-fda-commissioner"
+   ],
+   "expires": 1796120567,
+   "p": 0.5,
+   "conf": 0.3
+  }
+ ],
+ "note": "Skipped the Schumer/Van Hollen vote-count ladder (secret-ballot caucus vote on Dec 1; whether tallies get released is unconfirmed; public counts are WaPo 17 Schumer / 7 VH / 29 uncommitted, which looks priced in; note the ladders look slightly inconsistent, Schumer>=40 at 18% vs VH<=15 at ~39%). Wat"
+}

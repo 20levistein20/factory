@@ -1,0 +1,8 @@
+{
+ "bot": "KA-013",
+ "model": "opus-5.5",
+ "asof": 1796077366,
+ "snapshot_ts": 1796076849,
+ "forecasts": [],
+ "note": "No edge clears the 4c threshold. Fed Dec: CME FedWatch about 98% for +25bp (political.org, koreadaily, Nov 25-26) vs Kalshi 0.95 ask, a gap of about 3c. Gas: AAA $3.507 on Nov 30, falling about 1-2c/day (Nov 23 $3.637, Nov 29 $3.517); the Dec 7 ladder median of about $3.45 matches the slowing declin"
+}
