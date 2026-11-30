@@ -160,8 +160,9 @@ To republish after `scripts/sync_data.sh`: call the artifact tool `get_artifact`
 read the live version id, then `publish_files` with that slug and `base_version` and the two files
 `{"as": "index.html", "path": "<repo>/data/site/index.html"}` and
 `{"as": "data.json", "path": "<repo>/data/site/data.json"}`. If the call is refused because the
-version moved, read the version again and retry once. Everything on the screen comes from engine
-files; the page has no numbers of its own.
+version moved, read the version again and retry once. The publish tool only attaches files that sit
+under the session's working folder, so clone the repo there (not under /tmp). Everything on the
+screen comes from engine files; the page has no numbers of its own.
 
 ## Files
 
