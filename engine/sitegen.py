@@ -41,7 +41,7 @@ def _group(bots, key):
         out.setdefault(b[key], []).append(b)
     rows = []
     for k, xs in out.items():
-        live = [x for x in xs if x["status"] == "active"]
+        live = [x for x in xs if x["status"] in ("active", "pending")]
         sh = [x["sharpe"] for x in live if x["sharpe"] is not None]
         best = max(live, key=lambda x: x["pnl_pct"], default=None)
         rows.append({"key": k, "n": len(live), "pnl": _r(sum(x["pnl"] for x in xs), 2),
@@ -152,7 +152,7 @@ def build(st, cfg, roster, now, view=None):
         dead.append({k: g.get(k) for k in ("id", "name", "desk", "model", "species", "reason", "detail", "ts", "final_equity",
                                            "age_days", "post_mortem", "replaced_by")})
     dead.sort(key=lambda x: -(x.get("ts") or 0))
-    live = [b for b in bots if b["status"] == "active"]
+    live = [b for b in bots if b["status"] in ("active", "pending")]
     elapsed_days = (now - tstate["first_ts"]) / 86400.0 if tstate.get("first_ts") else 0.0
     expected = min(1440 / cfg["tick"]["minutes"], max(1.0, elapsed_days * 1440 / cfg["tick"]["minutes"]))
     data = {

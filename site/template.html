@@ -336,7 +336,7 @@ function renderTop() {
   const dk = $("#desks"); dk.textContent = "";
   for (const d of D.desks) {
     const box = el("div", "desk"); box.append(el("span", "dot " + d.id), el("b", null, d.label));
-    const live = D.bots.filter(x => x.desk === d.id && x.status === "active").length;
+    const live = D.bots.filter(x => x.desk === d.id && (x.status === "active" || x.status === "pending")).length;
     box.append(el("span", "muted num", `${live}/${d.target} seats`));
     if (d.ok == null) box.append(badge("pending"));
     else { const p = el("span", "pill " + (d.ok ? "good" : "bad")); p.append(el("i", null, d.ok ? "✓" : "✕"), document.createTextNode(d.ok ? `Data ok · ${d.n_markets} instruments` : "Data down")); box.append(p); if (!d.ok && d.err) box.title = d.err; }
@@ -350,7 +350,7 @@ function renderTop() {
   tile("Winning / losing", document.createTextNode(`${a.winners} / ${a.losers}`), `${a.bots_live - a.winners - a.losers} flat of ${a.bots_live} live`);
   const vac = Object.values(a.vacancies || {}).reduce((x, y) => x + y, 0);
   tile("Open seats", document.createTextNode(String(vac)), vac ? "waiting for a manager to seat a replacement" : "every seat is filled");
-  tile("Ticks, last 24h", document.createTextNode(`${a.ticks_24h}/${a.ticks_expected_24h}`), a.tick_no ? `${a.tick_no} ticks since ${dt(a.first_tick)}` : "none yet");
+  tile("Ticks, last 24h", document.createTextNode(a.tick_no ? `${a.ticks_24h}/${a.ticks_expected_24h}` : "–"), a.tick_no ? `${a.tick_no} ticks since ${dt(a.first_tick)}` : `first tick pending · then every ${a.tick_minutes} min`);
   const cands = (a.candidates || []).length;
   tile("Real-money candidates", document.createTextNode(String(cands)), cands ? a.candidates.join(", ") : a.decision_date ? `none yet · desk review ${a.review_date}, decision ${a.decision_date}` : "none has cleared the paper bar");
   $("#curve-note").textContent = "all bots, including removed ones";
