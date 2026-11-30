@@ -9,12 +9,15 @@ on:
     branches: [main]
     paths: ["ops/run-now"]        # change this file and push to force a tick (and an API probe) now
 concurrency:
-  group: arena-tick
+  group: arena-engine
   cancel-in-progress: false
 permissions:
   contents: write
 jobs:
   tick:
+    # While the repository is private this half-hourly tick is the engine (it fits the free minutes).
+    # Once the repository is public, loop.yml takes over and this job is skipped.
+    if: github.repository_visibility != 'public'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:

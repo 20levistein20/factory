@@ -40,3 +40,18 @@ def health_of(snap):
             h["venues"] = d["venues"]
         out[desk] = h
     return out
+
+
+def fetch_light_all(cfg, now, universe, must=(), series_meta=None, http=http_json):
+    """Fast-tick fetch: re-quote the last full universe on the binary desks, full pull on derivatives
+    (it is only a handful of requests). `universe` is the snapshot returned by the last fetch_all."""
+    must = set(must)
+    ku = (universe["desks"].get("kalshi") or {}).get("markets") or []
+    pu = (universe["desks"].get("polymarket") or {}).get("markets") or []
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        fk = ex.submit(_guard, kalshi.fetch_light, cfg, now, ku, must, series_meta, http)
+        fp = ex.submit(_guard, polymarket.fetch_light, cfg, now, pu, http)
+        fd = ex.submit(_guard, derivs.fetch, cfg, now, must, http, None)
+        k, p, d = fk.result(), fp.result(), fd.result()
+    d["kxp"] = (universe["desks"].get("derivs") or {}).get("kxp") or []
+    return {"ts": now, "desks": {"kalshi": k, "polymarket": p, "derivs": d}}

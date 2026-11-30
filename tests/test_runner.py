@@ -124,3 +124,43 @@ def test_admit_policy_blocks_unsafe_code():
                 "def f(c):\n    return c._acct\n", "def f():\n    eval('1')\n", "import random\n", "print('hi')\n",
                 "def f():\n    while True:\n        pass\n"):
         assert admit.policy(bad, pathlib.Path("x.py")), bad
+
+
+def test_fast_ticks_keep_the_slow_clock_and_only_fast_bots_act(tmp_path):
+    fc_bot = {"id": "KA-F1", "name": "fc", "desk": "kalshi", "species": "forecaster", "module": "engine.forecast_trader", "cls": "ForecastTrader"}
+    root = make_root(tmp_path, [BOTS[0], dict(BOTS[3], cadence="fast"), fc_bot])
+    data = tmp_path / "data"
+    w = SimWorld(seed=4, tick_min=2)
+    (data / "hist").mkdir(parents=True)
+    json.dump(w.backfill(), open(data / "hist" / "hl_daily.json", "w"))
+    carry, ticks, slow = {}, [], 0
+    for i in range(46):                                  # 92 simulated minutes of 2-minute ticks
+        s = run_tick(root, data, now=w.now + w.dt, snapshot=w.step(), build_site=False, fast="auto", carry=carry)
+        assert s["errors"] == []
+        ticks.append(s["tick"])
+        slow += s["slow"]
+    assert slow == 4 and ticks[0] == 1 and ticks[-1] == 4      # the slow clock moved once per 30 minutes
+    st = Store(root, data)
+    assert len(st.snapshot_paths()) == 4                       # snapshots (history frames) only on slow ticks
+    lines = [json.loads(ln) for ln in open(data / "ticks.jsonl")]
+    assert sum(1 for x in lines if x.get("f")) == 42
+    eq = [ln.split(",") for p in sorted((data / "equity").glob("*.csv")) for ln in open(p)]
+    assert 8 <= len({r[0] for r in eq}) <= 14                   # equity rows every ~10 minutes, not every tick
+    assert st.account("KA-901").get("ms") is not None           # the slow bot did run, on slow ticks
+
+
+def test_live_fast_tick_requotes_the_last_universe(tmp_path):
+    root = make_root(tmp_path, BOTS)
+    data = tmp_path / "data"
+    http = fake_http()
+    carry = {}
+    run_tick(root, data, now=NOW, http=http, fast="auto", carry=carry, build_site=False)
+    n_full = len(http.calls)
+    assert "universe" in carry
+    s = run_tick(root, data, now=NOW + 120, http=http, fast="auto", carry=carry, build_site=False)
+    light = http.calls[n_full:]
+    assert not s["slow"] and s["errors"] == [] and all(h["ok"] for h in s["health"].values())
+    assert any("tickers=" in u for u in light) and any("/books" in u for u in light)
+    assert not any("gamma-api" in u for u in light)            # no metadata scan on a fast tick
+    assert not any("min_close_ts" in u for u in light)         # and no forty-page Kalshi scan
+    assert s["health"]["kalshi"]["n"] >= 4 and s["health"]["polymarket"]["n"] >= 5

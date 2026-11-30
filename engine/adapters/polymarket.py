@@ -147,6 +147,7 @@ def normalise(m, cfg, now):
         "fee": ["p", rate, exp], "tick": fnum(m.get("orderPriceMinTickSize"), 0.01),
         "min": fnum(m.get("orderMinSize"), 5.0),
         "neg": 1 if (m.get("negRisk") or ev.get("negRisk")) else 0,
+        "tok": str(toks[0]),
     }
     git = m.get("groupItemTitle") or ""
     if git:
@@ -279,4 +280,37 @@ def fetch(cfg, now, must=(), http=http_json):
     out = [n for n in out if n["yb"] is not None or n["ya"] is not None or n.get("stale")]
     stats["n"] = len(out)
     return {"ok": True, "markets": out, "resolved": resolved, "rules": rules, "stats": stats, "err": None,
+            "ms": int((time.time() - t0) * 1000)}
+
+
+def fetch_light(cfg, now, universe, http=http_json):
+    """Re-quote the markets found by the last full fetch, straight from the CLOB (one or two requests).
+    Metadata and resolution are left to the next full fetch."""
+    u = cfg["universe"]["polymarket"]
+    t0 = time.time()
+    out, tokmap = [], {}
+    for m in universe:
+        if m.get("stale") or not m.get("tok") or not m.get("close") or m["close"] <= now:
+            continue
+        n = dict(m)
+        out.append(n)
+        tokmap[n["tok"]] = n
+    stats = {"light": 1, "books": 0}
+    toks = list(tokmap)
+    seen = set()
+    for i in range(0, len(toks), 400):
+        try:
+            books = http(f"{u['clob']}/books", method="POST", body=[{"token_id": t} for t in toks[i:i + 400]], timeout=20)
+        except HttpError as e:
+            return {"ok": False, "markets": [], "resolved": {}, "rules": {}, "stats": stats, "err": str(e)[:200],
+                    "ms": int((time.time() - t0) * 1000)}
+        for b in books if isinstance(books, list) else []:
+            n = tokmap.get(str(b.get("asset_id")))
+            if n is not None:
+                apply_book(n, b, u["book_levels"])
+                seen.add(n["id"])
+                stats["books"] += 1
+    out = [n for n in out if n["id"] in seen and (n["yb"] is not None or n["ya"] is not None)]
+    stats["n"] = len(out)
+    return {"ok": True, "markets": out, "resolved": {}, "rules": {}, "stats": stats, "err": None,
             "ms": int((time.time() - t0) * 1000)}

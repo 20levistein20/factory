@@ -1,0 +1,40 @@
+# The fast Clock. Only runs while the repository is PUBLIC (public repos get unlimited Actions minutes).
+# One job ticks every two minutes for about 27 minutes, then starts the next run itself, so the bots
+# trade around the clock. The schedule below is only a watchdog that restarts the chain if it breaks.
+# Uses no secrets and can place no orders.
+name: loop
+on:
+  schedule:
+    - cron: "3,18,33,48 * * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["ops/run-now"]
+concurrency:
+  group: arena-engine
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  loop:
+    if: github.repository_visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --quiet --depth 1 origin data
+            git worktree add --quiet -B data data FETCH_HEAD
+          else
+            git worktree add --quiet --orphan -b data data
+          fi
+      - name: Tick every two minutes
+        run: python3 scripts/loop.py --data data
+      - name: Hand over to the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run loop.yml --ref main || true

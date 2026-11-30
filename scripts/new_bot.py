@@ -55,6 +55,15 @@ if __name__ == "__main__":
             sys.exit(f"{modname} is already seated; a clone needs different --params")
         bot = {"id": next_id(cls.DESK, r, status=st.status()), "name": a.name or cls.NAME, "desk": cls.DESK, "species": "quant",
                "module": modname, "model": a.model, "thesis": cls.THESIS, "params": params}
+        # Fast clock (2 minutes) only for bots that do not churn on it; the churn test decides, not the author.
+        bot["cadence"] = "slow"
+        if not a.skip_admit:
+            import cadence_check
+            probe = [dict(bot, id="TEST-1")]
+            s_, f_ = cadence_check.run(probe, "slow", 1.0, 11)["TEST-1"], cadence_check.run(probe, "fast", 1.0, 11)["TEST-1"]
+            if (not f_["err"] and not f_["killed"] and f_["fills"] <= 3 * s_["fills"] + 10
+                    and (f_["eq"] or 0) >= (s_["eq"] or 0) - 100.0 and (f_["ms"] or 0) < 400):
+                bot["cadence"] = "fast"
     bot["author"] = a.author or f"{a.model} agent"
     bot["gen"] = 1
     if a.parent:

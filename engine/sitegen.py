@@ -130,18 +130,21 @@ def build(st, cfg, roster, now, view=None):
     if cur_ts is not None:
         curve.append([cur_ts, round(sum(last.values()), 2)])
     # ticks landed in the last 24h
-    landed = 0
+    landed = fast_24h = 0
     last_tick = None
     try:
         with open(st.data / "ticks.jsonl", "r", encoding="utf-8") as f:
-            for ln in f.readlines()[-400:]:
+            for ln in f.readlines()[-1600:]:
                 try:
                     t = json.loads(ln)
                 except json.JSONDecodeError:
                     continue
                 last_tick = t["ts"]
                 if now - t["ts"] <= 86400:
-                    landed += 1
+                    if t.get("f"):
+                        fast_24h += 1
+                    else:
+                        landed += 1
     except FileNotFoundError:
         pass
     dead = [{"id": b["id"], "name": b["name"], "desk": b["desk"], "model": b.get("model"), "species": b.get("species"),
@@ -166,6 +169,7 @@ def build(st, cfg, roster, now, view=None):
             "candidates": [b["id"] for b in live if b["badge"] == "candidate"],
             "first_tick": tstate.get("first_ts"), "last_tick": last_tick, "tick_no": tstate.get("n", 0),
             "ticks_24h": landed, "ticks_expected_24h": round(expected), "tick_minutes": cfg["tick"]["minutes"],
+            "fast_ticks_24h": fast_24h, "fast_seconds": cfg["tick"].get("fast_seconds"), "fast_n": tstate.get("fast_n", 0),
             "vacancies": vacancies(cfg, roster, status), "curve": downsample(curve, 220),
             "review_date": (factory.get("kill_rule") or {}).get("review_date"),
             "decision_date": (factory.get("kill_rule") or {}).get("decision_date"),

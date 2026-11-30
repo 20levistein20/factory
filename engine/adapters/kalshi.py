@@ -303,3 +303,47 @@ def fetch_perps_reference(cfg, http=http_json):
             "asset_class": m.get("asset_class"),
         })
     return out
+
+
+def fetch_light(cfg, now, universe, must=(), series_meta=None, http=http_json):
+    """Re-quote the markets found by the last full fetch, by ticker (about ten requests instead of a
+    forty-page scan). Results of held markets are picked up here too."""
+    u = cfg["universe"]["kalshi"]
+    t0 = time.time()
+    need = [t[2:] for t in must if t.startswith("K:")]
+    tickers = list(dict.fromkeys([m["id"][2:] for m in universe if not m.get("stale")] + need))
+    raw, stats = {}, {"light": 1, "requests": 0}
+    for i in range(0, len(tickers), 100):
+        try:
+            j = _get(u["base"], u.get("base_alt"), "/markets", {"tickers": ",".join(tickers[i:i + 100]), "limit": 1000}, http)
+        except HttpError as e:
+            if not raw:
+                return {"ok": False, "markets": [], "resolved": {}, "rules": {}, "stats": stats, "err": str(e)[:200],
+                        "ms": int((time.time() - t0) * 1000)}
+            stats["errors"] = stats.get("errors", 0) + 1
+            continue
+        stats["requests"] += 1
+        for m in j.get("markets") or []:
+            if m.get("ticker"):
+                raw[m["ticker"]] = m
+    out, resolved = [], {}
+    for t in need:
+        if t in raw:
+            r = resolution(raw[t])
+            if r is not None:
+                resolved["K:" + t] = r
+    for t, m in raw.items():
+        n = normalise(m, series_meta, now)
+        if n is None:
+            continue
+        if m.get("status") != "active" or not n["close"] or n["close"] <= now:
+            if t in need and "K:" + t not in resolved:
+                n["stale"] = 1
+                out.append(n)
+            continue
+        if n["yb"] is None and n["ya"] is None:
+            continue
+        out.append(n)
+    stats["n"] = len(out)
+    return {"ok": True, "markets": out, "resolved": resolved, "rules": {}, "stats": stats, "err": None,
+            "ms": int((time.time() - t0) * 1000)}

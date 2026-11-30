@@ -23,7 +23,8 @@
     "history_ticks": 48,
     "snapshot_retention_days": 7,
     "strategy_timeout_s": 2.0,
-    "max_orders_per_tick": 25
+    "max_orders_per_tick": 25,
+    "fast_seconds": 120
   },
   "execution": {
     "fill_fraction": 0.5,
@@ -166,5 +167,13 @@
       "opus-5.5",
       "sonnet-5.5"
     ]
+  },
+  "loop": {
+    "_doc": "Fast loop (public repo only): one long job ticks every tick.fast_seconds. Strategies written for the 30-minute clock keep it; fast bots and forecasters act on every fast tick; resting orders, settlement, marks and kill rules run on every fast tick for everyone.",
+    "run_minutes": 27,
+    "push_every_s": 300,
+    "site_every_s": 300,
+    "equity_every_s": 600,
+    "full_scan_every_s": 900
   }
 }

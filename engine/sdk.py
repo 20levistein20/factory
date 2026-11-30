@@ -30,6 +30,7 @@ class Strategy:
     DESK = ""
     THESIS = ""
     PARAMS: dict = {}
+    CADENCE = "slow"       # "slow": on_tick every 30 minutes. "fast": also on every 2-minute fast tick.
 
     def __init__(self, params=None):
         merged = dict(self.PARAMS)

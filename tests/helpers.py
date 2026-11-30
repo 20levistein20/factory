@@ -30,7 +30,8 @@ def fake_http():
                 return k["series"]
             if "tickers" in q:
                 want = set(q["tickers"][0].split(","))
-                return {"cursor": "", "markets": [m for m in k["held"]["markets"] if m["ticker"] in want]}
+                pool = {m["ticker"]: m for part in ("page1", "page2", "always", "held") for m in k[part].get("markets", [])}
+                return {"cursor": "", "markets": [m for t, m in pool.items() if t in want]}
             if "series_ticker" in q:
                 return k["always"]
             return k["page2"] if q.get("cursor") == ["CURSOR2"] else k["page1"]

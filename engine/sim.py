@@ -147,7 +147,7 @@ class SimWorld:
                 del self.mkts[mid]
                 if m["type"] == "generic":
                     self._spawn_generic(m["venue"])
-        if int(self.now / self.dt) % 48 == 0:
+        if int(self.now // 86400) != int((self.now - self.dt) // 86400):      # once a day, whatever the step
             for venue in ("kalshi", "polymarket"):
                 for und in ("BTC", "ETH"):
                     for days in (1, 2, 4, 7):

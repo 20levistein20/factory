@@ -14,7 +14,7 @@ import time
 from . import referee as ref
 from . import stats as stats_mod
 from .broker import Broker
-from .fetch import fetch_all, health_of
+from .fetch import fetch_all, fetch_light_all, health_of
 from .model import Deriv, Market, new_account, split_token
 from .sdk import Context, History, Strategy
 from .store import Store, append_lines, read_json, write_json
@@ -72,6 +72,22 @@ def load_strategy(bot):
     return inst
 
 
+def cadence_of(bot):
+    """"fast" bots act on every fast tick, "slow" bots every 30 minutes. The roster entry wins, then the
+    Strategy's CADENCE; forecasters are fast (acting on a fresh forecast is the whole point)."""
+    c = bot.get("cadence")
+    if c in ("fast", "slow"):
+        return c
+    if bot.get("species") == "forecaster":
+        return "fast"
+    try:
+        key = (bot["module"], bot.get("cls"))
+        cls = _CLS_CACHE.get(key) or type(load_strategy(bot))
+        return "fast" if getattr(cls, "CADENCE", "slow") == "fast" else "slow"
+    except Exception:
+        return "slow"
+
+
 def flat_book(snap):
     out = {}
     for d in snap.get("desks", {}).values():
@@ -118,8 +134,16 @@ def active_bots(roster, status):
     return [b for b in roster.get("bots", []) if status.get(b["id"], {}).get("status", "active") == "active"]
 
 
-def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=True, record=True, verbose=False):
-    """Run one tick. Returns a summary dict. Pass snapshot=... to replay or simulate (no network)."""
+def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=True, record=True, verbose=False,
+             fast=None, carry=None):
+    """Run one tick. Returns a summary dict. Pass snapshot=... to replay or simulate (no network).
+
+    Two clocks. The SLOW clock (tick.minutes, 30) is the one strategies were written against: ctx.tick,
+    the frames of ctx.hist and order TTLs all count slow ticks. With fast="auto" (the loop) the engine
+    also runs FAST ticks in between: every bot gets settlement, funding, resting-order fills, marks and
+    kill checks; forecasters and bots seated with cadence "fast" also get to act. fast=None (a single
+    scheduled run, a replay, a test) makes every call a slow tick, exactly as before.
+    `carry` is a dict the loop keeps between calls (last full universe, previous book)."""
     t_start = time.time()
     st = Store(root, data)
     cfg = st.config()
@@ -128,7 +152,11 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
     status = st.status()
     ts_path = st.data / "tick_state.json"
     tstate = read_json(ts_path, {"n": 0, "last_ts": None, "ref_day": None, "first_ts": None})
-    tick_no = tstate["n"] + 1
+    slow_s = cfg["tick"]["minutes"] * 60
+    is_slow = fast is None or tstate.get("slow_ts") is None or tstate["n"] == 0 or now - tstate["slow_ts"] >= slow_s - 20
+    tick_no = tstate["n"] + (1 if is_slow else 0)
+    carry = carry if carry is not None else {}
+    lp = cfg.get("loop") or {}
     bots = active_bots(roster, status)
     accounts = {}
     for b in bots:
@@ -158,7 +186,13 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
                     write_json(far_p, far)
             except Exception:
                 pass
-        snapshot = fetch_all(cfg, now, held_ids(accounts), cache.get("series"), http, far.get("tickers") or ())
+        uni = carry.get("universe")
+        if is_slow or uni is None or now - carry.get("full_ts", 0) >= lp.get("full_scan_every_s", 900):
+            snapshot = fetch_all(cfg, now, held_ids(accounts), cache.get("series"), http, far.get("tickers") or ())
+            if any(d.get("ok") for d in snapshot["desks"].values()):
+                carry["universe"], carry["full_ts"] = snapshot, now
+        else:
+            snapshot = fetch_light_all(cfg, now, uni, held_ids(accounts), cache.get("series"), http)
     snap = snapshot
     snap["ts"] = now
     view = build_view(snap)
@@ -176,7 +210,11 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
         if fr[0] < now:
             frames.append(fr)
     prev_book = frames[-1][1] if frames and now - frames[-1][0] < 3 * 3600 else {}
-    frames.append((now, flat_book(snap)))
+    if carry.get("prev_book") is not None and now - carry.get("prev_ts", 0) < 3 * 3600:
+        prev_book = carry["prev_book"]              # the previous FAST tick, for trade-through detection
+    cur_book = flat_book(snap)
+    frames.append((now, cur_book))
+    carry["prev_book"], carry["prev_ts"] = cur_book, now
     history = History(frames)
     daily = st.daily_closes()
     resolved = {}
@@ -192,9 +230,11 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
         broker.settle(acct, resolved)
         broker.accrue_funding(acct, dt_h)
         eq = broker.equity(acct)
+        acts = is_slow or cadence_of(b) == "fast"
         if view["ok"].get(desk):
             broker.process_resting(acct, desk, eq)
             eq = broker.equity(acct)
+        if view["ok"].get(desk) and acts:
             try:
                 strat = load_strategy(b)
                 fc = st.forecast(bid) if b.get("species") == "forecaster" else None
@@ -237,7 +277,9 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
             killed.append(bid)
         rows.append((bid, eq, acct["cash"], len(acct["pos"])))
         st.save_account(acct)
-    st.append_equity(now, rows)
+    if is_slow or now - tstate.get("eq_ts", 0) >= lp.get("equity_every_s", 600) or killed:
+        st.append_equity(now, rows)
+        tstate["eq_ts"] = now
     st.append_fills(now, broker.fills)
     # ---- day rollover: daily closes + referee
     today = day(now)
@@ -270,8 +312,8 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
     # ---- record
     health = {"ts": now, "iso": iso(now), "tick": tick_no, "desks": health_of(snap), "bots_active": len(bots) - len(killed) - len(culled),
               "strategy_errors": errors[:20], "killed": killed, "culled": culled, "fills": len(broker.fills),
-              "interval_min": cfg["tick"]["minutes"]}
-    if record:
+              "interval_min": cfg["tick"]["minutes"], "slow": bool(is_slow), "fast_n": tstate.get("fast_n", 0) + (0 if is_slow else 1)}
+    if record and is_slow:
         rec = {"ts": now, "desks": {}}
         for desk, d in snap["desks"].items():
             rec["desks"][desk] = {k: d[k] for k in ("ok", "markets", "insts", "index", "dlv", "kxp", "resolved") if k in d and d[k] not in (None, [], {})}
@@ -291,16 +333,24 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
     if live:
         _hl_backfill(st, cfg, view, now, http, tstate)
     tstate.update({"n": tick_no, "last_ts": now, "first_ts": tstate.get("first_ts") or now})
+    if is_slow:
+        tstate["slow_ts"] = now
+    else:
+        tstate["fast_n"] = tstate.get("fast_n", 0) + 1
+    do_site = build_site and (is_slow or fast is None or now - tstate.get("site_ts", 0) >= lp.get("site_every_s", 300))
+    if do_site:
+        tstate["site_ts"] = now
     write_json(ts_path, tstate)
     health["elapsed_ms"] = int((time.time() - t_start) * 1000)
     write_json(st.data / "health.json", health, indent=1)
     append_lines(st.data / "ticks.jsonl", [__import__("json").dumps({
         "ts": int(now), "n": tick_no, "ok": {k: v["ok"] for k, v in health["desks"].items()}, "fills": len(broker.fills),
-        "bots": health["bots_active"], "errs": len(errors), "ms": health["elapsed_ms"]}, separators=(",", ":"))])
-    if build_site:
+        "bots": health["bots_active"], "errs": len(errors), "ms": health["elapsed_ms"], **({} if is_slow else {"f": 1})},
+        separators=(",", ":"))])
+    if do_site:
         from . import sitegen
         sitegen.build(st, cfg, roster, now, view=view)
-    summary = {"tick": tick_no, "ts": now, "bots": len(bots), "fills": len(broker.fills), "errors": errors,
+    summary = {"tick": tick_no, "slow": bool(is_slow), "ts": now, "bots": len(bots), "fills": len(broker.fills), "errors": errors,
                "killed": killed, "culled": culled, "health": health["desks"], "elapsed_ms": health["elapsed_ms"]}
     if verbose:
         print(__import__("json").dumps(summary, indent=1, default=str))
