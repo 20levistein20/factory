@@ -853,3 +853,4 @@
 {"ts":1796117560.524918,"bot":"PO-014","inst":"P:7492178:Y","side":"buy","qty":20.0,"px":0.373,"fee":0.04677,"maker":false,"tag":"forecast","kind":"binary","title":"Kim Jong Un visits China by December 31, 2026?"}
 {"ts":1796117680.501191,"bot":"KA-006","inst":"K:KXCOCACOLAPOS-26DEC03-T102.5:N","side":"buy","qty":14.0,"px":0.95,"fee":0.05,"maker":false,"tag":"fade longshot","kind":"binary","title":"Will Coca-Cola Point of Sale Growth for November 2026 be above 102.5 ?"}
 {"ts":1796117680.501191,"bot":"PO-014","inst":"P:7492178:Y","side":"buy","qty":20.0,"px":0.373,"fee":0.04677,"maker":false,"tag":"forecast","kind":"binary","title":"Kim Jong Un visits China by December 31, 2026?"}
+{"ts":1796117692.9223855,"bot":"PO-014","inst":"P:7492178:Y","side":"buy","qty":16.0,"px":0.373,"fee":0.03742,"maker":false,"tag":"forecast","kind":"binary","title":"Kim Jong Un visits China by December 31, 2026?"}
