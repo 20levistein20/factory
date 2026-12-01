@@ -43,34 +43,6 @@
    "cadence": "fast"
   },
   {
-   "id": "KA-004",
-   "name": "Ladder monotone arb",
-   "desk": "kalshi",
-   "species": "quant",
-   "module": "arena.strategies.kalshi.ladder_monotone",
-   "model": "opus-5.5",
-   "thesis": "Strike ladders are quoted market by market, so YES(low K) is sometimes cheaper than YES(high K) can be sold for; YES(low)+NO(high) pays >= $1 in every state, so buying it under $1 is riskless. Wrong if locked pairs lose money after fees, i.e. the observed violations are stale quotes that never fill.",
-   "params": {},
-   "author": "Opus 5.5 builder agent, founding draft 2026-11-30",
-   "gen": 1,
-   "seated": 1796071180,
-   "cadence": "slow"
-  },
-  {
-   "id": "KA-005",
-   "name": "Late drift follower",
-   "desk": "kalshi",
-   "species": "quant",
-   "module": "arena.strategies.kalshi.late_drift",
-   "model": "sonnet-5.5",
-   "thesis": "Steady one-way drift on accelerating volume in the last 1-2 days keeps going as information arrives and the book re-prices slowly. Wrong if drift followers on average exit below entry after fees, i.e. late moves mean-revert or are fully priced already.",
-   "params": {},
-   "author": "Sonnet 5.5 builder agent, founding draft 2026-11-30",
-   "gen": 1,
-   "seated": 1796071180,
-   "cadence": "fast"
-  },
-  {
    "id": "KA-006",
    "name": "Longshot NO harvester",
    "desk": "kalshi",
@@ -153,20 +125,6 @@
    "gen": 1,
    "seated": 1796071181,
    "cadence": "slow"
-  },
-  {
-   "id": "KA-012",
-   "name": "Volume Breakout",
-   "desk": "kalshi",
-   "species": "quant",
-   "module": "arena.strategies.kalshi.volume_breakout",
-   "model": "sonnet-5.5",
-   "thesis": "A price break out of its 24-tick range on a volume surge reflects informed flow that keeps drifting for a few hours, more than the spread and fee cost. Wrong if post-break returns at our exits average below zero after costs, i.e. breaks mean-revert.",
-   "params": {},
-   "author": "Sonnet 5.5 builder agent, founding draft 2026-11-30",
-   "gen": 1,
-   "seated": 1796071181,
-   "cadence": "fast"
   },
   {
    "id": "PO-001",
@@ -323,20 +281,6 @@
    "cadence": "fast"
   },
   {
-   "id": "PO-012",
-   "name": "Volume-backed trend follow",
-   "desk": "polymarket",
-   "species": "quant",
-   "module": "arena.strategies.polymarket.trend_follow",
-   "model": "sonnet-5.5",
-   "thesis": "Sustained 1-2 day price drifts on high volume reflect slowly diffusing information and continue past costs. Wrong if entries are reversed by the trailing stop more often than they run, making average P&L per trade negative.",
-   "params": {},
-   "author": "Sonnet 5.5 builder agent, founding draft 2026-11-30",
-   "gen": 1,
-   "seated": 1796071181,
-   "cadence": "fast"
-  },
-  {
    "id": "DV-001",
    "name": "Perp buy-write",
    "desk": "derivs",
@@ -407,20 +351,6 @@
    "cadence": "fast"
   },
   {
-   "id": "DV-006",
-   "name": "OI-confirmed breakout",
-   "desk": "derivs",
-   "species": "quant",
-   "module": "arena.strategies.derivs.oi_breakout",
-   "model": "sonnet-5.5",
-   "thesis": "Range breakouts that come with rising open interest and volume reflect new money and trend further; unconfirmed ones fade. Wrong if confirmed breakouts do not out-earn their stops and costs over a few weeks.",
-   "params": {},
-   "author": "Sonnet 5.5 builder agent, founding draft 2026-11-30",
-   "gen": 1,
-   "seated": 1796071182,
-   "cadence": "fast"
-  },
-  {
    "id": "DV-007",
    "name": "Pairs ratio z-score",
    "desk": "derivs",
@@ -449,20 +379,6 @@
    "cadence": "fast"
   },
   {
-   "id": "DV-009",
-   "name": "Majors vol-target trend",
-   "desk": "derivs",
-   "species": "quant",
-   "module": "arena.strategies.derivs.trend_majors",
-   "model": "opus-5.5",
-   "thesis": "Crypto majors trend over weeks because flows (ETF, leverage cycles, momentum funds) are slow, so risk-balanced long/short positions on the trend sign earn the persistence. Wrong if trend-sign positions on BTC/ETH/SOL lose money net of fees and funding over a multi-week window.",
-   "params": {},
-   "author": "Opus 5.5 builder agent, founding draft 2026-11-30",
-   "gen": 1,
-   "seated": 1796071182,
-   "cadence": "slow"
-  },
-  {
    "id": "DV-010",
    "name": "VRP short strangle, delta-hedged",
    "desk": "derivs",
@@ -472,34 +388,6 @@
    "thesis": "Option buyers overpay for crash and squeeze insurance, so BTC/ETH implied vol usually exceeds the vol that is later realised; selling hedged OTM strangles only when implied is clearly above realised harvests that premium. Wrong if, over a month, stop-outs and hedging costs exceed the credit kept on profitable expiries, i.e. realised vol after entry is not below the implied vol we sold.",
    "params": {},
    "author": "Opus 5.5 builder agent, founding draft 2026-11-30",
-   "gen": 1,
-   "seated": 1796071182,
-   "cadence": "fast"
-  },
-  {
-   "id": "DV-011",
-   "name": "XS momentum, vol-scaled",
-   "desk": "derivs",
-   "species": "quant",
-   "module": "arena.strategies.derivs.xs_momentum",
-   "model": "opus-5.5",
-   "thesis": "Crypto perps trend relative to each other over weeks because capital and attention rotate slowly into narratives, so long the strongest and short the weakest, dollar-neutral, earns a premium over the losers' holders. Wrong if, over a month, the long-short basket's return net of fees and funding is negative while the dispersion between winners and losers persists (momentum reverses).",
-   "params": {},
-   "author": "Opus 5.5 builder agent, founding draft 2026-11-30",
-   "gen": 1,
-   "seated": 1796071182,
-   "cadence": "fast"
-  },
-  {
-   "id": "DV-012",
-   "name": "XS reversal 24h",
-   "desk": "derivs",
-   "species": "quant",
-   "module": "arena.strategies.derivs.xs_reversal",
-   "model": "sonnet-5.5",
-   "thesis": "Coins that moved most in the last day, net of the market, partly mean-revert over the next hours as forced flow fades; a dollar-neutral basket harvests this. Wrong if the reversal basket loses over a week of baskets (momentum, not reversal, dominates).",
-   "params": {},
-   "author": "Sonnet 5.5 builder agent, founding draft 2026-11-30",
    "gen": 1,
    "seated": 1796071182,
    "cadence": "fast"
@@ -580,46 +468,6 @@
    },
    "params": {},
    "thesis": "US and world politics on Kalshi: elections, nominations and confirmations, legislation, executive actions, court rulings, approval ratings. A live Sonnet 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Sonnet 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "KA-017",
-   "name": "Sports lines (Opus)",
-   "desk": "kalshi",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "cats": [
-     "sports"
-    ],
-    "max_days": 4
-   },
-   "params": {},
-   "thesis": "Game and match winners on Kalshi in the major leagues and tournaments, closing within four days. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "KA-018",
-   "name": "Sports lines (Sonnet)",
-   "desk": "kalshi",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "sonnet-5.5",
-   "beat": {
-    "cats": [
-     "sports"
-    ],
-    "max_days": 4
-   },
-   "params": {},
-   "thesis": "Game and match winners on Kalshi in the major leagues and tournaments, closing within four days. A live Sonnet 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
    "author": "Sonnet 5.5 forecaster, briefed every shift",
    "gen": 1,
    "seated": 1796071183
@@ -751,138 +599,6 @@
    "seated": 1796071183
   },
   {
-   "id": "PO-017",
-   "name": "Crypto and markets (Opus)",
-   "desk": "polymarket",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "cats": [
-     "crypto",
-     "finance",
-     "tech"
-    ]
-   },
-   "params": {},
-   "thesis": "Crypto price thresholds and events, company and index markets, and technology and AI release markets on Polymarket. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "PO-018",
-   "name": "Crypto and markets (Sonnet)",
-   "desk": "polymarket",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "sonnet-5.5",
-   "beat": {
-    "cats": [
-     "crypto",
-     "finance",
-     "tech"
-    ]
-   },
-   "params": {},
-   "thesis": "Crypto price thresholds and events, company and index markets, and technology and AI release markets on Polymarket. A live Sonnet 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Sonnet 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "PO-019",
-   "name": "Sports and culture (Opus)",
-   "desk": "polymarket",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "cats": [
-     "sports",
-     "culture",
-     "mentions",
-     "weather",
-     "other"
-    ],
-    "max_days": 7
-   },
-   "params": {},
-   "thesis": "Game winners, tournament outcomes, awards, entertainment and mention markets on Polymarket, closing within a week. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "PO-020",
-   "name": "Sports and culture (Sonnet)",
-   "desk": "polymarket",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "sonnet-5.5",
-   "beat": {
-    "cats": [
-     "sports",
-     "culture",
-     "mentions",
-     "weather",
-     "other"
-    ],
-    "max_days": 7
-   },
-   "params": {},
-   "thesis": "Game winners, tournament outcomes, awards, entertainment and mention markets on Polymarket, closing within a week. A live Sonnet 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Sonnet 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "DV-013",
-   "name": "Majors macro (Opus)",
-   "desk": "derivs",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ViewTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "unds": [
-     "BTC",
-     "ETH",
-     "SOL"
-    ]
-   },
-   "params": {},
-   "thesis": "Directional and relative views on BTC, ETH and SOL perps from macro, flows and positioning. A live Opus 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 strategist, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "DV-014",
-   "name": "Majors macro (Sonnet)",
-   "desk": "derivs",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ViewTrader",
-   "model": "sonnet-5.5",
-   "beat": {
-    "unds": [
-     "BTC",
-     "ETH",
-     "SOL"
-    ]
-   },
-   "params": {},
-   "thesis": "Directional and relative views on BTC, ETH and SOL perps from macro, flows and positioning. A live Sonnet 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Sonnet 5.5 strategist, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
    "id": "DV-015",
    "name": "Altcoin catalysts (Opus)",
    "desk": "derivs",
@@ -948,36 +664,6 @@
    "beat": {},
    "params": {},
    "thesis": "Positions around scheduled market-wide events: FOMC, CPI, payrolls, large option expiries, ETF decisions, protocol hard forks. A live Sonnet 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Sonnet 5.5 strategist, briefed every shift",
-   "gen": 1,
-   "seated": 1796071184
-  },
-  {
-   "id": "DV-019",
-   "name": "Crowd fader (Opus)",
-   "desk": "derivs",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ViewTrader",
-   "model": "opus-5.5",
-   "beat": {},
-   "params": {},
-   "thesis": "Contrarian views against crowded positioning in perps: extreme funding, one-sided open interest growth, liquidation cascades, sentiment extremes. A live Opus 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 strategist, briefed every shift",
-   "gen": 1,
-   "seated": 1796071184
-  },
-  {
-   "id": "DV-020",
-   "name": "Crowd fader (Sonnet)",
-   "desk": "derivs",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ViewTrader",
-   "model": "sonnet-5.5",
-   "beat": {},
-   "params": {},
-   "thesis": "Contrarian views against crowded positioning in perps: extreme funding, one-sided open interest growth, liquidation cascades, sentiment extremes. A live Sonnet 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
    "author": "Sonnet 5.5 strategist, briefed every shift",
    "gen": 1,
    "seated": 1796071184
@@ -1068,18 +754,19 @@
    "seated": 1796088807
   },
   {
-   "id": "PO-024",
-   "name": "Final-hours drift",
-   "desk": "polymarket",
+   "id": "KA-022",
+   "name": "Ladder monotone arb v2",
+   "desk": "kalshi",
    "species": "quant",
-   "module": "arena.strategies.polymarket.final_hours_drift",
-   "model": "sonnet-5.5",
-   "thesis": "A steady one-way drift on accelerating dollar volume in the last 3-40 hours keeps going because late information reaches the book slowly; takers on the other side are stale quotes. Wrong if followers' average exit is below entry after fees, i.e. late drifts are already priced or revert.",
+   "module": "arena.strategies.kalshi.ladder_monotone",
+   "model": "opus-5.5",
+   "thesis": "Strike ladders are quoted market by market, so YES(low K) is sometimes cheaper than YES(high K) can be sold for; YES(low)+NO(high) pays >= $1 in every state, so buying it under $1 is riskless. Wrong if locked pairs lose money after fees, i.e. the observed violations are stale quotes that never fill.",
    "params": {},
-   "cadence": "fast",
-   "author": "sonnet-5.5 agent",
-   "gen": 1,
-   "seated": 1796088832
+   "cadence": "slow",
+   "author": "opus-5.5 founding draft, pairing fixed by the owner's session 2026-12-01",
+   "gen": 2,
+   "parent": "KA-004",
+   "seated": 1796089702
   }
  ]
 }

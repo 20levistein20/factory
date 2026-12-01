@@ -1,13 +1,16 @@
 """Ladder monotone: arbitrage strike ladders whose quotes violate monotonicity.
 
-Within one Kalshi event, "above K" markets must satisfy P(above K1) >= P(above K2) for K1 < K2. The pair
+Within one strike ladder, "above K" markets must satisfy P(above K1) >= P(above K2) for K1 < K2. A ladder
+is one subject's strikes: one player's yards, one team's margin, one index at one time. A Kalshi event
+often holds many ladders (every player in a props event), and pairing across them is not an arbitrage,
+so ladders are keyed by engine.sdk.ladder_key, never by event alone (the 2026-11-30 bug). The pair
 YES(K1) + NO(K2) therefore pays at least $1 in every state, and $2 if the price settles between the
 strikes. Ladders are quoted strike by strike by different makers, so the books are sometimes
 inconsistent; when YES(K1) ask + NO(K2) ask + fees < $1 the pair is a locked profit. We also take
 near-locks (worst case a cent or two below $1) when the isotonic-smoothed ladder says the band between
 the strikes carries enough probability to make the pair clearly positive in expectation.
 """
-from engine.sdk import Strategy
+from engine.sdk import Strategy, game_key, ladder_key
 
 ABOVE = ("greater", "greater_or_equal")
 
@@ -38,7 +41,7 @@ class LadderMonotone(Strategy):
         "near_tol": 0.015,          # worst-case loss per pair accepted for a near-lock
         "min_ev": 0.03,             # expected profit per pair (smoothed band mass) for a near-lock
         "lock_frac": 0.10, "near_frac": 0.03,   # equity committed per pair trade
-        "event_frac": 0.30,         # stay inside the 35% event limit so both legs fill alike
+        "event_frac": 0.30,         # per game, both legs together: inside the 35% game limit so legs fill alike
         "min_hours": 0.5, "max_new": 4, "min_qty": 5,
         "unwind_gain": 0.005,       # sell the pair early if bids beat expected settlement by this
     }
@@ -53,7 +56,7 @@ class LadderMonotone(Strategy):
             h = m.hours_left(ctx.now)
             if h is None or h < self.p.min_hours:
                 continue
-            ev.setdefault(m.event, []).append((float(k), m))
+            ev.setdefault(ladder_key(m) + (s.get("type"),), []).append((float(k), m))
         out = {}
         for e, rows in ev.items():
             rows.sort(key=lambda r: r[0])
@@ -74,6 +77,11 @@ class LadderMonotone(Strategy):
             ma, mb = ctx.get(a), ctx.get(b)
             if ma is None or mb is None:
                 keep.append(pr)                     # one leg settled or venue down: let settlement finish
+                continue
+            if ladder_key(ma) != ladder_key(mb):    # not one ladder: never a lock, close both legs
+                for tok, mk_, qq in ((a, ma, qa), (b, mb, qb)):
+                    if qq > 0 and mk_.bid(tok[-1]) is not None:
+                        ctx.sell(tok, qq, tag="mispair unwind")
                 continue
             q = min(qa, qb)
             if qa != qb:                            # partial fill: sell the naked excess at the bid
@@ -106,7 +114,8 @@ class LadderMonotone(Strategy):
         ev_cost = {}
         for tok, pos in ctx.positions.items():
             if pos.ev:
-                ev_cost[pos.ev] = ev_cost.get(pos.ev, 0.0) + (pos.q or 0) * (pos.avg or 0)
+                g = game_key(pos.ev)
+                ev_cost[g] = ev_cost.get(g, 0.0) + (pos.q or 0) * (pos.avg or 0)
         best = []
         for e, (rows, fit) in fits.items():
             top = None
@@ -138,7 +147,8 @@ class LadderMonotone(Strategy):
         for e, key, lo, hi, ya, na, band, locked in best:
             if opened >= p.max_new:
                 break
-            room = p.event_frac * equity - ev_cost.get(e, 0.0)
+            g = game_key(lo.event)
+            room = p.event_frac * equity - ev_cost.get(g, 0.0)
             budget = min((p.lock_frac if locked else p.near_frac) * equity, room, cash)
             # takers get at most half the displayed size; both legs must fill the same amount
             qty = int(min(budget / (ya + na), 0.5 * lo.ask_size("Y"), 0.5 * hi.ask_size("N")))
@@ -155,6 +165,6 @@ class LadderMonotone(Strategy):
                                                        "band": round(band, 4)})
             used.update((lo.id, hi.id))
             cash -= qty * per
-            ev_cost[e] = ev_cost.get(e, 0.0) + qty * per
+            ev_cost[g] = ev_cost.get(g, 0.0) + qty * per
             opened += 1
         ctx.log(f"ladders={len(fits)} pairs={len(ctx.memory.get('pairs', []))} new={opened}")

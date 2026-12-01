@@ -149,8 +149,9 @@ class GameCoherence(Strategy):
                 break
             if ma.id in held or mb.id in held:
                 continue
-            room = min(p.event_frac * equity - ev_cost.get(ma.event, 0.0),
-                       p.event_frac * equity - ev_cost.get(mb.event, 0.0))
+            # both legs ride on one game, and the broker caps a game at risk.binary.max_group_frac
+            room = p.event_frac * equity - ev_cost.get(ma.event, 0.0) - (
+                ev_cost.get(mb.event, 0.0) if mb.event != ma.event else 0.0)
             budget = min(p.lock_frac * equity, room, cash)
             sza, szb = ma.ask_size(sa) or 0, mb.ask_size(sb) or 0
             qty = int(min(budget / (xa + xb), 0.5 * sza, 0.5 * szb))

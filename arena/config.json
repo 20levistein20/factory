@@ -4,18 +4,24 @@
   "desks": {
     "kalshi": {
       "plant": "ka",
-      "target_bots": 30,
-      "label": "Kalshi"
+      "target_bots": 18,
+      "label": "Kalshi",
+      "quant_seats": 12,
+      "forecaster_seats": 6
     },
     "polymarket": {
       "plant": "po",
-      "target_bots": 30,
-      "label": "Polymarket"
+      "target_bots": 18,
+      "label": "Polymarket",
+      "quant_seats": 14,
+      "forecaster_seats": 4
     },
     "derivs": {
       "plant": "dv",
-      "target_bots": 30,
-      "label": "Crypto derivatives"
+      "target_bots": 16,
+      "label": "Crypto derivatives",
+      "quant_seats": 12,
+      "forecaster_seats": 4
     }
   },
   "tick": {
@@ -38,6 +44,7 @@
     "binary": {
       "max_market_frac": 0.2,
       "max_event_frac": 0.35,
+      "max_group_frac": 0.35,
       "max_positions": 40
     },
     "derivs": {
@@ -159,7 +166,7 @@
     "max_drawdown": 0.15
   },
   "llm": {
-    "forecasters_per_shift": 8,
+    "forecasters_per_shift": 6,
     "builders_per_shift_max": 2,
     "forecast_max_markets": 12,
     "forecast_ttl_hours": 12,

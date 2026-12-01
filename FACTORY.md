@@ -14,9 +14,9 @@ HQ      Commissioner Shannon (Fable, daily)      reads every desk, keeps the kil
         The Clock (GitHub Actions, every 30 min) pulls live data, runs all 60 bots, records everything
 
 Desk                    Manager (Fable, every 2 h)   Seats
-ka  Kalshi              Foreman Keynes               22 quant + 8 forecasters
-po  Polymarket          Foreman Bayes                22 quant + 8 forecasters
-dv  Crypto derivatives  Foreman Black                22 quant + 8 strategists
+ka  Kalshi              Foreman Keynes               12 quant + 6 forecasters
+po  Polymarket          Foreman Bayes                14 quant + 4 forecasters
+dv  Crypto derivatives  Foreman Black                12 quant + 4 strategists
 ```
 
 Each desk also has a researcher (`XX-R`, Sonnet 5.5, every third shift) and a processor (`XX-P1`,
@@ -151,11 +151,11 @@ settled and kill-checked, resting orders fill, and forecasters plus the quant bo
 churn test (`scripts/cadence_check.py`) act. The other quant bots act on the 30-minute slow clock.
 While the repository is private the half-hourly `tick.yml` is the engine instead.
 
-Claude usage is spent by 145 scheduled sessions a day: each desk manager every hour, each desk Lab
-every hour, and the Head once. A manager shift briefs all 8 forecaster agents. A Lab shift runs two
-researchers and two builders. The owner asked for this ("working nonstop until the usage runs
+Claude usage is spent by 76 scheduled sessions a day (145 before the 2026-12-01 restructure): each
+desk manager every hour, each desk Lab once a day, and the Head once. A manager shift briefs the
+desk's 4 to 6 forecaster agents. A Lab shift runs two researchers and two builders. The owner asked for this ("working nonstop until the usage runs
 out"), so the sessions will use whatever the plan allows and will pause when it is spent.
-To spend less: pause the three Lab schedules first, then move the managers to every 2 or 4 hours,
+To spend less: move the managers to every 2 or 4 hours,
 or lower `llm.forecasters_per_shift` in `arena/config.json`.
 
 ## The screen

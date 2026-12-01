@@ -388,3 +388,39 @@ def jaccard(a, b):
     if not a or not b:
         return 0.0
     return len(a & b) / len(a | b)
+
+
+_NUM = re.compile(r"-?\d[\d.,]*")
+_GAME = re.compile(r"^\d{2}[A-Z]{3}\d{2}(?:\d{4})?[A-Z]{3,}")
+
+
+def ladder_key(m):
+    """What one strike ladder shares: (event, subject, title shape, close). Two markets belong to the
+    same ladder only if this key is equal. A Kalshi event often holds MANY ladders (one per player
+    in a props event, one per team in a spread event), so grouping by event alone pairs unrelated
+    outcomes. Subject comes from the ticker: K:SERIES-GAME-PLAYER-25 -> 'PLAYER', ...-TB8 -> 'TB'.
+    The title with its numbers blanked is a second, independent check."""
+    mid = str(m.id or "")
+    body = mid.split(":", 1)[-1]
+    parts = body.split("-")
+    last = parts[-1] if parts else ""
+    if len(parts) >= 3 and _NUM.fullmatch(last):
+        subject = "-".join(parts[2:-1]) or "#"
+    elif len(parts) >= 3:
+        subject = re.sub(r"[\d.]+$", "", last) or "#"
+    else:
+        subject = "#"
+    shape = _NUM.sub("#", (m.title or "").lower()).strip()
+    return (m.event, subject, shape, m.close)
+
+
+def game_key(event_id):
+    """The game a Kalshi event belongs to, or the event itself. Kalshi lists a game's props, spread,
+    totals and moneyline as separate events that share the game code (K:KXNFLTD-26NOV30CARTB and
+    K:KXNFLSPREAD-26NOV30CARTB -> 'G:26NOV30CARTB'); they all ride on one game, so risk is counted
+    together. Date-only codes (K:KXCPI-26NOV, K:KXBTCD-26NOV3017) are not games and stay separate."""
+    ev = str(event_id or "")
+    parts = ev.split(":", 1)[-1].split("-")
+    if ev.startswith("K:") and len(parts) >= 2 and _GAME.match(parts[1]):
+        return "G:" + parts[1]
+    return ev

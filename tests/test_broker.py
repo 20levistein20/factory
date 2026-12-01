@@ -192,3 +192,19 @@ def test_liquidate_closes_everything():
     b.execute(a, {"inst": "K:A:Y", "side": "buy", "qty": 100}, "kalshi", 10000.0)
     b.liquidate(a)
     assert a["pos"] == {} and a["orders"] == [] and abs(b.equity(a) - a["cash"]) < 1e-9
+
+
+def test_game_cap_counts_every_event_of_one_game_together():
+    # props and spread of one NFL game are separate Kalshi events but one risk: 35% of equity in total
+    book = [mk(id="K:KXNFLTD-26NOV30CARTB-TBX1-2", event="K:KXNFLTD-26NOV30CARTB", yas=1e6),
+            mk(id="K:KXNFLSPREAD-26NOV30CARTB-TB4", event="K:KXNFLSPREAD-26NOV30CARTB", yas=1e6),
+            mk(id="K:KXCPI-26NOV-T0.1", event="K:KXCPI-26NOV", yas=1e6)]
+    b = broker(book)
+    a = new_account("B1", 10000.0, NOW)
+    for m in book:
+        b.execute(a, {"inst": m["id"] + ":Y", "side": "buy", "qty": 100000, "limit": 0.42}, "kalshi", 10000.0)
+    cost = {t: p["q"] * p["avg"] for t, p in a["pos"].items()}
+    game = cost["K:KXNFLTD-26NOV30CARTB-TBX1-2:Y"] + cost.get("K:KXNFLSPREAD-26NOV30CARTB-TB4:Y", 0.0)
+    assert game <= 3500.0 + 1e-6
+    assert cost["K:KXNFLTD-26NOV30CARTB-TBX1-2:Y"] <= 2000.0 + 1e-6          # the per-market cap still binds first
+    assert cost["K:KXCPI-26NOV-T0.1:Y"] > 1900.0                              # an unrelated event is untouched

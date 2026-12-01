@@ -101,7 +101,7 @@ Quantities: whole contracts on binaries, coins on perps, contracts on options. M
   (0.01 to 0.05 when the arena opened, geopolitics free), makers free. Hyperliquid 4.5 bps taker. Deribit perps 5 bps, options 3 bps of index capped at
   12.5% of premium. An edge smaller than fee plus half-spread is not an edge.
 * Risk limits (orders are clipped, not rejected): binary desks are cash-funded, max 20% of equity
-  per market and 35% per event, 40 positions. Derivatives: 3x gross leverage, 1.5x per instrument,
+  per market, 35% per event and 35% per game (all of one game's Kalshi events together: `engine.sdk.game_key`), 40 positions. Derivatives: 3x gross leverage, 1.5x per instrument,
   long option premium <= 25% of equity, short option margin <= 60%.
 * A bot is removed at a 30% drawdown from its high-water mark, at 50% of starting equity, after 5
   days with no fills and nothing open, or (after 7 days) when both its P&L and Sharpe are negative.

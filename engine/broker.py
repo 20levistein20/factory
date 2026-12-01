@@ -16,6 +16,7 @@ import math
 
 from .fees import fee as calc_fee
 from .model import Obj, split_token
+from .sdk import game_key
 from .util import day
 
 EPS = 1e-9
@@ -182,8 +183,9 @@ class Broker:
     def _binary_budget(self, acct, inst, equity, own_reservation=0.0):
         r = self.cfg["risk"]["binary"]
         avail = acct["cash"] - self.reserved_cash(acct) + own_reservation
-        cost_m = cost_e = 0.0
+        cost_m = cost_e = cost_g = 0.0
         ev = inst.get("event") or inst["id"]
+        grp = game_key(ev)
         for p in acct["pos"].values():
             if p["kind"] != "binary":
                 continue
@@ -192,7 +194,11 @@ class Broker:
                 cost_m += c
             if p.get("ev") == ev:
                 cost_e += c
-        return max(0.0, min(avail, r["max_market_frac"] * equity - cost_m, r["max_event_frac"] * equity - cost_e))
+            if game_key(p.get("ev")) == grp:
+                cost_g += c
+        # one game's props, spread, totals and moneyline are separate Kalshi events but one risk
+        return max(0.0, min(avail, r["max_market_frac"] * equity - cost_m, r["max_event_frac"] * equity - cost_e,
+                            r.get("max_group_frac", r["max_event_frac"]) * equity - cost_g))
 
     def _deriv_open_cap(self, acct, tok, inst, px, sign, equity):
         """Max quantity that may be OPENED (beyond any reducing part) in direction sign."""

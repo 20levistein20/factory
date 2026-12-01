@@ -2,7 +2,9 @@
 
 Legs of a neg-risk event (m.neg == 1, same m.event) are mutually exclusive. Two locked trades:
   YES basket: one YES of every leg pays exactly 1 if one listed outcome wins. Needs a complete
-              basket, so it is only taken when the event looks complete (see complete_basket).
+              basket. OFF by default (allow_yes) since 2026-12-01: the universe filter drops thin
+              legs, so "mids sum to 0.96" passed for events with unlisted outcomes (Fed January: two
+              of the legs bought as a "lock"). Completeness cannot be proved from the snapshot.
   NO basket:  one NO of every leg pays n-1 if a listed outcome wins and n if none does, so it is
               safe even when some outcomes are missing from the universe. Preferred.
 Cost is walked through the depth (m.lv) at half the displayed size, fees included, so the
@@ -30,7 +32,7 @@ class NegRiskBasket(Strategy):
               "above 1; buying every leg (YES or NO) locks the gap at resolution. Wrong if completed baskets settle "
               "below their all-in cost, i.e. listed legs were not exhaustive or fills slip past the modelled depth.")
     PARAMS = {"min_edge": 0.008, "min_profit": 2.0, "max_basket_frac": 0.12, "max_legs": 10, "min_hours": 2.0,
-              "min_mid_sum": 0.96, "allow_yes": True, "fill_frac": 0.5, "max_new": 2, "cash_reserve": 0.05}
+              "min_mid_sum": 0.96, "allow_yes": False, "fill_frac": 0.5, "max_new": 2, "cash_reserve": 0.05}
 
     def leg_cost(self, ctx, m, side, q):
         """All-in dollars for q contracts walking the depth at the fill fraction, and the worst price."""
