@@ -495,3 +495,4 @@
 {"ts":1796147290,"n":38,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":1,"bots":49,"errs":0,"ms":1610,"f":1}
 {"ts":1796147410,"n":39,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":14,"bots":49,"errs":0,"ms":13373}
 {"ts":1796147530,"n":39,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":1,"bots":49,"errs":0,"ms":1609,"f":1}
+{"ts":1796147650,"n":39,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":0,"bots":49,"errs":0,"ms":1667,"f":1}
