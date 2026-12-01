@@ -1,8 +1,8 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796124303,
- "snapshot_ts": 1796123748,
+ "asof": 1796128010,
+ "snapshot_ts": 1796127407,
  "forecasts": [],
- "note": "No edge found, so I am not repeating my three held NYC positions (46-47 Y, 48-49 N, >51 Y) and they will close. The newest NWS point forecast I could open was 9:19pm EST Nov 30 (Central Park high near 47), but the OKX AFD at 1:32am EST Dec 1 says temps a few degrees above normal today (normal is abo"
+ "note": "No edge: every NWS point forecast I could open was a stale cache. The newest was the 9:19pm EST Nov 30 issuance: KNYC point high 47, a downtown NYC point 49, and Chicago Dec 1 near 46 from Nov 29. Markets centered on 48-49 NYC and 44-47 Chicago are consistent with those numbers and priced with 10+ h"
 }

@@ -1,8 +1,33 @@
 {
  "bot": "KA-013",
  "model": "opus-5.5",
- "asof": 1796124303,
- "snapshot_ts": 1796123748,
- "forecasts": [],
- "note": "Dropping held KXCPI-26NOV-T-0.1 (Y x945 @0.28): the market's ~-0.11% center now looks right, not my prior 0.47. The Cleveland nowcast (11/30) is 0.00% m/m, but AAA gas fell from about $4.33 (Oct avg) to about $3.85 (Nov avg), roughly -11% NSA and -8 to -9% SA. At about 4.3% weight that is about -0.3"
+ "asof": 1796128010,
+ "snapshot_ts": 1796127407,
+ "forecasts": [
+  {
+   "id": "K:KXCPI-26NOV-T-0.1",
+   "why": "Base rate: headline CPI surprises against the Cleveland Fed nowcast have a standard deviation of roughly 0.1-0.15pp, and the nowcast captures energy well because it uses daily gasoline prices. The Cleveland Fed nowcast for November headline CPI is -0.00% m/m (updated 11/30), which rounds to 0.0% and resolves Yes, and its core nowcast of 0.21% sits below October's actual 0.3% core print, which tilts risk upward. AAA gasoline fell about 11% month-average (roughly $4.3 in October to about $3.8 in N",
+   "src": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://hbresearch.substack.com/p/could-falling-gasoline-reprice-the",
+    "https://kpmg.com/us/en/articles/2026/october-2026-cpi.html",
+    "https://gasprices.aaa.com/news"
+   ],
+   "expires": 1796171210,
+   "p": 0.42,
+   "conf": 0.45
+  },
+  {
+   "id": "K:KXCPI-26NOV-T-0.2",
+   "why": "Same distribution as the -0.1 strike, centered near -0.03 to 0.0 per the Cleveland Fed nowcast with about 0.13pp error, gives roughly 85% for a print of -0.1 or higher. This keeps the ladder monotone, and the forecast sits inside the engine bar against the 0.77 ask.",
+   "src": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://kalshi.com/markets/kxcpi/cpi/kxcpi-26nov"
+   ],
+   "expires": 1796171210,
+   "p": 0.85,
+   "conf": 0.4
+  }
+ ],
+ "note": "Skipped gas and diesel weeklies: the live AAA page was blocked (last AAA figure seen was $3.5065 on 11/30), so I have no edge on Dec 7 strikes. Fed 2027 strikes are consistent with CME pricing as of Nov 25 (Dec hike ~99%, 2nd hike by Jan ~60%, 3rd by Mar ~35%) or are too wide to trade. Watch the now"
 }

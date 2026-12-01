@@ -1,8 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796124304,
- "snapshot_ts": 1796123748,
+ "asof": 1796128010,
+ "snapshot_ts": 1796127407,
  "forecasts": [],
- "note": "No edge found: the only NWS page I could open (NYC point forecast) was a stale Nov 27 snapshot saying high near 50; the obhistory pages for KNYC and KMDW and a Chicago forecast were blocked or not found, and the Violent Night 2 Rotten Tomatoes page was not opened. Prices look reasonable, so I skippe"
+ "note": "No edge: NWS pages I could open were stale (last updated Nov 27) and searches returned no current Dec 1 forecast for CLINYC or CLIMDW; could not verify observed highs so I skipped all markets and deferred to liquid prices."
 }

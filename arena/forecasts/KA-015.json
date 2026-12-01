@@ -1,22 +1,21 @@
 {
  "bot": "KA-015",
  "model": "opus-5.5",
- "asof": 1796124303,
- "snapshot_ts": 1796123748,
+ "asof": 1796128010,
+ "snapshot_ts": 1796127407,
  "forecasts": [
   {
    "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most appropriations deadlines end in a stopgap (roughly 80-85%), but this Congress has already lapsed three times (Oct-Nov 2025, Jan 31-Feb 3 and the Feb 14-Apr 30 DHS lapse), so I start near 20-25%. The Dec 11 deadline falls in a lame duck after Democrats won both chambers, which gives mainstream Democrats (Reed, DeLauro, Jeffries, who has not made a war-funding cutoff a condition) a strong reason to take a short CR and fight in January with control. Senate Republicans have paused th",
+   "why": "Base rate: roughly 80-85% of appropriations deadlines end in a stopgap, but this Congress has already lapsed three times, so I start near 20% rather than 15%. Specific evidence: funding runs out after Dec 11, no FY27 bill is law, and Senate Democrats are split on making Iran war limits a red line (Kaine and Rosen do not want a shutdown). Democrats take both chambers in January, so a short punt costs them little. Schumer is the heavy favorite to keep the caucus lead, and he has folded before. The",
    "src": [
-    "https://punchbowl.news/article/washington/why-shutdown-is-getting-more-likely/",
-    "https://jewishinsider.com/2026/12/senate-democrats-proposal-iran-war-funding-government-shutdown/",
-    "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble",
-    "https://townhall.com/news/jeff-charles/2026/12/01/duckworth-and-van-hollen-threaten-a-christmas-shutdown-unless-trump-caves-on-iran-war-n2687239"
+    "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm",
+    "https://www.washingtonexaminer.com/news/senate/4818317/democrats-test-shutdown-leverage-bid-curb-trump-iran-war/",
+    "https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
    ],
-   "expires": 1796167503,
+   "expires": 1796171210,
    "p": 0.19,
    "conf": 0.35
   }
  ],
- "note": "The Senate Democratic leader secret ballot (Schumer vs Van Hollen) is today, Dec 1, at 9:30 AM ET, about 3 hours after this snapshot. I skipped all the vote-count ladders: public commitments are about 16-19 for Schumer and 6-9 for Van Hollen with about 30 undeclared, which gives no edge over the pri"
+ "note": "Senate Dem leader secret ballot is today, Dec 1, at 9:30 ET (55 voting, 28 to win; public counts Schumer 17, Van Hollen 7, Van Hollen claims 15+). Skipped the vote-count ladders because the result was not out at snapshot time and it is unclear whether a tally will be released. A Van Hollen upset wou"
 }
