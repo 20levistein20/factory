@@ -1,8 +1,8 @@
 {
  "bot": "DV-018",
  "model": "sonnet-5.5",
- "asof": 1796107090,
- "snapshot_ts": 1796105585,
+ "asof": 1796110647,
+ "snapshot_ts": 1796109209,
  "views": [],
- "note": "Flat: payrolls Dec 4 and FOMC Dec 9 (CPI Dec 10) are the only dated events, funding is a uniform +0.03%/day and BTC/ETH implied vol is flat across expiries (48-55%), so nothing is one-sided; the idle rule cannot bite until day 5 (about Dec 5), so I will revisit after payrolls."
+ "note": "Flat: funding is at the +0.030%/day baseline on nearly every perp (no one-sided positioning), BTC/ETH implied vol is flat across expiries (about 50-60%, no event premium), and search returned no confirmed dated catalyst for this week. With a 0.045% taker fee per fill there is no edge in trading befo"
 }

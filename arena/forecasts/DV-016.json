@@ -1,8 +1,8 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796107090,
- "snapshot_ts": 1796105585,
+ "asof": 1796110647,
+ "snapshot_ts": 1796109209,
  "views": [],
- "note": "Flat: one search turned up only 2025-dated unlock pages and no verified Dec 2026 dated catalyst, so no source-verified view. The idle rule is not yet triggered (seat opened 2026-11-30)."
+ "note": "Flat: searches returned only 2025-dated unlock articles, so no 2026 catalyst date or size could be verified; pair fees (0.045% taker per leg) and 0.03%/day funding on both legs not worth an unverified view."
 }
