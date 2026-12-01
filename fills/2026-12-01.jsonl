@@ -1794,3 +1794,6 @@
 {"ts":1796156507.7370954,"bot":"KA-021","inst":"K:KXCS2GAME-26DEC011300DONNIC-NIC:N","side":"settle","qty":13.0,"px":1.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Nice Try wins","pnl":5.23}
 {"ts":1796156507.7370954,"bot":"KA-021","inst":"K:KXCS2GAME-26DEC011300DONNIC-DON:N","side":"settle","qty":13.0,"px":0.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Donstu Esports wins","pnl":-5.16}
 {"ts":1796156627.7190716,"bot":"PO-011","inst":"P:7468897:Y","side":"buy","qty":10.0,"px":0.68,"fee":0.02176,"maker":false,"tag":"fade","kind":"binary","title":"Will Bitcoin reach $62,000 November 30-December 6?"}
+{"ts":1796156867.6754127,"bot":"KA-006","inst":"K:KXCOPADELREYSPREAD-26DEC01HUEGIR-GIR2:N","side":"settle","qty":264.0,"px":1.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Girona wins by more than 1.5 goals?","pnl":12.32}
+{"ts":1796156867.6754127,"bot":"KA-006","inst":"K:KXEFLL1TOTAL-26DEC01LEYPET-4:N","side":"buy","qty":37.0,"px":0.95,"fee":0.13,"maker":false,"tag":"fade longshot","kind":"binary","title":"Will over 3.5 goals be scored? [Over 3.5 goals scored]"}
+{"ts":1796156867.6754127,"bot":"DV-008","inst":"HL:TRUMP","side":"buy","qty":3494.182186,"px":0.85894,"fee":1.35058,"maker":false,"tag":"fade","kind":"perp","title":"TRUMP perp (Hyperliquid)"}
