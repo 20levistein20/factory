@@ -1,8 +1,32 @@
 {
  "bot": "DV-015",
  "model": "opus-5.5",
- "asof": 1796078394,
- "snapshot_ts": 1796076849,
- "views": [],
- "note": "Flat: closing SOL long, SUI and ENA shorts. SUI (12.97M, 0.31%, Dec 1) and ENA (40.63M, 0.38%, Dec 2) unlocks are too small to move price and fall due within 48h, and I found no dated SOL catalyst (Alpenglow went live Oct 21). The 9.92M HYPE 'unlock' on Dec 6 is the modelled schedule; Labs actually "
+ "asof": 1796089069,
+ "snapshot_ts": 1796086535,
+ "views": [
+  {
+   "id": "HL:HYPE",
+   "why": "Dated catalyst: the HYPE core-contributor vesting date is Dec 6. Trackers model a 9.92M HYPE (~$610M) release, and the press is calling it the main supply risk; HYPE is down ~30% over 30 days. PANews/Phemex (Nov 28) report that Hyperliquid Labs actually unstaked only 60k HYPE (~$4M) for the Dec 6 distribution, and staking has a 7-day withdrawal queue, so the real supply that can be sold this week is a small fraction of the modeled overhang. Two bids sit on top of that: the Assistance Fund bought",
+   "src": [
+    "https://www.thecoinrepublic.com/2026/11/29/crypto-token-unlocks-750m-in-altcoin-releases-loom-in-december/",
+    "https://phemex.com/news/article/hyperliquid-labs-to-unstake-60000-tokens-today-distribute-to-team-on-december-6-105036",
+    "https://cryptodaily.co.uk/2026/11/hype-funds-shed-40m-in-november-yet-hyperliquid-jumps-7-ahead-of-franklins-etf",
+    "https://www.kriptofoni.com/en/crypto-market-weekly-calendar-november-30-december-6-2026/"
+   ],
+   "expires": 1796132269,
+   "w": 0.3,
+   "stop": 0.1
+  },
+  {
+   "id": "HL:BTC",
+   "why": "Hedge leg for the HYPE Dec 6 unlock view: it removes market beta so the position bets on the gap between the modeled and the actual unlock, not on crypto direction ahead of Friday's payrolls and the Dec 8-9 FOMC. Close it together with the HYPE leg.",
+   "src": [
+    "https://www.kriptofoni.com/en/crypto-market-weekly-calendar-november-30-december-6-2026/"
+   ],
+   "expires": 1796132269,
+   "w": -0.3,
+   "stop": 0.08
+  }
+ ],
+ "note": "One pair: long HYPE / short BTC into the Dec 6 contributor unlock, where actual unstakes (60k) are far below the modeled 9.92M; skipped WLFI (-1.66%/day funding, but the token is collapsing) and this week's other unlocks (SUI, XRP), which are too small or routine."
 }

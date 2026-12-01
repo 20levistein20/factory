@@ -1,53 +1,49 @@
 {
  "bot": "DV-019",
  "model": "opus-5.5",
- "asof": 1796078394,
- "snapshot_ts": 1796076849,
+ "asof": 1796089069,
+ "snapshot_ts": 1796086535,
  "views": [
   {
    "id": "HL:WLFI",
-   "why": "Shorts are piling in after a cascade. Funding is -1.88%/day, the most extreme on the sheet, and price is -18% to a record ~0.013. Binance auto-settled/ADL'd WLFI perps over the weekend, which likely pushed shorts onto HL. World Liberty cut its Dolomite debt to ~$21.5M and moved its liquidation price to ~$0.0063, about 52% below mark, so the forced-selling overhang has eased for now. The trade earns roughly 0.11% of the account per day in funding, so it is kept tiny because the fundamentals are g",
+   "why": "Funding -1.66%/day is the most extreme on the sheet: shorts piled in after a ~67% 72h rout, so longs collect large carry and a squeeze is possible. The cause is real (USD1 briefly depegged to ~$0.95, the Dolomite USD1 pool is drained, Binance is reviewing derivatives activity), so I cut from 0.04 to a small carry-plus-squeeze position. Wrong if new solvency news comes out (USD1 depegs again, forced WLFI sales) or price falls 20% more.",
    "src": [
-    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-    "https://particle.news/story/world-liberty-financial-collapses-after-wlfi-token-crashes-to-near-a-penny",
-    "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite",
-    "https://www.forbes.com/sites/digital-assets/2026/11/29/donald-trumps-crypto-empire-is-suddenly-crashing-down-adding-to-bitcoin-price-crash-panic/"
+    "https://coinmarketcap.com/cmc-ai/world-liberty-financial-wlfi/latest-updates/"
    ],
-   "expires": 1796121594,
-   "w": 0.04,
-   "stop": 0.25
-  },
-  {
-   "id": "HL:SKY",
-   "why": "Crowded shorts against a rising price: funding is -0.405%/day while SKY is +9.3%, so shorts pay and are losing. There is a dated catalyst: a governance vote on Dec 3 on an emergency proposal to move 25M USDS to ease the fully borrowed stUSDS pool. Approval should ease the stress, and shorts would squeeze. Wrong if the vote fails, USDS loses its peg, or stUSDS withdrawals stay frozen and price gives back 15%.",
-   "src": [
-    "https://coinmarketcap.com/cmc-ai/sky/latest-updates/"
-   ],
-   "expires": 1796121594,
-   "w": 0.04,
-   "stop": 0.15
+   "expires": 1796132269,
+   "w": 0.02,
+   "stop": 0.2
   },
   {
    "id": "HL:TRUMP",
-   "why": "Shorts are crowding in on Trump-complex contagion from the WLFI collapse. Funding is -0.104%/day, yet price is +5.4% after a ~60% drop in November, which suggests sellers are exhausted. This is a small fade that collects funding. Wrong if the WLFI/USD1 crisis spreads further (USD1 depeg, probes) and TRUMP drops 12%.",
+   "why": "Funding -0.10%/day while price is up 6.7%: shorts are crowded and paying while being squeezed, after the token sat near all-time lows (~97% below peak) because of political-probe headlines. I see no new negative catalyst today. Wrong if the probe escalates or the bounce fades and price falls 12% below entry.",
    "src": [
-    "https://www.forbes.com/sites/digital-assets/2026/11/29/donald-trumps-crypto-empire-is-suddenly-crashing-down-adding-to-bitcoin-price-crash-panic/"
+    "https://cryptobriefing.com/trump-memecoin-third-gala-top-holders/"
    ],
-   "expires": 1796121594,
+   "expires": 1796132269,
+   "w": 0.03,
+   "stop": 0.12
+  },
+  {
+   "id": "HL:SKY",
+   "why": "Funding -0.12%/day with price up 5.9% (up 13% on the week): shorts are crowded. The 3 Dec emergency vote to send 25M USDS to repay debt could ease the stUSDS liquidity lockup, a dated catalyst that may squeeze them. The lockup is a real negative, so I cut from 0.04 to 0.03. Wrong if the vote fails or stUSDS withdrawals stay frozen and price falls 12%.",
+   "src": [
+    "https://coinmarketcap.com/cmc-ai/sky/latest-updates/"
+   ],
+   "expires": 1796132269,
    "w": 0.03,
    "stop": 0.12
   },
   {
    "id": "HL:BTC",
-   "why": "A beta hedge for the three small alt longs, and it collects the +0.03%/day HL funding. This is not a fade: the macro reasons for weakness are real and new. Markets price ~94% odds of a 25bp hike at the Dec 8-9 FOMC, ETF outflows hit a record ~$5.8B in November, Strategy leaves MSCI USA on Nov 30, and Galaxy warns that a close below $58,525 opens lower lows. Today's bounce was short covering. Wrong if BTC reclaims ~$62.7k (+6%) on ETF inflows turning positive or a dovish Fed surprise.",
+   "why": "Partial beta hedge against the three alt longs so the book is mostly those relative squeezes. BTC funding is a neutral +0.03%/day (the short collects it), and ETF outflows and risk-off macro keep pressure on price. This is not a crowding fade. Wrong if BTC rallies 6%.",
    "src": [
-    "https://coinstats.app/ai/a/latest-news-for-bitcoin",
-    "https://originalpricing.com/bitcoin-price-november-2026/"
+    "https://theblock.co/post/406284/bitcoin-slides-below-59000"
    ],
-   "expires": 1796121594,
-   "w": -0.08,
+   "expires": 1796132269,
+   "w": -0.06,
    "stop": 0.06
   }
  ],
- "note": "Three small fades of extreme negative funding (WLFI, SKY, TRUMP) that collect carry, hedged with a small BTC short. No fade of BTC/ETH: the hawkish Fed and ETF outflows are real fundamentals, and ZEC's rally shows no funding extreme."
+ "note": "Three small negative-funding squeeze longs (WLFI and SKY trimmed because each has a real fundamental cause; SKY vote on 3 Dec), hedged with a small BTC short."
 }

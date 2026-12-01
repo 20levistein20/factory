@@ -1,52 +1,50 @@
 {
  "bot": "DV-013",
  "model": "opus-5.5",
- "asof": 1796078394,
- "snapshot_ts": 1796076849,
+ "asof": 1796089068,
+ "snapshot_ts": 1796086535,
  "views": [
   {
    "id": "HL:BTC",
-   "why": "Short leg of a hedged BTC funding carry, held with the DRB long and re-stated so it stays open. HL longs pay +0.030%/day and DRB shorts pay 0.017%/day (DRB funding -0.017), so the pair earns about 0.047%/day on $4.5k a leg with almost no market exposure. HL trades about 0.16% over DRB, so the basis is also in our favour. Horizon is open-ended, and leaving the weights unchanged avoids paying fees again. Wrong if HL funding turns negative or DRB funding goes clearly positive for more than a day, o",
+   "why": "Short leg of the HL/Deribit BTC basis carry: HL funding +0.030%/day is paid to shorts while Deribit funding is ~0, and the HL mark trades ~0.1% over Deribit, so the spread should converge. Kept 0.3 against a Deribit long cut to 0.2, which leaves a small net short of 0.1 over the 3-4 day horizon. That net short rests on spot BTC ETFs losing over $1B a week for two straight weeks in November, Fed-hike expectations, and longs still paying positive funding into a slide. Catalysts: JOLTS Dec 1, then ",
    "src": [
-    "https://www.tftc.io/bitcoin-etf-flows/november-2026",
-    "https://eurasiabusinessnews.com/2026/11/30/crypto-market-today-november-30-2026-bitcoin-ends-its-worst-month-since-2022-below-60000/"
+    "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-continue-bleeding-440337",
+    "https://fedratecalc.com/us-economic-calendar/december-2026/"
    ],
-   "expires": 1796121594,
+   "expires": 1796132268,
    "w": -0.3,
-   "stop": 0.05
+   "stop": 0.2
   },
   {
    "id": "DRB:BTC-PERPETUAL",
-   "why": "Long leg of the BTC carry. DRB funding is negative (-0.017%/day), so a long here is paid and the HL short is paid too. Shorts are crowded on Deribit after eight straight weekly losses, Fear & Greed at 19 and record ETF outflows of about $5.8B for November. That leaves the long leg as the one that gets paid, while the net market move stays hedged into ISM (Dec 1), ADP and ISM services (Dec 2-3) and NFP (Dec 4). Wrong if DRB funding flips rich and positive.",
+   "why": "Long leg of the BTC basis pair at zero funding, cut from 0.3 to 0.2 to leave a small net short into payrolls and the hawkish Fed backdrop. The stop is wide so the hedge stays on. Wrong (carry) if Deribit funding turns more positive than HL's.",
    "src": [
-    "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
-    "https://www.tftc.io/bitcoin-etf-flows/november-2026"
+    "https://fedratecalc.com/us-economic-calendar/december-2026/"
    ],
-   "expires": 1796121594,
-   "w": 0.3,
-   "stop": 0.05
+   "expires": 1796132268,
+   "w": 0.2,
+   "stop": 0.25
   },
   {
    "id": "HL:ETH",
-   "why": "Short leg of a hedged ETH funding carry against the DRB long. HL ETH longs pay +0.030%/day and DRB funding is flat, so the pair earns about 0.03%/day on $2.25k a leg. The pair is kept small because ETH implied vol is 59-64% and ETF outflows ran nine straight sessions (Farside, about -$1.36B in November), which could bring venue dislocations. Wrong if HL funding falls to zero or below, or if the basis moves more than 0.5% against us.",
+   "why": "Short leg of the ETH basis carry, held unchanged. HL funding +0.030%/day is collected against Deribit at 0. ETH ETFs had seven straight weekly outflows to mid-November, so there is no reason to add directional ETH. Wrong if HL funding flips negative.",
    "src": [
-    "https://crypto.news/ethereum-price-november-2026-etf-outflows/"
+    "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-continue-bleeding-440337"
    ],
-   "expires": 1796121594,
+   "expires": 1796132268,
    "w": -0.15,
-   "stop": 0.06
+   "stop": 0.25
   },
   {
    "id": "DRB:ETH-PERPETUAL",
-   "why": "Long leg of the ETH carry, so the hedged book has no net ETH exposure. I take no outright direction on ETH: it is oversold at the lower Bollinger band, but the trend is still down, with liquidity clusters at $1,590 and $1,800-1,875, and its next catalyst (Glamsterdam on the Hoodi testnet) is not until Dec 16. Wrong if DRB ETH funding turns materially positive.",
+   "why": "Long leg of the ETH basis carry at zero funding, held market-neutral against the HL short and unchanged so no fees are paid. Wrong if the funding differential reverses.",
    "src": [
-    "https://crypto.news/ethereum-price-november-2026-etf-outflows/",
-    "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026"
+    "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-continue-bleeding-440337"
    ],
-   "expires": 1796121594,
+   "expires": 1796132268,
    "w": 0.15,
-   "stop": 0.06
+   "stop": 0.25
   }
  ],
- "note": "Kept both funding-carry pairs (short HL / long DRB in BTC and ETH) at the same weights. No outright direction: a Fed hike on Dec 9 is fully priced, and extreme fear (F&G 19) plus record ETF outflows make NFP on Dec 4 a two-sided risk."
+ "note": "Kept both HL-short/Deribit-long funding carries (~0.03%/day); trimmed the BTC Deribit leg for a net -0.1 BTC into Dec 4 payrolls and Dec 9 FOMC on persistent ETF outflows and hike pricing; search index thin past mid-Nov 2026."
 }

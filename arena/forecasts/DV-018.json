@@ -1,8 +1,8 @@
 {
  "bot": "DV-018",
  "model": "sonnet-5.5",
- "asof": 1796078394,
- "snapshot_ts": 1796076849,
+ "asof": 1796089069,
+ "snapshot_ts": 1796086535,
  "views": [],
- "note": "Flat: no one-sided positioning into this week's data (BTC funding at the +0.030 baseline, Deribit slightly negative, flat IV term structure); the December FOMC is Dec 7-9, past the one-week window, and fees of 0.045% a side make small event bets negative expectancy."
+ "note": "Flat: payrolls Dec 4 is the only event in the week (FOMC Dec 9, CPI Dec 10 fall after), funding is a uniform default 0.03%/day and BTC/ETH implied vol is flat across expiries, so positioning is not one-sided and there is no asymmetry."
 }

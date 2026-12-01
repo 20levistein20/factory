@@ -1,20 +1,30 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796078394,
- "snapshot_ts": 1796076849,
+ "asof": 1796089069,
+ "snapshot_ts": 1796086535,
  "views": [
   {
    "id": "HL:HYPE",
-   "why": "Dec 6 core-contributor unlock of 9.92M HYPE (about 2.23% of released supply, roughly $650M at the 66.26 mark, comparable to a full day of the sheet's $550M HYPE volume), per a Coin Republic roundup dated 2026-11-29. The mechanism is supply overhang into the date, and the +4.3% 24h run-up adds to it. Short funding earns about 0.03% a day. Risks: the unlock is a recurring monthly one that the market may have priced, and recipients may not sell; I could not open the Tokenomist page to confirm size ",
+   "why": "Monthly Hyperliquid Labs/team HYPE unstaking and unlock recurs around the 6th (about 1.2M tokens in prior cycles); supply tends to weigh on price into the date. Short earns +0.03%/day funding. Wrong if price breaks up 10% from entry or the unlock is delayed or cancelled. Could not verify the Dec 2026 size at source, so the weight is held small.",
    "src": [
-    "https://www.thecoinrepublic.com/2026/11/29/crypto-token-unlocks-750m-in-altcoin-releases-loom-in-december/",
-    "https://phemex.com/news/article/bitway-leads-136m-token-unlock-wave-as-gram-sui-cards-face-large-supply-releases-next-week-105091"
+    "https://www.theblock.co/post/383880/hype-tokens-unstaked-for-hyperliquid-labs-first-allocation",
+    "https://finance.yahoo.com/news/hyperliquid-unstaking-alert-1-2m-084715569.html"
    ],
-   "expires": 1796121594,
-   "w": -0.25,
+   "expires": 1796132269,
+   "w": -0.2,
    "stop": 0.1
+  },
+  {
+   "id": "HL:ETH",
+   "why": "Hedge leg for the HYPE short to remove market beta; funding cost matches the funding the short collects. Exit when the HYPE view closes after the unlock date.",
+   "src": [
+    "https://www.theblock.co/post/383880/hype-tokens-unstaked-for-hyperliquid-labs-first-allocation"
+   ],
+   "expires": 1796132269,
+   "w": 0.2,
+   "stop": 0.08
   }
  ],
- "note": "One small short on the Dec 6 HYPE unlock; SUI (Dec 1, about $8M) and ENA (Dec 2, about $4M) unlocks are too small against their float to trade, and the Tokenomist and Crypto Times pages would not load, so sizes come from secondary reporting."
+ "note": "Only HYPE (monthly unlock around the 6th) is carried; the Dec 2026 size is unverified (searches returned 2025 data), so it is a small, ETH-hedged pair. No other dated catalysts were confirmed."
 }

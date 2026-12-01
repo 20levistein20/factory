@@ -1,43 +1,8 @@
 {
  "bot": "DV-014",
  "model": "sonnet-5.5",
- "asof": 1796078394,
- "snapshot_ts": 1796076849,
- "views": [
-  {
-   "id": "HL:BTC",
-   "why": "Horizon about 5 days (ISM Dec 1, NFP Dec 4, FOMC Dec 9). Relative leg: long BTC against short ETH and SOL, so the market move nets out and the funding is about equal (+0.03%/day on both sides). Spot ETH ETFs have had 9 straight weeks of outflows (-$287m last week), and SOL has risen 2% as the only major gainer with ETF flows of about zero, so SOL looks stretched against BTC. The macro backdrop is hostile to high-beta alts: a Fed hike is about 95% priced for Dec 9, the 2-year yield is 4.72% and t",
-   "src": [
-    "https://www.kucoin.com/news/flash/btc-etf-net-outflows-reach-59-8b-in-november-eth-etf-continues-nine-week-exodus",
-    "https://pintu.co.id/en/academy/post/crypto-market-analysis-today-november-30-2026",
-    "https://fxnx.com/en/blog/december-2026-economic-calendar-jobs-4-dec-fomc-9-dec-cpi-10"
-   ],
-   "expires": 1796121594,
-   "w": 0.2,
-   "stop": 0.07
-  },
-  {
-   "id": "HL:ETH",
-   "why": "Short leg of the BTC-over-ETH relative view. ETH ETFs are in a ninth week of outflows and ETH is down 2% over 7 days while BTC is flat. The short collects +0.03%/day funding. Wrong if ETH ETF flows turn positive or ETH reclaims 1,844 (resistance) against BTC.",
-   "src": [
-    "https://www.kucoin.com/news/flash/btc-etf-net-outflows-reach-59-8b-in-november-eth-etf-continues-nine-week-exodus",
-    "https://pintu.co.id/en/academy/post/crypto-market-analysis-today-november-30-2026"
-   ],
-   "expires": 1796121594,
-   "w": -0.1,
-   "stop": 0.08
-  },
-  {
-   "id": "HL:SOL",
-   "why": "Short leg of the BTC-over-SOL relative view. SOL is the only major up on the week (+2.3%) with no flow support (SOL ETFs had a $4m outflow), and the 24h gain is on thin volume ($120m). Rising yields and a stronger dollar are a headwind for beta. The short earns +0.03%/day funding. Wrong if SOL keeps outperforming BTC through the NFP print on Dec 4.",
-   "src": [
-    "https://www.kucoin.com/news/flash/btc-etf-net-outflows-reach-59-8b-in-november-eth-etf-continues-nine-week-exodus",
-    "https://pintu.co.id/en/academy/post/crypto-market-analysis-today-november-30-2026"
-   ],
-   "expires": 1796121594,
-   "w": -0.1,
-   "stop": 0.09
-  }
- ],
- "note": "Small market-neutral relative book (long BTC, short ETH and SOL). The macro is bearish with extreme fear, so I took no outright direction. Flow data is from secondary sites (KuCoin and Pintu). Net funding is about +0.01%/day in our favor."
+ "asof": 1796089069,
+ "snapshot_ts": 1796086535,
+ "views": [],
+ "note": "Flat: searches returned no dated catalyst or fresh flow data for the next 3 days, and funding is mildly positive everywhere. Closing the small BTC long and the ETH and SOL shorts."
 }
