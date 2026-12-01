@@ -1023,6 +1023,35 @@
    "author": "opus-5.5 agent",
    "gen": 1,
    "seated": 1796086505
+  },
+  {
+   "id": "DV-021",
+   "name": "Futures basis carry",
+   "desk": "derivs",
+   "species": "quant",
+   "module": "arena.strategies.derivs.futures_basis",
+   "model": "opus-5.5",
+   "thesis": "Deribit dated futures trade at a 2-5%/yr premium to the index because leveraged longs pay to hold delivery contracts, and they converge to the index at expiry; short the future, long a perp in equal coins, and the basis is earned delta-neutral net of fees, spreads and perp funding. Wrong if a structure held to settlement loses money net of all costs, or the bot's daily P&L after two weeks is negative while the entry basis it recorded was positive.",
+   "params": {},
+   "cadence": "fast",
+   "author": "opus-5.5 agent",
+   "gen": 1,
+   "seated": 1796087862
+  },
+  {
+   "id": "DV-022",
+   "name": "Buy-write wide window",
+   "desk": "derivs",
+   "species": "quant",
+   "module": "arena.strategies.derivs.buy_write_wide",
+   "model": "sonnet-5.5",
+   "thesis": "Calls are usually priced above realised moves, so selling them against a long perp adds premium to the carry of the perp; the call is taken from a 7-day-wide expiry window centred on a week, so a weekly is always writable, and no perp is opened or added to on a tick with no call to write against it. Buyers of upside are the counterparty. Wrong if capped upside and sell-off losses exceed premium collected over several weekly cycles.",
+   "params": {},
+   "cadence": "fast",
+   "author": "sonnet-5.5 agent",
+   "gen": 2,
+   "parent": "DV-001",
+   "seated": 1796087886
   }
  ]
 }
