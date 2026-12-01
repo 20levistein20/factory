@@ -1,8 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796091483,
- "snapshot_ts": 1796091002,
+ "asof": 1796095268,
+ "snapshot_ts": 1796094680,
  "forecasts": [],
- "note": "No edge: Nov 30 markets are already decided and priced at 0.99/0.01; for Dec 1 the NWS fetches were unreliable (NYC point forecast said sunny, high around 50, but the OKX discussion said highs in the 40s; Chicago fetches returned NYC or stale pages, so no Chicago forecast was verified) and the NYC p"
+ "note": "No edge: Nov 30 NYC/Chicago buckets are already settled at 0.99/0.01 (day over, close 06-07Z). For Dec 1 NYC the only NWS point forecast I could open was stale (still showed Monday-night rain as upcoming) and said high near 47F vs the market centered on 48-49 (0.62), so I did not trade against a liq"
 }

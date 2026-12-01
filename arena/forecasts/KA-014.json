@@ -1,49 +1,49 @@
 {
  "bot": "KA-014",
  "model": "sonnet-5.5",
- "asof": 1796091483,
- "snapshot_ts": 1796091002,
+ "asof": 1796095267,
+ "snapshot_ts": 1796094680,
  "forecasts": [
   {
    "id": "K:KXFEDDECISION-26DEC-H25",
-   "why": "Base rate: the Fed almost never surprises when futures price over 95% a week out; CME FedWatch shows about 98% for a 25bp hike on Dec 9 after the September hike and October hold (two dissents for a hike), with Waller arguing for even more, so the residual risk is a 50bp hike or a hold.",
+   "why": "Base rate: the Fed rarely surprises a week out when futures price about 95%; KPMG's October CPI note says the data point to a December hike with Waller open to 50bp, so a 25bp hike is the modal outcome but a 50bp tail (market 3-4%) and a hold remain, leaving my estimate at the market price.",
    "src": [
-    "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+    "https://kpmg.com/us/en/articles/2026/october-2026-cpi.html"
    ],
-   "expires": 1796134683,
-   "p": 0.97,
-   "conf": 0.8
+   "expires": 1796138467,
+   "p": 0.95,
+   "conf": 0.7
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4400",
-   "why": "AAA showed $3.5065 on Nov 30 and the daily decline has slowed from about 1.9c to 1.1c a day, so a Dec 7 level near $3.43 is the central path, which leaves slightly under even odds of staying above $3.44.",
+   "why": "AAA showed $3.5065 on Nov 30 and the daily decline has been slowing near 1c a day, so a Dec 7 level around $3.43 with roughly 4c of spread gives about 40% for staying above $3.44, a few cents under the market.",
    "src": [
     "https://gasprices.aaa.com/"
    ],
-   "expires": 1796134683,
-   "p": 0.41,
-   "conf": 0.4
+   "expires": 1796138467,
+   "p": 0.4,
+   "conf": 0.35
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4200",
-   "why": "From $3.5065 on Nov 30 with a decelerating decline, a Dec 7 level near $3.43 puts $3.42 just inside the central path, consistent with the other strikes of this ladder.",
+   "why": "From $3.5065 on Nov 30 with a decelerating decline, a Dec 7 central estimate near $3.43 and 4c of spread puts the chance of staying above $3.42 near 60%, consistent with the ladder and a bit under the 0.66 ask.",
    "src": [
     "https://gasprices.aaa.com/"
    ],
-   "expires": 1796134683,
-   "p": 0.59,
-   "conf": 0.4
+   "expires": 1796138467,
+   "p": 0.6,
+   "conf": 0.35
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4000",
-   "why": "Staying above $3.40 requires a fall of less than about 10.7c in 7 days versus the recent pace of about 1.1c a day, so it is likely but the pace could re-accelerate.",
+   "why": "Staying above $3.40 needs a drop of under about 10.7c in 7 days against a recent pace near 1c a day, giving roughly 77% on the same distribution, under the 0.83 ask.",
    "src": [
     "https://gasprices.aaa.com/"
    ],
-   "expires": 1796134683,
+   "expires": 1796138467,
    "p": 0.77,
-   "conf": 0.4
+   "conf": 0.35
   }
  ],
- "note": "Gas ladder is unchanged from my prior forecasts: I only re-confirmed the AAA $3.5065 print for Nov 30 and could not get a fresh Dec 1 reading. I did not check the CPI nowcast, so I skipped the CPI markets."
+ "note": "Could not verify the Dec 1 AAA print or a November CPI nowcast (Cleveland Fed page showed only October, and its figures conflict with KPMG's 4.2% YoY); the CPI YoY ladder at 0.99 and the odd CPI m/m strikes were left alone; Fed futures odds came from search snippets, not an opened page."
 }

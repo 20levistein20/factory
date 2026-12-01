@@ -1,34 +1,34 @@
 {
  "bot": "KA-013",
  "model": "opus-5.5",
- "asof": 1796091482,
- "snapshot_ts": 1796091002,
+ "asof": 1796095267,
+ "snapshot_ts": 1796094680,
  "forecasts": [
   {
    "id": "K:KXCPI-26NOV-T-0.1",
-   "why": "Base rate: a headline m/m CPI print about a week out lands within roughly 0.1pp of good nowcasts about two-thirds of the time, so with the center near the -0.05 rounding boundary this is close to a coin flip. Specific evidence: the Cleveland Fed nowcast (updated 11/30, so it includes all of November's gasoline) is -0.00% m/m with core at only 0.21%, below the 0.3% core prints for Aug-Oct. Continuum's preview has +0.04% unrounded with gasoline -6.6%. My bottom-up estimate is about -0.02%: AAA gas",
+   "why": "Base rate: a headline m/m CPI print about nine days out lands within roughly 0.1pp of a good nowcast about two-thirds of the time, and this market needs a print of -0.0% or higher, meaning an unrounded value of at least -0.05%. The Cleveland Fed nowcast updated 11/30 shows Nov CPI at -0.00% m/m with core at 0.21%, and it already includes daily gas prices through month-end. The Continuum Economics preview (+0.04% unrounded, core 0.28%, gasoline -6.6%) was written mid-month, before gas fell furthe",
    "src": [
     "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
     "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-    "https://longbridge.com/en/news/307114204",
-    "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
+    "https://gasprices.aaa.com/2026/11/",
+    "https://wisevoter.com/world/us/2026/11/29/gas-prices-fall-thanksgiving-travel-peak"
    ],
-   "expires": 1796134682,
+   "expires": 1796138467,
    "p": 0.42,
-   "conf": 0.4
+   "conf": 0.35
   },
   {
    "id": "K:KXCPI-26NOV-T0.0",
-   "why": "This needs a print of +0.1% or higher, so an unrounded value of at least +0.05%. With the center near -0.02% and a nowcast error sd of about 0.1pp, that is roughly 15-20% before haircuts. Core running at 0.3% in each of Aug-Oct, against Cleveland's 0.21% core nowcast, gives upside risk, and Continuum's unrounded +0.04% sits just below the line. The Bloomberg -0.1% projection and further late-November gasoline declines pull it down, so 11% vs 6% is my estimate. It is consistent with my 0.42 on th",
+   "why": "This needs a print of +0.1% or higher, meaning an unrounded value of at least +0.05%. My center is about -0.07% with a standard deviation of about 0.1pp, consistent with the 0.42 on the -0.1 strike so the ladder stays monotone, and that gives roughly 10-13%. The Cleveland Fed nowcast (-0.00%) and the mid-month Continuum preview (+0.04%) both sit closer to this strike than the market's 5-6% implies, and core has been running near 0.3% (October core about 0.30% unrounded), which adds upside tail r",
    "src": [
     "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
     "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-    "https://hbresearch.substack.com/p/could-falling-gasoline-reprice-the"
+    "https://predictionmarkets.us/events/cpi-in-november-2026-12-10-26nov-ks"
    ],
-   "expires": 1796134682,
+   "expires": 1796138467,
    "p": 0.11,
    "conf": 0.3
   }
  ],
- "note": "Skipped the Fed decision ladder (futures about 96% on +25bp, matching the market) and the AAA gas ladder: AAA was $3.5065 on 11/30 and RBOB has been flat near $2.42, and the market's implied ~$3.43 on Dec 7 looks about fair. Watch for sell-side November CPI previews around Dec 5-9; if consensus sett"
+ "note": "I could not find a Bloomberg/Reuters consensus for Nov CPI m/m or the 2026 gasoline seasonal factor/relative importance, which decides whether the print is -0.0 or -0.1. Gas weekly ladders skipped: RBOB has been flat near $2.42 since mid-Nov and retail ($3.51 on 11/30) is easing about 1c/day, matchi"
 }
