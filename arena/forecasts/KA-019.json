@@ -1,30 +1,42 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796077367,
- "snapshot_ts": 1796076849,
+ "asof": 1796088384,
+ "snapshot_ts": 1796086535,
  "forecasts": [
   {
-   "id": "K:KXHIGHCHI-26DEC01-B48.5",
-   "why": "Base rate: a one-day-out NWS point high has roughly 2-3 F error, so with the 11:34 am CST Nov 30 NWS point forecast of 46 F (partly sunny, south wind 5-15 mph) a normal error spread puts about 15-19% in the 48-49 bucket. The market prices 7-8% and is sharper than typical forecast skill supports, while the LOT AFD only says 'mid 40s'. I shade toward the market because it may reflect later model runs.",
+   "id": "K:KXHIGHNY-26DEC01-B48.5",
+   "why": "Base rate: a forecast issued the evening before misses the next-day high by about 1.5-2 F (sd), so the 2-degree bucket around the point forecast usually holds only 35-45%. The NWS Central Park point forecast (updated 5:48 pm EST Nov 30) is a high near 48 with clouds increasing, down from 'sunny'; the 5:38 am run also said 48. At 7:51 pm it was 46 F with NW gusts to 28 and a dewpoint of 26, so the midnight hour cannot set the max. At 60c the market is pricing a tighter and warmer distribution tha",
    "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=41.83&lon=-87.68",
-    "https://www.weather.gov/media/lot/forecasts/lfp.pdf"
+    "https://forecast.weather.gov/zipcity.php?inputstring=10115",
+    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-74.00"
    ],
-   "expires": 1796120567,
-   "p": 0.13,
-   "conf": 0.3
+   "expires": 1796131584,
+   "p": 0.5,
+   "conf": 0.35
+  },
+  {
+   "id": "K:KXHIGHNY-26DEC01-B46.5",
+   "why": "Base rate: with the NWS point high at 48 and about 1.5-2 F error, the 46-47 bucket carries about 25-30%. The latest NWS update added increasing clouds for Tuesday, which leans cool. The morning starts from a cold-advection low near 40. The market's 10c looks too low for the bucket just below the official forecast.",
+   "src": [
+    "https://forecast.weather.gov/zipcity.php?inputstring=10115",
+    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-74.00"
+   ],
+   "expires": 1796131584,
+   "p": 0.2,
+   "conf": 0.35
   },
   {
    "id": "K:KXHIGHNY-26DEC01-B50.5",
-   "why": "Base rate: the normal Central Park high for Dec 1 is about 49-50 F. The NWS Upton AFD (145 AM EST Nov 30) calls for Tuesday highs 'in the 40s, below normal' under building high pressure, which argues the 50-51 bucket at 37-39% is somewhat overpriced. Confidence is low because that discussion is area-wide and about 20 hours old, and I could not get a fresh Central Park point forecast.",
+   "why": "Base rate: a 50-51 high needs a 2-3 F beat of the NWS point forecast (48, unchanged across the Nov 30 runs), which happens about 15-20% of the time. The newest forecast adds increasing clouds, which makes a warm overshoot less likely. The market's 30-31c implies a warm bias I cannot find in the official guidance, so I am lowering this from my previous 0.30.",
    "src": [
-    "https://forecast.weather.gov/product.php?site=OKX&issuedby=OKX&product=AFD"
+    "https://forecast.weather.gov/zipcity.php?inputstring=10115",
+    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-74.00"
    ],
-   "expires": 1796120567,
-   "p": 0.3,
-   "conf": 0.25
+   "expires": 1796131584,
+   "p": 0.21,
+   "conf": 0.35
   }
  ],
- "note": "The NWS point-forecast fetches were unreliable (cached pages and wrong locations), and api.weather.gov was blocked. I could not get a fresh Central Park point high for Dec 1. I skipped the Nov 30 markets because they are effectively settled, and skipped Violent Night 2 RT because I had no informatio"
+ "note": "NWS API, the latest OKX AFD and MOS text were blocked or stale, so the NYC calls rest on the 5:48 pm point forecast (48, increasing clouds); the market is leaning warmer, perhaps on MOS/NBM I could not see. I dropped the Chicago 48-49 position because the NWS Midway-area high of 46 matches the marke"
 }

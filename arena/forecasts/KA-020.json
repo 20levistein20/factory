@@ -1,19 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796077367,
- "snapshot_ts": 1796076849,
- "forecasts": [
-  {
-   "id": "K:KXHIGHNY-26DEC01-B46.5",
-   "why": "Base rate for a 2-degree bucket one day out is about 25-30% when it sits at the forecast mode; an NWS point forecast page (West New York NJ, read this morning) showed a Dec 1 high near 47F, below the market's 48-51F centre, so the 46-47 bucket looks underpriced at 7c, but the source is a single morning-issued point forecast so I only move partway toward it.",
-   "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97&FcstType=text"
-   ],
-   "expires": 1796120567,
-   "p": 0.15,
-   "conf": 0.3
-  }
- ],
- "note": "Could not reach the NWS Chicago forecast or the NYC forecast discussion; Nov 30 markets already priced at the observed high so skipped; the NY Dec 1 view rests on one morning NWS point forecast."
+ "asof": 1796088384,
+ "snapshot_ts": 1796086535,
+ "forecasts": [],
+ "note": "NWS point-forecast pages for NYC and Chicago (forecast.weather.gov MapClick) were blocked (permission not answered), so no source was opened; Nov 30 markets are already settled by price; the previous NYC B46.5 forecast is dropped and will expire."
 }

@@ -1,8 +1,22 @@
 {
  "bot": "KA-013",
  "model": "opus-5.5",
- "asof": 1796077366,
- "snapshot_ts": 1796076849,
- "forecasts": [],
- "note": "No edge clears the 4c threshold. Fed Dec: CME FedWatch about 98% for +25bp (political.org, koreadaily, Nov 25-26) vs Kalshi 0.95 ask, a gap of about 3c. Gas: AAA $3.507 on Nov 30, falling about 1-2c/day (Nov 23 $3.637, Nov 29 $3.517); the Dec 7 ladder median of about $3.45 matches the slowing declin"
+ "asof": 1796088383,
+ "snapshot_ts": 1796086535,
+ "forecasts": [
+  {
+   "id": "K:KXCPI-26NOV-T-0.1",
+   "why": "Base rate: a headline m/m CPI print one week out lands within about 0.1pp of the nowcast consensus roughly two-thirds of the time, and this contract pays YES for any print of 0.0% or higher (unrounded >= -0.05%). Every independent forecast I found sits at or above that line: the Cleveland Fed nowcast (11/30) is 0.00% m/m, Continuum Economics is 0.0% (+0.04 unrounded), Nowflation is +0.05%, and Street consensus is 0.1%. The market's implied mean is about -0.09% (73% chance of -0.1% or lower), bel",
+   "src": [
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
+    "https://nowflation.com/live",
+    "https://gasprices.aaa.com/2026/"
+   ],
+   "expires": 1796131583,
+   "p": 0.42,
+   "conf": 0.4
+  }
+ ],
+ "note": "Fed Dec hike looks right at 95c (FedWatch 98-99.8% on Nov 25), so there is no tradable edge there. I skipped the gas ladder because I could not get RBOB wholesale data: retail is falling about 13c/week, but crude firmed slightly last week. Watch the CPI m/m ladder; the market sits about 0.1pp below "
 }
