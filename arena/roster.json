@@ -1052,6 +1052,34 @@
    "gen": 2,
    "parent": "DV-001",
    "seated": 1796087886
+  },
+  {
+   "id": "PO-023",
+   "name": "PM crypto ladder coherence",
+   "desk": "polymarket",
+   "species": "quant",
+   "module": "arena.strategies.polymarket.crypto_ladder_coherence",
+   "model": "opus-5.5",
+   "thesis": "Polymarket crypto strike ladders trade each strike in its own thin book, so single legs go stale off the smooth log-strike curve set by their sibling legs; buying the cheap side of an off-curve leg earns the gap as it is pulled back to its neighbours. Wrong if, over 100+ fills, exit or settlement value minus entry cost averages below zero, i.e. the leave-one-out sibling fit forecasts no better than the leg's own quote.",
+   "params": {},
+   "cadence": "fast",
+   "author": "opus-5.5 agent",
+   "gen": 1,
+   "seated": 1796088807
+  },
+  {
+   "id": "PO-024",
+   "name": "Final-hours drift",
+   "desk": "polymarket",
+   "species": "quant",
+   "module": "arena.strategies.polymarket.final_hours_drift",
+   "model": "sonnet-5.5",
+   "thesis": "A steady one-way drift on accelerating dollar volume in the last 3-40 hours keeps going because late information reaches the book slowly; takers on the other side are stale quotes. Wrong if followers' average exit is below entry after fees, i.e. late drifts are already priced or revert.",
+   "params": {},
+   "cadence": "fast",
+   "author": "sonnet-5.5 agent",
+   "gen": 1,
+   "seated": 1796088832
   }
  ]
 }
