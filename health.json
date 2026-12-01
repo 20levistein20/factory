@@ -1,46 +1,46 @@
 {
- "ts": 1796113692.4152007,
- "iso": "2026-12-01T08:28:12Z",
+ "ts": 1796114052.3101194,
+ "iso": "2026-12-01T08:34:12Z",
  "tick": 20,
  "desks": {
   "kalshi": {
    "ok": true,
-   "n": 913,
-   "ms": 1262,
+   "n": 911,
+   "ms": 1619,
    "err": null,
    "stats": {
     "light": 1,
     "requests": 10,
-    "n": 913
+    "n": 911
    }
   },
   "polymarket": {
    "ok": true,
-   "n": 399,
-   "ms": 584,
+   "n": 405,
+   "ms": 595,
    "err": null,
    "stats": {
     "light": 1,
-    "books": 399,
-    "n": 399
+    "books": 405,
+    "n": 405
    }
   },
   "derivs": {
    "ok": true,
-   "n": 639,
-   "ms": 1563,
+   "n": 642,
+   "ms": 1576,
    "err": null,
    "stats": {
-    "n": 639
+    "n": 642
    },
    "venues": {
     "hl": {
      "ok": true,
-     "n": 41
+     "n": 42
     },
     "drb": {
      "ok": true,
-     "n": 598
+     "n": 600
     }
    }
   }
@@ -49,9 +49,9 @@
  "strategy_errors": [],
  "killed": [],
  "culled": [],
- "fills": 3,
+ "fills": 5,
  "interval_min": 30,
  "slow": false,
- "fast_n": 177,
- "elapsed_ms": 1859
+ "fast_n": 180,
+ "elapsed_ms": 1913
 }
