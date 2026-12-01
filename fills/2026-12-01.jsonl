@@ -336,3 +336,6 @@
 {"ts":1796099768.883126,"bot":"KA-007","inst":"K:KXRT-ANG-65:N","side":"buy","qty":234.0,"px":0.84,"fee":2.21,"maker":false,"tag":"no","kind":"binary","title":"The Angry Birds Movie 3 Rotten Tomatoes score? [Above 65]"}
 {"ts":1796099768.883126,"bot":"PO-008","inst":"P:5087228:N","side":"buy","qty":128.0,"px":0.93,"fee":0.0,"maker":false,"tag":"longshot","kind":"binary","title":"US-Iran Hormuz Agreement by December 31, 2026?"}
 {"ts":1796099888.8753214,"bot":"PO-023","inst":"P:701502:Y","side":"buy","qty":107.0,"px":0.1,"fee":0.0963,"maker":false,"tag":"off-curve take","kind":"binary","title":"Will Bitcoin dip to $45,000 by December 31, 2026?"}
+{"ts":1796100128.8616748,"bot":"PO-002","inst":"P:4713962:Y","side":"sell","qty":15.0,"px":0.144,"fee":0.0,"maker":false,"tag":"exit","kind":"binary","title":"Russia military action against an EU country by December 31, 2026?"}
+{"ts":1796100128.8616748,"bot":"PO-002","inst":"P:3399468:N","side":"buy","qty":714.0,"px":0.28,"fee":0.0,"maker":false,"tag":"imb","kind":"binary","title":"Israel x Iran ceasefire continues through December 31?"}
+{"ts":1796100248.8737328,"bot":"KA-003","inst":"K:KXBTCD-26DEC0117-T62499.99:N","side":"buy","qty":317.0,"px":0.94,"fee":1.26,"maker":false,"tag":"carry","kind":"binary","title":"Bitcoin price on Dec 1, 2026? [$62,500 or above]"}
