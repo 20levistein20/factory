@@ -531,3 +531,6 @@
 {"ts":1796151304,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":1,"bots":49,"errs":0,"ms":1851,"f":1}
 {"ts":1796151424,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":1,"bots":49,"errs":0,"ms":1519,"f":1}
 {"ts":1796151544,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":0,"bots":49,"errs":0,"ms":1685,"f":1}
+{"ts":1796151664,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":1,"bots":49,"errs":0,"ms":1792,"f":1}
+{"ts":1796151784,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":3,"bots":49,"errs":0,"ms":1477,"f":1}
+{"ts":1796151904,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":2,"bots":49,"errs":0,"ms":1599,"f":1}
