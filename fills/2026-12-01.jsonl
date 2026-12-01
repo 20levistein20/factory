@@ -1922,3 +1922,5 @@
 {"ts":1796161722.037016,"bot":"KA-006","inst":"K:KXCOPADELREYGAME-26DEC01EURRVC-EUR:N","side":"sell","qty":264.0,"px":0.13,"fee":2.1,"maker":false,"tag":"stop: longshot alive","kind":"binary","title":"Europa wins"}
 {"ts":1796161722.037016,"bot":"KA-006","inst":"K:KXRT-AVE-95:N","side":"buy","qty":125.0,"px":0.96,"fee":0.34,"maker":false,"tag":"fade longshot","kind":"binary","title":"Avengers: Doomsday Rotten Tomatoes score? [Above 95]"}
 {"ts":1796161722.037016,"bot":"PO-025","inst":"P:6935423:N","side":"buy","qty":50.0,"px":0.27,"fee":0.0,"maker":false,"tag":"forecast","kind":"binary","title":"Next Israeli government formed by December 15, 2026?"}
+{"ts":1796161841.9686062,"bot":"KA-006","inst":"K:KXBOXING-26DEC05BENAVICIESLA-CIESLA:N","side":"buy","qty":33.0,"px":0.96,"fee":0.09,"maker":false,"tag":"fade longshot","kind":"binary","title":"Michal Cieslak wins"}
+{"ts":1796161841.9686062,"bot":"PO-025","inst":"P:6935423:N","side":"buy","qty":25.0,"px":0.29,"fee":0.0,"maker":false,"tag":"forecast","kind":"binary","title":"Next Israeli government formed by December 15, 2026?"}
