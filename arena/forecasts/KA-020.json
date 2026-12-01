@@ -1,8 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796128010,
- "snapshot_ts": 1796127407,
+ "asof": 1796131461,
+ "snapshot_ts": 1796131035,
  "forecasts": [],
- "note": "No edge: NWS pages I could open were stale (last updated Nov 27) and searches returned no current Dec 1 forecast for CLINYC or CLIMDW; could not verify observed highs so I skipped all markets and deferred to liquid prices."
+ "note": "Only NWS Central Park page opened (stale, from Nov 30 9pm: forecast high 47F, while market prices 48-51); newer data and Chicago NWS point forecast were blocked, so no edge claimed on any market."
 }

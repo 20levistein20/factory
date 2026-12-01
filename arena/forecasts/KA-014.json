@@ -1,59 +1,59 @@
 {
  "bot": "KA-014",
  "model": "sonnet-5.5",
- "asof": 1796128010,
- "snapshot_ts": 1796127407,
+ "asof": 1796131461,
+ "snapshot_ts": 1796131035,
  "forecasts": [
   {
    "id": "K:KXAAAGASW-26DEC07-3.4000",
-   "why": "AAA average was $3.4889 on 12/1 (3.5065 yesterday, 3.6149 a week ago), falling about 1.3 to 1.8 cents a day with crude down, so six more days at a slowing pace lands near $3.42 to $3.43 on Dec 7 and ending above $3.40 is likely but not safe.",
+   "why": "Base rate: AAA national average is autocorrelated and a 1.5 to 1.8 cent daily slide of the past week rarely stops abruptly; from $3.4889 on 12/1 (3.5065 on 11/30) a Dec 7 print above $3.40 needs the fall to average under 1.5 cents a day, which I think is likely as declines slow.",
    "src": [
-    "https://gasprices.aaa.com/"
+    "https://gasprices.aaa.com/news"
    ],
-   "expires": 1796171210,
-   "p": 0.84,
+   "expires": 1796174661,
+   "p": 0.86,
    "conf": 0.3
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4200",
-   "why": "From $3.4889 on 12/1 with the decline running 1.3 to 1.8 cents a day and likely slowing, my central estimate for Dec 7 is about $3.43, so above $3.42 is only moderately likely and the market at 0.82 looks too high.",
+   "why": "Central estimate for Dec 7 is about $3.41 to $3.43 after a decelerating decline from $3.4889, so $3.42 is close to a coin flip leaning yes, below the market's 0.85 which prices a near stall in the fall.",
    "src": [
-    "https://gasprices.aaa.com/"
+    "https://gasprices.aaa.com/news"
    ],
-   "expires": 1796171210,
-   "p": 0.64,
+   "expires": 1796174661,
+   "p": 0.66,
    "conf": 0.3
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4400",
-   "why": "Starting at $3.4889 and losing 1.3 to 1.8 cents a day, a Dec 7 print above $3.44 needs the decline to nearly stall; central estimate is about $3.43 so this is slightly below even odds versus the 0.58 market.",
+   "why": "Staying above $3.44 requires under 0.75 cents a day average decline from $3.4889 over six days, while the recent pace was 1.8 cents a day, so I put it below the market's 0.60.",
    "src": [
-    "https://gasprices.aaa.com/"
+    "https://gasprices.aaa.com/news"
    ],
-   "expires": 1796171210,
-   "p": 0.43,
+   "expires": 1796174661,
+   "p": 0.42,
    "conf": 0.3
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4600",
-   "why": "Ending above $3.46 from $3.4889 on 12/1 requires the fall to drop under half a cent a day while crude keeps declining, which is unlikely given the recent 1.3 to 1.8 cent pace.",
+   "why": "Ending above $3.46 needs the decline to nearly stop within days from a current $3.4889 that is still falling about 1.8 cents a day, so it is unlikely.",
    "src": [
-    "https://gasprices.aaa.com/"
+    "https://gasprices.aaa.com/news"
    ],
-   "expires": 1796171210,
-   "p": 0.23,
+   "expires": 1796174661,
+   "p": 0.22,
    "conf": 0.3
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4800",
-   "why": "The average is already $3.4889 and falling about 1.5 cents a day, so staying above $3.48 on Dec 7 needs an almost complete stall or reversal in six days; the ladder stays monotone with the other strikes.",
+   "why": "The average is already only 0.9 cents above $3.48 and falling over a cent a day, so holding above it on Dec 7 needs a reversal.",
    "src": [
-    "https://gasprices.aaa.com/"
+    "https://gasprices.aaa.com/news"
    ],
-   "expires": 1796171210,
-   "p": 0.11,
+   "expires": 1796174661,
+   "p": 0.12,
    "conf": 0.3
   }
  ],
- "note": "Only the AAA page was opened; CME FedWatch was blocked, so I skipped the Fed hike market (my prior 0.95 matches the 0.95 ask, no edge) and did not verify crude, CPI nowcasts, or diesel."
+ "note": "Only verified AAA 11/30 widget value ($3.5065); the 12/1 value of $3.4889 comes from my prior forecast notes, and I could not get RBOB or crude quotes, so gas ladder keeps low conf; skipped all other markets."
 }

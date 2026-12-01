@@ -1,21 +1,22 @@
 {
  "bot": "KA-015",
  "model": "opus-5.5",
- "asof": 1796128010,
- "snapshot_ts": 1796127407,
+ "asof": 1796131461,
+ "snapshot_ts": 1796131035,
  "forecasts": [
   {
    "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: roughly 80-85% of appropriations deadlines end in a stopgap, but this Congress has already lapsed three times, so I start near 20% rather than 15%. Specific evidence: funding runs out after Dec 11, no FY27 bill is law, and Senate Democrats are split on making Iran war limits a red line (Kaine and Rosen do not want a shutdown). Democrats take both chambers in January, so a short punt costs them little. Schumer is the heavy favorite to keep the caucus lead, and he has folded before. The",
+   "why": "Base rate: roughly 80-85% of appropriations deadlines end in a stopgap, though this Congress has lapsed before. Specific evidence as of Dec 1: both parties expect a stopgap, and the leading option is a CR to about Mar 31 with administration anomalies already prepared. Democrats want a late-Feb/March date and take the Senate majority Jan 3, which gives them reason to push the Iran fight into a period when they hold more leverage rather than shut down now. Punchbowl reports Senate Democrats look u",
    "src": [
-    "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm",
-    "https://www.washingtonexaminer.com/news/senate/4818317/democrats-test-shutdown-leverage-bid-curb-trump-iran-war/",
-    "https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+    "https://punchbowl.news/article/washington/the-lame-duck-crunch/",
+    "https://punchbowl.news/article/washington/schumers-election-day-and-tests-ahead/",
+    "https://newslantern.com/news/26183/2026-12-01/congress-faces-december-11-deadline-to-avoid-government-shutdown-as",
+    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
    ],
-   "expires": 1796171210,
-   "p": 0.19,
-   "conf": 0.35
+   "expires": 1796174661,
+   "p": 0.16,
+   "conf": 0.45
   }
  ],
- "note": "Senate Dem leader secret ballot is today, Dec 1, at 9:30 ET (55 voting, 28 to win; public counts Schumer 17, Van Hollen 7, Van Hollen claims 15+). Skipped the vote-count ladders because the result was not out at snapshot time and it is unclear whether a tally will be released. A Van Hollen upset wou"
+ "note": "Senate Dem leader secret ballot is today Dec 1 (public whip ~16-17 Schumer vs 6-9 Van Hollen of 55-56); no tally out yet and unclear whether counts will be released, so I skipped the vote-count ladders. I skipped Huang Fifth (closed-door interview today, AG says he is not a target; I estimate ~7%, w"
 }

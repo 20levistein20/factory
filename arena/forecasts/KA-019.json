@@ -1,8 +1,8 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796128010,
- "snapshot_ts": 1796127407,
+ "asof": 1796131461,
+ "snapshot_ts": 1796131035,
  "forecasts": [],
- "note": "No edge: every NWS point forecast I could open was a stale cache. The newest was the 9:19pm EST Nov 30 issuance: KNYC point high 47, a downtown NYC point 49, and Chicago Dec 1 near 46 from Nov 29. Markets centered on 48-49 NYC and 44-47 Chicago are consistent with those numbers and priced with 10+ h"
+ "note": "No edge found, so I am letting the held NO x544 on KXHIGHNY-26DEC01-B48.5 expire (yes bid 0.63 vs entry 0.35 on NO, a small gain). NWS point/zone pages and the KNYC/KMDW METAR files were all served stale or cached (the freshest was the NWS NYC point forecast from 9:19pm Nov 30 with a 47F high; AccuW"
 }
