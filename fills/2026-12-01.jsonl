@@ -954,3 +954,5 @@
 {"ts":1796123748.1030293,"bot":"PO-002","inst":"P:4713962:Y","side":"buy","qty":120.0,"px":0.145,"fee":0.0,"maker":false,"tag":"imb","kind":"binary","title":"Russia military action against an EU country by December 31, 2026?"}
 {"ts":1796123748.1030293,"bot":"PO-013","inst":"P:7350592:N","side":"buy","qty":5.0,"px":0.75,"fee":0.00938,"maker":false,"tag":"forecast","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
 {"ts":1796123868.1088228,"bot":"PO-013","inst":"P:7350592:N","side":"buy","qty":5.0,"px":0.75,"fee":0.00938,"maker":false,"tag":"forecast","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
+{"ts":1796123988.1537619,"bot":"PO-006","inst":"P:7314291:Y","side":"buy","qty":222.0,"px":0.69,"fee":0.47486,"maker":false,"tag":"parity 0.026","kind":"binary","title":"Will the price of Ethereum be above $1,700 on December 1?"}
+{"ts":1796123988.1537619,"bot":"PO-013","inst":"P:7350592:N","side":"buy","qty":5.0,"px":0.75,"fee":0.00938,"maker":false,"tag":"forecast","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
