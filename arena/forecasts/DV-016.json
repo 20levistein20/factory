@@ -1,29 +1,8 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796125336,
- "snapshot_ts": 1796123748,
- "views": [
-  {
-   "id": "HL:WLFI",
-   "why": "Carry/positioning view, not a verified dated catalyst: funding -0.91%/day (shorts pay longs) so the long collects carry and a crowded short can squeeze. Thin ($23m vol), small size. Wrong if price falls >12% (unlock/news) or funding normalizes toward zero.",
-   "src": [
-    "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees"
-   ],
-   "expires": 1796168536,
-   "w": 0.15,
-   "stop": 0.12
-  },
-  {
-   "id": "HL:BTC",
-   "why": "Beta hedge for the WLFI long (pays ~0.03%/day funding, small vs WLFI carry). Close together with the WLFI view.",
-   "src": [
-    "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees"
-   ],
-   "expires": 1796168536,
-   "w": -0.08,
-   "stop": 0.07
-  }
- ],
- "note": "Held both views unchanged; no verified dated Dec-2026 unlock found (search returned 2025 items; fee page fetch was blocked, URL is from the manager note, not opened)."
+ "asof": 1796128637,
+ "snapshot_ts": 1796127407,
+ "views": [],
+ "note": "Closing WLFI carry long and BTC hedge: WLFI was off-beat (no verified dated catalyst) and I only saw search listings, never opened a source page; flat."
 }

@@ -1,42 +1,40 @@
 {
  "bot": "DV-015",
  "model": "opus-5.5",
- "asof": 1796125013,
- "snapshot_ts": 1796123748,
+ "asof": 1796128616,
+ "snapshot_ts": 1796127407,
  "views": [
   {
    "id": "HL:HYPE",
-   "why": "Dec 6 core-contributor cliff modeled at 9.92M HYPE (~$620M, unlocks.app digest Nov30-Dec6), but Labs unstaked only 60k HYPE on Nov 28 for the Dec 6 team distribution; 7-day unstake queue means nothing unstaked after ~Nov 29 can hit market before Dec 6, so overhang fades into the date. Franklin EZPZ adds HYPE ~Dec 1 (airdropalert Nov 30). Hedged vs BTC short. Wrong if big Labs unstakes/exchange transfers before Dec 6. Drop after Dec 6.",
+   "why": "Dec 6 core-contributor cliff modeled ~9.92M HYPE, but Labs unstaked only ~60k HYPE Nov 28 for the Dec 6 distribution; 7-day unstake queue means nothing unstaked after ~Nov 29 can hit market before Dec 6, so overhang fades into the date (past monthly payouts were small/restaked). Hedged vs BTC short. Wrong if large Labs unstakes or exchange transfers appear before Dec 6. Drop after Dec 6.",
    "src": [
-    "https://insights.unlocks.app/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2/",
-    "https://panews.io/articles/01a2218e-e1b6-72af-b32f-8c811ba123a3",
-    "https://airdropalert.com/blogs/hype-franklin-templeton/"
+    "https://www.theblock.co/post/383880/hyperliquid-labs-first-allocation",
+    "https://www.bankless.com/read/news/hyperliquid-team-unlocks-begin-with-pace-unknown.md"
    ],
-   "expires": 1796168213,
+   "expires": 1796171816,
    "w": 0.3,
    "stop": 0.1
   },
   {
    "id": "HL:XTEN",
-   "why": "Extended TGE Nov 30: ~30% of 1B supply airdropped fully unlocked at launch (~329M XTEN float), so airdrop recipients keep selling in the first weeks. Perp funding +3.6%/day means longs crowded at a premium; short collects it. Beta offset by trimming the BTC short. Wrong if funding flips negative or price squeezes 20% from entry (new-listing squeeze). Review daily; drop if funding normalizes below ~0.1%/day.",
+   "why": "Extended TGE Nov 30: ~30% of 1B supply airdropped fully unlocked at launch, so recipients keep selling in first weeks. Funding still +0.6%/day (was +3.6%): longs crowded, short collects it. Beta offset via BTC short. Wrong if price squeezes 20% from entry (new-listing squeeze) or funding flips negative. Review daily; drop if funding falls below ~0.1%/day.",
    "src": [
-    "https://phemex.com/news/article/extended-unveils-xten-tokenomics-30-supply-airdropped-fully-at-tge-team-tokens-locked-12-months-102185",
-    "https://insights.unlocks.app/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2/"
+    "https://phemex.com/news/article/extended-unveils-xten-tokenomics-30-supply-airdropped-fully-at-tge-team-tokens-locked-12-months-102185"
    ],
-   "expires": 1796168213,
+   "expires": 1796171816,
    "w": -0.1,
    "stop": 0.2
   },
   {
    "id": "HL:BTC",
-   "why": "Hedge leg: net alt beta is +0.3 HYPE long minus 0.1 XTEN short = +0.2, so BTC short -0.2 removes crypto beta into Dec 4 payrolls and Dec 9 FOMC; pairs bet only on HYPE unlock gap and XTEN airdrop supply. Short collects +0.03%/day funding. Resize with the alt legs; close after Dec 6 if HYPE leg drops.",
+   "why": "Hedge leg: net alt beta +0.3 HYPE long minus 0.1 XTEN short = +0.2, so BTC short -0.2 removes crypto beta into Dec 4 payrolls and Dec 9 FOMC; pairs bet only on HYPE unlock gap and XTEN airdrop supply. Short collects +0.03%/day funding. Resize with alt legs; close after Dec 6 if HYPE leg drops.",
    "src": [
-    "https://insights.unlocks.app/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2/"
+    "https://www.theblock.co/post/383880/hyperliquid-labs-first-allocation"
    ],
-   "expires": 1796168213,
+   "expires": 1796171816,
    "w": -0.2,
    "stop": 0.08
   }
  ],
- "note": "Kept HYPE Dec 6 unlock long (thesis intact, still only 60k unstaked); added small XTEN short (TGE airdrop supply + 3.6%/day funding to shorts); trimmed BTC hedge to -0.2 to match net alt beta."
+ "note": "No change: all three views held 40 min after filing; no new facts found contradicting HYPE Dec 6 unlock-gap or XTEN airdrop-supply theses; XTEN funding eased to 0.6%/day but still above 0.1% drop threshold."
 }

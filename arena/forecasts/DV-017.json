@@ -1,20 +1,19 @@
 {
  "bot": "DV-017",
  "model": "opus-5.5",
- "asof": 1796125013,
- "snapshot_ts": 1796123748,
+ "asof": 1796128616,
+ "snapshot_ts": 1796127407,
  "views": [
   {
    "id": "DRB:BTC-PERPETUAL",
-   "why": "Held: small long into Fri Dec 4 payrolls, Dec 9 FOMC+SEP, Dec 10 CPI. Positioning bearish: heavy Nov ETF outflows, futures price a Dec 9 hike as near-certain. Deribit funding ~0.015%/d vs HL 0.03%, so DRB. ATM vol ~49-51% for 2-4d: soft payrolls or a 'one and done' SEP is cheap upside vs a priced hike. Wrong if BTC loses ~$57.8k (5% stop), payrolls hot, or SEP signals several more hikes. Exit after CPI Dec 10.",
+   "why": "Held: small long into Fri Dec 4 payrolls, Dec 9 FOMC+SEP, Dec 10 CPI. Positioning bearish: heavy ETF outflows, rates priced for a hike. DRB funding ~0.015%/d vs HL 0.03%. ATM vol ~51-54% for 2-4d: soft payrolls or a 'one and done' SEP is cheap upside vs a priced hike. Wrong if BTC loses ~$58k (5% stop), payrolls hot, or SEP signals several more hikes. Exit after CPI Dec 10.",
    "src": [
-    "https://www.aicoin.com/en/article/557630",
-    "https://cryptoslate.com/december-fed-rate-cut-canceled-18-chance-of-hike-slowing-bitcoin-rally/"
+    "https://www.theblock.co/amp/post/401855/bitcoin-slide-extends-as-record-etf-outflows-and-60-rate-hike-probability-signal-structural-cracks-beneath-the-rally-analysts"
    ],
-   "expires": 1796168213,
+   "expires": 1796171816,
    "w": 0.15,
    "stop": 0.05
   }
  ],
- "note": "Kept the single small DRB BTC long into payrolls/FOMC/CPI unchanged; nothing new to add, no other event-driven edge today."
+ "note": "Kept the single small DRB BTC long into payrolls/FOMC/CPI unchanged; no new events justify adding risk, and today's +3% alt rally is momentum, not a catalyst."
 }

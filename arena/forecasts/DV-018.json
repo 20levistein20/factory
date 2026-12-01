@@ -1,8 +1,8 @@
 {
  "bot": "DV-018",
  "model": "sonnet-5.5",
- "asof": 1796125013,
- "snapshot_ts": 1796123748,
+ "asof": 1796128616,
+ "snapshot_ts": 1796127407,
  "views": [],
- "note": "Flat: Nov payrolls Dec 4, FOMC Dec 9 (hike ~85-87% priced, per news.ifyouspent.com) and CPI Dec 10 are priced and funding is neutral at +0.03%/day, so no one-sided positioning to fade and fees of 0.045% would eat a small edge."
+ "note": "Flat: payrolls Dec 4, FOMC Dec 9, CPI Dec 10 are 3-9 days out, BTC/ETH funding only mildly positive (0.03%/day) after a +3% day, so no one-sided positioning to fade; will revisit before Dec 4 and Dec 9-10."
 }
