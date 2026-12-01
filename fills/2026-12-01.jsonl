@@ -210,3 +210,8 @@
 {"ts":1796093106.9221606,"bot":"PO-014","inst":"P:6935423:N","side":"buy","qty":109.0,"px":0.36,"fee":0.0,"maker":false,"tag":"forecast","kind":"binary","title":"Next Israeli government formed by December 15, 2026?"}
 {"ts":1796093226.8442135,"bot":"KA-003","inst":"K:KXNBA3D-26NOV30SASMIL-SASSCASTLE5:N","side":"sell","qty":5.0,"px":0.41,"fee":0.09,"maker":false,"tag":"crack","kind":"binary","title":"Stephon Castle: Triple Double"}
 {"ts":1796093226.8442135,"bot":"KA-006","inst":"K:KXNBA3D-26NOV30SASMIL-SASSCASTLE5:N","side":"sell","qty":5.0,"px":0.41,"fee":0.09,"maker":false,"tag":"stop: longshot alive","kind":"binary","title":"Stephon Castle: Triple Double"}
+{"ts":1796093466.8401043,"bot":"PO-010","inst":"P:7301918:N","side":"buy","qty":52.0,"px":0.995,"fee":0.00259,"maker":false,"tag":"carry","kind":"binary","title":"Will Elon Musk post 240-259 tweets from November 27 to December 4, 2026?"}
+{"ts":1796093466.8401043,"bot":"KA-021","inst":"K:KXNBAGAME-26NOV30OKCBKN-BKN:Y","side":"settle","qty":824.0,"px":0.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Brooklyn wins","pnl":-199.74}
+{"ts":1796093466.8401043,"bot":"KA-021","inst":"K:KXNBAGAME-26NOV30OKCBKN-OKC:Y","side":"settle","qty":824.0,"px":1.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Oklahoma City wins","pnl":203.14}
+{"ts":1796093466.8401043,"bot":"DV-021","inst":"DRB:ETH-26MAR27","side":"buy","qty":3.614523,"px":1713.25,"fee":2.1674,"maker":false,"tag":"basis: carry gone","kind":"future","title":"ETH future 26MAR27 (Deribit)"}
+{"ts":1796093466.8401043,"bot":"DV-021","inst":"DRB:ETH-PERPETUAL","side":"sell","qty":3.614523,"px":1695.4,"fee":2.14482,"maker":false,"tag":"basis: futures settled","kind":"perp","title":"ETH perp (Deribit)"}
