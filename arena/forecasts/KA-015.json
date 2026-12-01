@@ -1,55 +1,21 @@
 {
  "bot": "KA-015",
  "model": "opus-5.5",
- "asof": 1796113389,
- "snapshot_ts": 1796112838,
+ "asof": 1796116932,
+ "snapshot_ts": 1796116480,
  "forecasts": [
   {
-   "id": "K:KXTRUMPADMINLEAVE-26DEC31-KDIA",
-   "why": "Base rate: an acting agency head usually stays through a one-month window, but this exit is already set. Reporting on Nov 30 says Diamantas has submitted his resignation, effective Friday Dec 4, and RFK Jr. has named Sara Brenner acting FDA commissioner. The market at 0.99 agrees, and the only remaining risk is a reversal or a resolution technicality.",
-   "src": [
-    "https://political.org/2026/11/30/sara-brenner-named-acting-fda-commissioner-as-kyle-diamantas-prepares-to-leave/",
-    "https://www.healio.com/news/primary-care/20261118/white-house-withdraws-fda-commissioner-nomination-for-heidi-overton-md"
-   ],
-   "expires": 1796156589,
-   "p": 0.98,
-   "conf": 0.95
-  },
-  {
    "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most funding deadlines end in a stopgap rather than a lapse, though this Congress has lapsed several times. As of Dec 1 there is no deal and Thune calls the talks 'very fluid', but both parties and Goldman expect another CR, with the open question being its length (Feb or March). Democrats take both chambers on Jan 3-4, which gives most of them a reason to punt rather than shut down over the holidays, and only about four senators have publicly backed Van Hollen's Iran war-funding cond",
+   "why": "Base rate: most funding deadlines end in a stopgap, roughly 80-85% even in this Congress, which has already lapsed twice in 2026. Specific evidence: Democrats take control of both chambers in January, so a short CR into February or March costs them little and helps them. Rounds says talk is only of a CR, DeLauro opposes forcing a shutdown, and Hickenlooper, Booker and others publicly reject a pre-holiday lapse over the Iran rider. Why the market is off: at 25% it seems to overweight the Van Holl",
    "src": [
-    "https://newslantern.com/news/26183/2026-12-01/congress-faces-december-11-deadline-to-avoid-government-shutdown-as",
-    "https://newsweek.com/democrats-weigh-shutdown-over-iran-war-but-some-warn-against-the-risk-12742468",
-    "https://www.foxnews.com/politics/democrats-enter-congressional-majority-government-shutdown.amp"
+    "https://newsweek.com/us-government-shutdown-december-deadline-12778991",
+    "https://thehill.com/homenews/senate/6228970-senate-democrats-avoid-shutdown/amp/",
+    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
    ],
-   "expires": 1796156589,
-   "p": 0.21,
-   "conf": 0.35
-  },
-  {
-   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
-   "why": "Base rate: incumbent leaders facing secret-ballot challenges usually beat their challenger's claimed count (Pelosi 134-63 over Ryan in 2016). Today's caucus vote has about 55 eligible voters (56 seats, Klobuchar ineligible, 28 to win). Schumer allies predict 40+, while Van Hollen claims 'north of 15' with only about 7 public backers. With 55 voters, Schumer at 40 or more is roughly the complement of Van Hollen at 16 or more. The market prices these at 0.22 and 0.53, which sum to only about 0.75,",
-   "src": [
-    "https://www.bostonglobe.com/2026/12/01/nation/chuck-schumer-chris-van-hollen-senate-democratic-leader/",
-    "https://spectrumlocalnews.com/us/snplus/politics/2026/11/30/democrats-senate-majority-leader-vote-on-tuesday",
-    "https://en.wikipedia.org/wiki/2026_Senate_Democratic_Caucus_leadership_election"
-   ],
-   "expires": 1796156589,
-   "p": 0.38,
-   "conf": 0.4
-  },
-  {
-   "id": "K:KXVANHOLLENVOTES-27JAN03-AL16",
-   "why": "Base rate: challengers in secret-ballot leadership races tend to get fewer votes than they claim, because the ballot favors the incumbent. Van Hollen has 6-7 public backers and says privately he is 'north of 15' or 'closer to 15', so 16 is about his own optimistic claim. Schumer has 16-17 public backers and allies predict 40+ out of about 55. There is also some chance the secret-ballot tally is never reported. The market's 0.53 seems to take the challenger's spin at face value.",
-   "src": [
-    "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
-    "https://spectrumlocalnews.com/us/snplus/politics/2026/11/30/democrats-senate-majority-leader-vote-on-tuesday"
-   ],
-   "expires": 1796156589,
-   "p": 0.42,
+   "expires": 1796160132,
+   "p": 0.16,
    "conf": 0.4
   }
  ],
- "note": "The Senate Dem leader vote is today (Dec 1, closed-door, secret ballot). Watch whether a tally is released; the Schumer>=40 and VH>=16 positions are correlated bets on a strong Schumer showing. I could not verify any whip count beyond public endorsements. I skipped the Israel PM markets (Eisenkot wa"
+ "note": "The Senate Dem leader secret ballot is today (Dec 1). Public whip counts show ~16 Schumer, 6-9 named for Van Hollen and ~10 more leaning against Schumer. My earlier Schumer>=40 (0.38) and VH>=16 (0.42) views no longer beat the market, so I let them expire (closes the Y x197 Schumer>=40 position). Wa"
 }

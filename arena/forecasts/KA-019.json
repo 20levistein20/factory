@@ -1,53 +1,54 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796113389,
- "snapshot_ts": 1796112838,
+ "asof": 1796116933,
+ "snapshot_ts": 1796116480,
  "forecasts": [
   {
-   "id": "K:KXHIGHNY-26DEC01-B46.5",
-   "why": "Base rate: a 2 F bucket just below the forecast mean holds about 20-30% with a 2 F same-day error. Specific evidence: the NWS Central Park point forecast (9:19 pm Nov 30) says a high near 47, and AccuWeather's hourly peaks at 48, so the mean is about 47.5-48.3 rather than the 50 I used last run. The market at 0.13 prices this bucket as a tail; I shade toward the market because it has 61% on 48-49.",
+   "id": "K:KXHIGHNY-26DEC01-B48.5",
+   "why": "Base rate: the 2 F bucket at the forecast mean gets about 40-45% when the same-day error is 1.5-2 F, so 60% is rich for one bucket. Specific evidence: the 1991-2020 normal high is 49 F, the OKX discussion issued at 1:32 AM EST says highs will be a few degrees above normal, and the 9:19 PM NWS point forecast said 47, so the mean is about 49 with real spread on both sides. I move part of the way toward the market because it may reflect newer guidance I could not open.",
    "src": [
+    "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt",
     "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
-    "https://www.accuweather.com/en/us/central-park/10028/hourly-weather-forecast/2627448"
+    "https://www.weather.gov/media/okx/Climate/CentralPark/DailyMaxTNormals.pdf"
    ],
-   "expires": 1796156589,
-   "p": 0.2,
-   "conf": 0.4
+   "expires": 1796160133,
+   "p": 0.5,
+   "conf": 0.35
   },
   {
-   "id": "K:KXHIGHNY-26DEC01-B48.5",
-   "why": "Base rate: the bucket holding the forecast mean gets about 38-42% with a 2 F error. Specific evidence: NWS forecasts a high near 47 and AccuWeather 48, which centers on this bucket but puts real weight on 46-47. At 61-62% the market looks too concentrated, so I keep the No position, shaded toward the price.",
+   "id": "K:KXHIGHNY-26DEC01-B46.5",
+   "why": "Base rate: with a mean near 49 and a sigma of about 1.7 F, the 46-47 bucket holds about 17%. Specific evidence: the NWS Central Park point forecast (9:19 PM EST, Nov 30) said 'high near 47', but the 1:32 AM OKX discussion leans warmer (a few degrees above the 49 F normal).",
    "src": [
     "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
-    "https://tgftp.nws.noaa.gov/weather/current/KNYC.html"
+    "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt"
    ],
-   "expires": 1796156589,
-   "p": 0.47,
-   "conf": 0.4
+   "expires": 1796160133,
+   "p": 0.16,
+   "conf": 0.35
   },
   {
    "id": "K:KXHIGHNY-26DEC01-B50.5",
-   "why": "Base rate: a bucket 2-3 F above a mean of about 48 holds about 20%. Specific evidence: NWS (47) and AccuWeather (48) both fall short of 50, while the OKX discussion's 'few degrees above normal' leaves some upside. I am roughly at the market (0.25/0.29), so this is not a trade.",
+   "why": "Base rate: a bucket 1-2 F above a mean of about 49 holds about 30% with a sigma of 1.7 F. Specific evidence: the OKX discussion's 'few degrees above normal' (normal 49 F) supports 50-51, but the point forecast of 47 pulls the other way, so I sit at about the market price.",
    "src": [
     "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt",
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
+    "https://www.weather.gov/media/okx/Climate/CentralPark/DailyMaxTNormals.pdf"
    ],
-   "expires": 1796156589,
-   "p": 0.22,
-   "conf": 0.4
+   "expires": 1796160133,
+   "p": 0.3,
+   "conf": 0.35
   },
   {
    "id": "K:KXHIGHNY-26DEC01-T51",
-   "why": "Base rate: 52 F or more is about 2 standard deviations above a mean near 48, which gives roughly 3-6%. Specific evidence: point forecasts of 47-48 under clear skies and NW winds give little warm upside. This cuts sharply my earlier 0.14, which assumed a mean of 50.",
+   "why": "Base rate: 52 F or more is about 1.7 sigma above a mean near 49, which gives about 5-7%. Specific evidence: the OKX discussion's 'a few degrees above normal' (normal high 49 F) leaves a fatter warm tail than a 2-3 cent price implies.",
    "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
-    "https://www.accuweather.com/en/us/central-park/10028/hourly-weather-forecast/2627448"
+    "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt",
+    "https://www.weather.gov/media/okx/Climate/CentralPark/DailyMaxTNormals.pdf"
    ],
-   "expires": 1796156589,
-   "p": 0.04,
-   "conf": 0.35
+   "expires": 1796160133,
+   "p": 0.06,
+   "conf": 0.3
   }
  ],
- "note": "Could not open the latest NWS OKX point forecast (cached 9:19 pm Nov 30) or NBM/MOS guidance, and the forecast.weather.gov AFD product page was blocked; watch the 4 am EST NWS update for Central Park. My previous run assumed a mean of about 50, but today's sources point to 47-48. Skipped all other m"
+ "note": "The NWS point-forecast fetch was blocked (permission timeout) and only a 9:19 PM Nov 30 cached view (high near 47) was readable. The 1:32 AM OKX discussion says 'few degrees above normal' (normal 49). I could not get the MOS/NBM or a newer point forecast. Watch the 4 AM point-forecast update for the"
 }

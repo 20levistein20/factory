@@ -1,42 +1,44 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796113389,
- "snapshot_ts": 1796112838,
+ "asof": 1796116932,
+ "snapshot_ts": 1796116480,
  "forecasts": [
   {
-   "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most funding deadlines end in a last-minute stopgap, and the shutdown must still be in force at 10am ET Dec 12, a day after the Dec 11 deadline; reporting says both parties expect another CR and the fight is over its length, though Iran war demands and the lame-duck handover add real risk, so I sit below the 27% price.",
-   "src": [
-    "https://newslantern.com/news/26183/2026-12-01/congress-faces-december-11-deadline-to-avoid-government-shutdown-as",
-    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
-   ],
-   "expires": 1796156589,
-   "p": 0.17,
-   "conf": 0.4
-  },
-  {
    "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
-   "why": "Incumbent leaders usually win secret ballots, but 40 of 55 is a very high bar: the Nov 25 whip count had Schumer leaning 16, Van Hollen 9, 30 undecided, and Axios noted neither side had a clear majority, so a 40+ tally would mean a near-landslide against a visible insurgency, and the 22-25 cent price looks too high.",
+   "why": "Base rate: incumbent caucus leaders usually win secret ballots, but 40 of 55 is a very high bar; public tallies (TPM Nov 30) show about 18 for Schumer and 8 for Van Hollen, with roughly 6 senators or senators-elect (Slotkin, Hamilton, Stratton and others) saying they want new leadership and many undecided, so Schumer would need about 22 of the roughly 29 unaccounted-for votes, which is unlikely in a contested race. The vote is a closed-door ballot on Dec 1.",
    "src": [
-    "https://whipcount.dropsitenews.com/",
-    "https://www.axios.com/2026/11/13/democrats-schumer-van-hollen-senate-leader"
+    "https://talkingpointsmemo.com/live-blog/senate-dems-set-to-vote-on-their-next-leader-tuesday",
+    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
+    "https://www.kob.com/ap-top-news/schumer-and-van-hollen-are-facing-off-in-a-vote-to-become-senate-democratic-leader/"
    ],
-   "expires": 1796156589,
+   "expires": 1796160132,
    "p": 0.13,
    "conf": 0.4
   },
   {
    "id": "K:KXVANHOLLENVOTES-27JAN03-AL20",
-   "why": "Van Hollen's public base is about 5 to 9 senators plus some undecideds; 20 votes would need most of the 30 undecided, which is unlikely against an incumbent with the stronger public base, although secret ballots can hide protest votes, so I shade below the 15-20 cent price.",
+   "why": "Van Hollen has about 6 to 8 public backers plus about 6 senators who oppose Schumer without endorsing him; reaching 20 would require most of the roughly 29 undecided or silent senators to defect in a secret ballot against an incumbent seen as the favorite (AP, Dec 1), and the market ask of 0.20 looks too high.",
    "src": [
-    "https://whipcount.dropsitenews.com/",
-    "https://www.axios.com/2026/11/13/democrats-schumer-van-hollen-senate-leader"
+    "https://www.kob.com/ap-top-news/schumer-and-van-hollen-are-facing-off-in-a-vote-to-become-senate-democratic-leader/",
+    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
+    "https://talkingpointsmemo.com/live-blog/senate-dems-set-to-vote-on-their-next-leader-tuesday"
    ],
-   "expires": 1796156589,
+   "expires": 1796160132,
    "p": 0.11,
+   "conf": 0.35
+  },
+  {
+   "id": "K:KXGOVTSHUTDOWN-26DEC12",
+   "why": "Base rate: most funding deadlines end in a last-minute stopgap; as of Nov 24 to Dec 1 reporting both parties and Goldman expect another CR into Feb or March, and Democrats take the Senate Jan 3, which pushes toward a short deal; the risk is real because of the Iran war funding dispute and Thune calling talks very fluid, so I sit slightly below the 0.26 market.",
+   "src": [
+    "https://newslantern.com/news/26183/2026-12-01/congress-faces-december-11-deadline-to-avoid-government-shutdown-as",
+    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
+   ],
+   "expires": 1796160132,
+   "p": 0.19,
    "conf": 0.35
   }
  ],
- "note": "The Senate Dem leader vote was scheduled for Dec 1 (today), so results may be public soon; I could not find a tally yet. Skipped Israel PM, Hormuz and Huang markets as unverified or no edge."
+ "note": "The Senate Democratic leader vote is scheduled for Dec 1 (today), so the vote-count markets may resolve within hours; I could not find a result or a hard whip count for the roughly 29 undecided, and could not open the Hill shutdown-odds or US News pieces."
 }

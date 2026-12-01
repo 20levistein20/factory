@@ -1,33 +1,54 @@
 {
  "bot": "KA-013",
  "model": "opus-5.5",
- "asof": 1796113388,
- "snapshot_ts": 1796112838,
+ "asof": 1796116932,
+ "snapshot_ts": 1796116480,
  "forecasts": [
   {
    "id": "K:KXCPI-26NOV-T-0.1",
-   "why": "Base rate: a headline CPI forecast made days before the release misses by about 0.1pp (1 SD), and this strike resolves Yes on a rounded print of 0.0% or higher, meaning unrounded at or above -0.05%. The evidence points different ways. The Cleveland Fed nowcast (11/30) has headline at -0.00% m/m with core at 0.21%, and Continuum Economics projects +0.04% unrounded, but Continuum assumed only a 6.6% gasoline drop. My bottom-up estimate is lower: AAA gasoline averaged $3.82 in November against roug",
+   "why": "Base rate: a headline CPI m/m forecast made about 9 days before release misses by roughly 0.1pp (1 SD). The Cleveland Fed nowcast, updated 11/30, puts November headline CPI at -0.00% m/m with core at 0.21%, and core has printed 0.3% for three straight months, which biases risk upward. My own bottom-up estimate is about -0.07: AAA gasoline averaged roughly 3.85 in November against about 4.25 in October, so about -8% after seasonal adjustment, worth -0.3pp. Blending the two puts the center near -0",
    "src": [
     "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-    "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-    "https://www.wnypapers.com/news/article/current/2026/11/30/167639/aaa-travelers-see-pump-prices-drop",
-    "https://hbresearch.substack.com/p/could-falling-gasoline-reprice-the"
+    "https://gasprices.aaa.com/news",
+    "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
    ],
-   "expires": 1796156588,
-   "p": 0.35,
-   "conf": 0.3
+   "expires": 1796160132,
+   "p": 0.45,
+   "conf": 0.4
   },
   {
    "id": "K:KXCPI-26NOV-T0.0",
-   "why": "This uses the same distribution as the -0.1 strike (center about -0.08%, SD about 0.12), which keeps the ladder monotone. A rounded print of +0.1% or more needs the unrounded figure at or above +0.05%, which is about 1.1 SD above center, so roughly 11-14%. The Cleveland nowcast at 0.00% and Continuum at +0.04% give this tail real weight, while the 6c ask prices in the deep gasoline drag alone.",
+   "why": "This uses the same distribution as the -0.1 strike (center about -0.04%, SD about 0.1), which keeps the ladder monotone. A rounded print of 0.1% or higher needs an unrounded value of at least +0.05, about 0.9 SD above center. The Cleveland Fed nowcast of -0.00% with core at 0.21% leaves real upside if core prints 0.3% again, so 6c looks too low.",
    "src": [
     "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
-    "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+    "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
    ],
-   "expires": 1796156588,
-   "p": 0.11,
-   "conf": 0.2
+   "expires": 1796160132,
+   "p": 0.15,
+   "conf": 0.3
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4400",
+   "why": "Base rate: in a falling retail market a weekly AAA move usually continues at a decaying pace. AAA shows the national average at 3.4889 on 12/1, against 3.5065 the day before and 3.6149 a week earlier, a decline of about 1.8c a day. RBOB was flat near 2.42 from Nov 18 to Nov 25, which leaves a retail spread of about 1.07 against a typical equilibrium near 1.00, so 5 to 8 more cents of decline are still likely. That projects about 3.42 to 3.43 on Dec 7. To finish above 3.44 the decline would have ",
+   "src": [
+    "https://gasprices.aaa.com/",
+    "https://tradingeconomics.com/commodity/gasoline/news/600848"
+   ],
+   "expires": 1796160132,
+   "p": 0.42,
+   "conf": 0.3
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4200",
+   "why": "This uses the same distribution as the 3.44 strike (center about 3.43, SD about 3.5c), which keeps the ladder monotone. The current 1.8c a day decline from 3.4889 on 12/1 makes a reading at or below 3.42 on Dec 7 plausible. The 75c bid prices too little of that.",
+   "src": [
+    "https://gasprices.aaa.com/",
+    "https://tradingeconomics.com/commodity/gasoline/news/601625"
+   ],
+   "expires": 1796160132,
+   "p": 0.62,
+   "conf": 0.3
   }
  ],
- "note": "Skipped the Fed (hike 25bp priced at 95%, consistent with futures) and the AAA gas ladder. For gas: retail $3.5065 on 11/30, falling about 13c/week, while RBOB has been flat near $2.42 since mid-November, so the decline should slow toward the ~$3.45 the market implies. I could not verify the October"
+ "note": "I could not get an RBOB quote after Nov 25. If wholesale gasoline rose late in November, the retail decline stalls and the gas forecasts are wrong. I found no sell-side consensus for November CPI; the CPI view rests on the Cleveland nowcast (-0.00% headline) plus my own gasoline arithmetic. I skippe"
 }

@@ -1,19 +1,69 @@
 {
  "bot": "KA-014",
  "model": "sonnet-5.5",
- "asof": 1796113389,
- "snapshot_ts": 1796112838,
+ "asof": 1796116932,
+ "snapshot_ts": 1796116480,
  "forecasts": [
   {
    "id": "K:KXFEDDECISION-26DEC-H25",
-   "why": "Base rate: the Fed almost never defies futures a week out; CME FedWatch priced a 25bp hike on Dec 9 at 98.1% (0% for 50bp) on Nov 25 after the October PCE report, up from 86% on Oct 28, and the market ask of 0.95 already reflects that, so I see no edge beyond a small allowance for a surprise hold or 50bp move.",
+   "why": "Base rate: the Fed almost never defies futures a week out; CME FedWatch as of Nov 30 priced a 25bp hike on Dec 9 at 98.1% (0% for 50bp), up from 93.5% a week earlier after hot October core PCE (3.3% y/y), and only Waller has argued for 50bp while Williams said no dramatic action is needed, so the residual risk is a 50bp surprise or a hold.",
    "src": [
     "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
    ],
-   "expires": 1796156589,
-   "p": 0.96,
-   "conf": 0.6
+   "expires": 1796160132,
+   "p": 0.97,
+   "conf": 0.7
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4000",
+   "why": "AAA national average was $3.4889 on Dec 1, down from $3.5065 yesterday, $3.6149 a week ago and $4.1732 a month ago, so a drop of roughly 1.5 to 2 cents a day would put Dec 7 near $3.40 to $3.42 even with some deceleration, and the market (0.92) appears to price in a much flatter path.",
+   "src": [
+    "https://gasprices.aaa.com/"
+   ],
+   "expires": 1796160132,
+   "p": 0.72,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4200",
+   "why": "With the AAA average at $3.4889 on Dec 1 and falling about 13 cents in the past week, my central estimate for Dec 7 is about $3.41 to $3.42, so this strike is near a coin flip, below the 0.75 market price that implies a much slower decline.",
+   "src": [
+    "https://gasprices.aaa.com/"
+   ],
+   "expires": 1796160132,
+   "p": 0.5,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4400",
+   "why": "AAA average is $3.4889 on Dec 1 and has fallen 2 cents in a day and 13 cents in a week; staying above $3.44 on Dec 7 needs the decline to slow sharply to under 1 cent a day, which I rate less likely than the market's 0.57.",
+   "src": [
+    "https://gasprices.aaa.com/"
+   ],
+   "expires": 1796160132,
+   "p": 0.35,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4600",
+   "why": "At $3.4889 on Dec 1 with a steady downtrend, ending above $3.46 on Dec 7 requires the decline to nearly stall within days; I put that near 18% versus the market's 0.28, consistent with my other strikes.",
+   "src": [
+    "https://gasprices.aaa.com/"
+   ],
+   "expires": 1796160132,
+   "p": 0.18,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXAAAGASW-26DEC07-3.4800",
+   "why": "The AAA average is $3.4889 on Dec 1 and falling about 2 cents a day, so staying above $3.48 on Dec 7 would require an almost complete halt to the decline, which is unlikely.",
+   "src": [
+    "https://gasprices.aaa.com/"
+   ],
+   "expires": 1796160132,
+   "p": 0.08,
+   "conf": 0.4
   }
  ],
- "note": "Could not retrieve a current AAA national average (search and fetch returned stale pages), so I did not repeat my gas forecasts (3.40/3.42/3.44): those held positions will expire and close; FedWatch data is from Nov 25, not Dec 1."
+ "note": "Could not verify wholesale (RBOB) trend or any rebound catalyst for gas; gas forecasts rest on AAA's recent daily decline continuing, so conf is low. Did not forecast CPI, S&P, or non-macro markets (no edge verified)."
 }
