@@ -1,8 +1,8 @@
 {
  "bot": "DV-018",
  "model": "sonnet-5.5",
- "asof": 1796161010,
- "snapshot_ts": 1796160145,
+ "asof": 1796164553,
+ "snapshot_ts": 1796163790,
  "views": [],
- "note": "Flat. Calendar (financecalendar.com): Nov payrolls Dec 4, FOMC decision Dec 9, Nov CPI Dec 10. BTC/ETH funding about 0 to +0.02%/day and IV flat at 48-55%, so positioning is not one-sided and there is no asymmetric trade yet. Fees of 0.045% each way would eat a small pre-event bet. Will revisit befo"
+ "note": "Flat: search returned only 2025 calendars, no verified dated catalyst this week; BTC/ETH implied vols flat across expiries (no event premium) and funding is at the 0.030 default, so no one-sided positioning to fade."
 }

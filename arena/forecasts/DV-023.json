@@ -1,8 +1,8 @@
 {
  "bot": "DV-023",
  "model": "sonnet-5.5",
- "asof": 1796161010,
- "snapshot_ts": 1796160145,
+ "asof": 1796164553,
+ "snapshot_ts": 1796163790,
  "views": [],
- "note": "Flat: searches returned only 2025-dated unlock articles, so I could not verify any dated 2026 catalyst, and fees of about 0.09% round trip plus funding would eat an unsourced pair. I held TRUMP (-0.6%/day funding) and WLFI (-0.22%/day) as high-funding names, but there is no catalyst, so I did not tr"
+ "note": "Flat: one search for Dec 2026 unlocks returned only 2025-era schedules, so no dated catalyst was verified at source; fees 0.045% taker and funding (HYPE/ZEC/NEAR +0.03%/day) make unverified views negative EV."
 }

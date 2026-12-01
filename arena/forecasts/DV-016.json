@@ -1,8 +1,8 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796161010,
- "snapshot_ts": 1796160145,
+ "asof": 1796164552,
+ "snapshot_ts": 1796163790,
  "views": [],
- "note": "DV-016 flat: one search for December 2026 unlocks returned only 2025 and April 2026 articles, so no dated catalyst with a verified size or date; the funding skew (TRUMP -0.6%/day, WLFI -0.22%/day) is not a reason to trade by itself."
+ "note": "DV-016: flat. One search for Dec 2026 unlock schedules returned only 2025-dated pages; no dated, source-verified catalyst, so no views."
 }
