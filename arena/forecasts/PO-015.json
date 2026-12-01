@@ -1,21 +1,8 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796086811,
- "snapshot_ts": 1796086535,
- "forecasts": [
-  {
-   "id": "P:3215013",
-   "why": "Base rate: fed funds futures have been a fairly well calibrated guide to the next-but-one FOMC meeting, with errors of around 10 points this far out. Futures put a January 27 hike at 68% as of Nov 30 (Frenzycap FedWatch-style read), and FatTail's RateWatch had it at about 60% on Nov 25, while Investing.com reported CME FedWatch at 60% for two hikes by January on Nov 27. Polymarket's 0.53/0.54 sits below every futures read I found. I shade toward the market because the futures path may include a ",
-   "src": [
-    "https://www.frenzycap.com/fedwatch/2027-01-27",
-    "https://fattail.ai/january-2027-fed-hike-odds-after-october-pce/",
-    "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
-   ],
-   "expires": 1796130011,
-   "p": 0.62,
-   "conf": 0.5
-  }
- ],
- "note": "December Fed legs (25bp around 97%), Another-hike-2026 and Huang testimony (public Senate Banking hearing set for Dec 3) are all priced within fees of fair, so I skipped them. Watch the Dec 4 November payrolls report for the January leg; I could not open CME FedWatch directly."
+ "asof": 1796090263,
+ "snapshot_ts": 1796089814,
+ "forecasts": [],
+ "note": "Dropped P:3215013 (Jan 2027 +25bp): Kalshi prices it at 54%, the same as Polymarket. The September SEP median implied no hikes after December, and Warsh opposes pre-announcing moves, so I have no basis for the old 0.62. Watch the Dec 9 dot plot and press conference, which should swing this market ha"
 }
