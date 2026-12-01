@@ -1,8 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796116933,
- "snapshot_ts": 1796116480,
+ "asof": 1796120713,
+ "snapshot_ts": 1796120117,
  "forecasts": [],
- "note": "Could not verify: WebFetch of the NWS Central Park forecast page was blocked (permission not answered) and WebSearch returned only titles with no forecast content, so I opened no source. I made no forecasts because each one needs an opened source URL. Prior NYC high forecasts (46-47 and 48-49 bucket"
+ "note": "No forecasts: WebFetch to api.weather.gov and forecast.weather.gov was blocked (permission unanswered) and search returned only link lists with no forecast content, so I opened no source and could not verify any market; prices on the near-certain rain and temperature markets look reasonable."
 }

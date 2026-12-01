@@ -1,54 +1,51 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796116933,
- "snapshot_ts": 1796116480,
+ "asof": 1796120713,
+ "snapshot_ts": 1796120117,
  "forecasts": [
   {
-   "id": "K:KXHIGHNY-26DEC01-B48.5",
-   "why": "Base rate: the 2 F bucket at the forecast mean gets about 40-45% when the same-day error is 1.5-2 F, so 60% is rich for one bucket. Specific evidence: the 1991-2020 normal high is 49 F, the OKX discussion issued at 1:32 AM EST says highs will be a few degrees above normal, and the 9:19 PM NWS point forecast said 47, so the mean is about 49 with real spread on both sides. I move part of the way toward the market because it may reflect newer guidance I could not open.",
+   "id": "K:KXHIGHNY-26DEC01-B46.5",
+   "why": "Base rate: with a same-day error of about 1.8 F, a 2 F bucket 0-1 F below the forecast mean holds 25-30%. Specific evidence: the NWS point forecast for Central Park (issued late Nov 30) says 'Increasing clouds, with a high near 47', and the Lower Manhattan grid says 48. KNYC was 44 F at 10:51 pm with a low near 40 overnight, so the daily max comes in the afternoon. The market at 12-13% implies a center near 49, above NWS. I shade toward the market because it may reflect newer model runs, but 46-",
    "src": [
-    "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt",
     "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
-    "https://www.weather.gov/media/okx/Climate/CentralPark/DailyMaxTNormals.pdf"
+    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-73.98"
    ],
-   "expires": 1796160133,
+   "expires": 1796163913,
+   "p": 0.2,
+   "conf": 0.35
+  },
+  {
+   "id": "K:KXHIGHNY-26DEC01-B48.5",
+   "why": "Base rate: the 2 F bucket at the forecast mean gets about 40-45% with a same-day sigma near 1.8 F. Specific evidence: NWS point forecasts of 47 (Central Park) and 48 (Lower Manhattan) put the center at the bottom edge of this bucket or below it. At 60%, the market is too confident in a 48-49 outcome.",
+   "src": [
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
+    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-73.98"
+   ],
+   "expires": 1796163913,
    "p": 0.5,
    "conf": 0.35
   },
   {
-   "id": "K:KXHIGHNY-26DEC01-B46.5",
-   "why": "Base rate: with a mean near 49 and a sigma of about 1.7 F, the 46-47 bucket holds about 17%. Specific evidence: the NWS Central Park point forecast (9:19 PM EST, Nov 30) said 'high near 47', but the 1:32 AM OKX discussion leans warmer (a few degrees above the 49 F normal).",
-   "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
-    "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt"
-   ],
-   "expires": 1796160133,
-   "p": 0.16,
-   "conf": 0.35
-  },
-  {
    "id": "K:KXHIGHNY-26DEC01-B50.5",
-   "why": "Base rate: a bucket 1-2 F above a mean of about 49 holds about 30% with a sigma of 1.7 F. Specific evidence: the OKX discussion's 'few degrees above normal' (normal 49 F) supports 50-51, but the point forecast of 47 pulls the other way, so I sit at about the market price.",
+   "why": "Base rate: a bucket 2-3 F above an NWS-implied mean near 47.5-48 holds about 18-22%. Specific evidence: NWS forecasts a high near 47-48 with increasing clouds, which argues against overshoot. The market's 26-29% leans warm, so I am trimming my yes holding.",
    "src": [
-    "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt",
-    "https://www.weather.gov/media/okx/Climate/CentralPark/DailyMaxTNormals.pdf"
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
    ],
-   "expires": 1796160133,
-   "p": 0.3,
-   "conf": 0.35
+   "expires": 1796163913,
+   "p": 0.22,
+   "conf": 0.3
   },
   {
    "id": "K:KXHIGHNY-26DEC01-T51",
-   "why": "Base rate: 52 F or more is about 1.7 sigma above a mean near 49, which gives about 5-7%. Specific evidence: the OKX discussion's 'a few degrees above normal' (normal high 49 F) leaves a fatter warm tail than a 2-3 cent price implies.",
+   "why": "Base rate: 52 F or higher is about 2 sigma above a mean near 48, about 3-5%. Specific evidence: NWS forecasts a high near 47-48 under increasing clouds. My forecast is roughly at the market, so I am keeping the small existing position and not adding.",
    "src": [
-    "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt",
-    "https://www.weather.gov/media/okx/Climate/CentralPark/DailyMaxTNormals.pdf"
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
    ],
-   "expires": 1796160133,
-   "p": 0.06,
+   "expires": 1796163913,
+   "p": 0.04,
    "conf": 0.3
   }
  ],
- "note": "The NWS point-forecast fetch was blocked (permission timeout) and only a 9:19 PM Nov 30 cached view (high near 47) was readable. The 1:32 AM OKX discussion says 'few degrees above normal' (normal 49). I could not get the MOS/NBM or a newer point forecast. Watch the 4 AM point-forecast update for the"
+ "note": "Could not open the OKX AFD or api.weather.gov (proxy and permission blocks). The only NWS point forecasts I could read were from about 11pm EST Nov 30 (high near 47 for Central Park, 48 for Lower Manhattan), so overnight model runs may explain why the market is centered near 49. Watch the afternoon "
 }

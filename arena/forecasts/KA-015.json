@@ -1,21 +1,21 @@
 {
  "bot": "KA-015",
  "model": "opus-5.5",
- "asof": 1796116932,
- "snapshot_ts": 1796116480,
+ "asof": 1796120713,
+ "snapshot_ts": 1796120117,
  "forecasts": [
   {
    "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most funding deadlines end in a stopgap, roughly 80-85% even in this Congress, which has already lapsed twice in 2026. Specific evidence: Democrats take control of both chambers in January, so a short CR into February or March costs them little and helps them. Rounds says talk is only of a CR, DeLauro opposes forcing a shutdown, and Hickenlooper, Booker and others publicly reject a pre-holiday lapse over the Iran rider. Why the market is off: at 25% it seems to overweight the Van Holl",
+   "why": "Base rate: most appropriations deadlines end in a stopgap (roughly 80-85%), though this Congress has already lapsed three times, including a partial DHS-only lapse, which counts under this rule. Specifics as of Nov 30: talks on a CR are stalled over Senate Democrats' Iran-war conditions and White House add-ons (Golden Dome, submarines, Artemis), and Republicans need 60 Senate votes. But Democrats take both chambers on Jan 3, so a short clean CR that punts decisions to their new majority suits th",
    "src": [
-    "https://newsweek.com/us-government-shutdown-december-deadline-12778991",
-    "https://thehill.com/homenews/senate/6228970-senate-democrats-avoid-shutdown/amp/",
+    "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm",
+    "https://tldrdailynews.com/news/nation/politics/congress-faces-dec-11-funding-deadline-amid-iran-war-and-leadership-disputes-hehrybjpy5",
     "https://www.nerdwallet.com/finance/news/government-shutdown-news"
    ],
-   "expires": 1796160132,
-   "p": 0.16,
-   "conf": 0.4
+   "expires": 1796163913,
+   "p": 0.2,
+   "conf": 0.3
   }
  ],
- "note": "The Senate Dem leader secret ballot is today (Dec 1). Public whip counts show ~16 Schumer, 6-9 named for Van Hollen and ~10 more leaning against Schumer. My earlier Schumer>=40 (0.38) and VH>=16 (0.42) views no longer beat the market, so I let them expire (closes the Y x197 Schumer>=40 position). Wa"
+ "note": "The Senate Democratic leader vote (secret ballot, 55 eligible, 28 to win) is this morning, Dec 1, and no result was out at 10:16Z, so I skipped the Van Hollen and Schumer vote-count ladders. The ladders look internally consistent, allowing for 2-3 possible abstainers (Hamilton, Stratton). If Van Hol"
 }

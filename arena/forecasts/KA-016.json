@@ -1,44 +1,51 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796116932,
- "snapshot_ts": 1796116480,
+ "asof": 1796120713,
+ "snapshot_ts": 1796120117,
  "forecasts": [
   {
-   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
-   "why": "Base rate: incumbent caucus leaders usually win secret ballots, but 40 of 55 is a very high bar; public tallies (TPM Nov 30) show about 18 for Schumer and 8 for Van Hollen, with roughly 6 senators or senators-elect (Slotkin, Hamilton, Stratton and others) saying they want new leadership and many undecided, so Schumer would need about 22 of the roughly 29 unaccounted-for votes, which is unlikely in a contested race. The vote is a closed-door ballot on Dec 1.",
+   "id": "K:KXGOVTSHUTDOWN-26DEC12",
+   "why": "Base rate: most funding deadlines end in a last-minute stopgap; both sides say they want to avoid a lapse and Thune and Collins are open to a deal limiting offensive Iran funds, but Democrats are split on the Iran war and the White House wants a $350B add-on, so risk is real though a stopgap is the likeliest outcome.",
    "src": [
-    "https://talkingpointsmemo.com/live-blog/senate-dems-set-to-vote-on-their-next-leader-tuesday",
-    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
-    "https://www.kob.com/ap-top-news/schumer-and-van-hollen-are-facing-off-in-a-vote-to-become-senate-democratic-leader/"
+    "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm",
+    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
    ],
-   "expires": 1796160132,
-   "p": 0.13,
-   "conf": 0.4
+   "expires": 1796163913,
+   "p": 0.2,
+   "conf": 0.35
   },
   {
    "id": "K:KXVANHOLLENVOTES-27JAN03-AL20",
-   "why": "Van Hollen has about 6 to 8 public backers plus about 6 senators who oppose Schumer without endorsing him; reaching 20 would require most of the roughly 29 undecided or silent senators to defect in a secret ballot against an incumbent seen as the favorite (AP, Dec 1), and the market ask of 0.20 looks too high.",
+   "why": "Public tallies show only about 6 senators backing Van Hollen and about 16 backing Schumer, with 18 undecided; a secret ballot lifts the challenger somewhat, but 20 of 55 is a very high bar for a challenger against an incumbent.",
    "src": [
-    "https://www.kob.com/ap-top-news/schumer-and-van-hollen-are-facing-off-in-a-vote-to-become-senate-democratic-leader/",
-    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
-    "https://talkingpointsmemo.com/live-blog/senate-dems-set-to-vote-on-their-next-leader-tuesday"
+    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769"
    ],
-   "expires": 1796160132,
+   "expires": 1796163913,
    "p": 0.11,
    "conf": 0.35
   },
   {
-   "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most funding deadlines end in a last-minute stopgap; as of Nov 24 to Dec 1 reporting both parties and Goldman expect another CR into Feb or March, and Democrats take the Senate Jan 3, which pushes toward a short deal; the risk is real because of the Iran war funding dispute and Thune calling talks very fluid, so I sit slightly below the 0.26 market.",
+   "id": "K:KXVANHOLLENVOTES-27JAN03-AL16",
+   "why": "Public Van Hollen support is about 6 plus several new senators wanting new leadership without endorsing; reaching 16 needs most of the undecideds' dissent, which seems less likely than the market implies for an incumbent who vows a win.",
    "src": [
-    "https://newslantern.com/news/26183/2026-12-01/congress-faces-december-11-deadline-to-avoid-government-shutdown-as",
-    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
+    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
+    "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm"
    ],
-   "expires": 1796160132,
-   "p": 0.19,
-   "conf": 0.35
+   "expires": 1796163913,
+   "p": 0.38,
+   "conf": 0.25
+  },
+  {
+   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
+   "why": "Incumbent leaders usually win secret ballots, but 40 of 55 requires near-unanimity amid a public challenge, with only about 16 public backers and 18 undecided.",
+   "src": [
+    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769"
+   ],
+   "expires": 1796163913,
+   "p": 0.13,
+   "conf": 0.4
   }
  ],
- "note": "The Senate Democratic leader vote is scheduled for Dec 1 (today), so the vote-count markets may resolve within hours; I could not find a result or a hard whip count for the roughly 29 undecided, and could not open the Hill shutdown-odds or US News pieces."
+ "note": "Ballot reportedly occurs Tue Dec 1 (today); result not yet found, so re-check before relying on these. Counts from Newsweek (Nov 17, modified Nov 30) are internally inconsistent."
 }
