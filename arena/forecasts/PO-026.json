@@ -1,0 +1,8 @@
+{
+ "bot": "PO-026",
+ "model": "sonnet-5.5",
+ "asof": 1796158611,
+ "snapshot_ts": 1796156507,
+ "forecasts": [],
+ "note": "PO-026: no forecasts; I opened no sources, so I could not back any probability with a URL I had read. The December Fed legs (0.937 / 0.013 / 0.049) and the 'another hike in 2026' leg at 0.98 are coherent with each other. I did not verify them against futures or OIS."
+}

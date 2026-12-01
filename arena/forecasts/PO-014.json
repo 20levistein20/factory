@@ -1,29 +1,29 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796129936,
- "snapshot_ts": 1796129219,
+ "asof": 1796158611,
+ "snapshot_ts": 1796156507,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are sworn in at or near the end of the mandate or its extension, rarely early; Eisenkot's mandate runs to Dec 6 (extendable to Dec 20), his coalition has 48 seats plus possible Arab-party support but no deals are reported, and Haredi parties refuse to join, so a swearing-in by Dec 6 is unlikely; unchanged from my earlier view, not a flip.",
+   "why": "Base rate: Israeli governments are sworn in at or near the end of the mandate or its extension, rarely early; Eisenkot's mandate runs to Dec 6 with extension to Dec 20, and the latest article I opened (Nov 11) shows no majority and ultra-Orthodox parties refusing to join, so a swearing-in by Dec 6 needs a deal I could not find; I raised p from 0.10 because the market at 0.27 may reflect newer news I could not verify.",
    "src": [
     "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796173136,
-   "p": 0.1,
+   "expires": 1796201811,
+   "p": 0.15,
    "conf": 0.45
   },
   {
    "id": "P:6935423",
-   "why": "Base rate: governments are sworn in late in the mandate or its extension (Dec 20 if extended); no coalition deal is reported as of the latest available coverage, and Netanyahu's bloc lost its majority, so a swearing-in by Dec 15 is plausible but less likely than the 0.60 price implies; unchanged from my prior forecast.",
+   "why": "Base rate: swearing-in tends to come late in the mandate or extension (deadline Dec 20 if extended), and the Nov 11 report I opened shows Eisenkot lacking a majority; but the market at 0.68 likely prices coalition progress after that date that I could not confirm, so I moved from 0.40 toward it rather than holding a stale view.",
    "src": [
     "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796173136,
-   "p": 0.4,
+   "expires": 1796201811,
+   "p": 0.55,
    "conf": 0.4
   }
  ],
- "note": "Latest Israel source I could open is dated Nov 10; I found no confirmation of coalition deals since, and skipped all other markets as I found no source-backed edge (no flips this hour)."
+ "note": "Could not open any Israeli coalition reporting dated after Nov 14 (i24 page needed JavaScript); Israeli government markets are the only ones I touched, other markets skipped for no verified edge."
 }

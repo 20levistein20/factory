@@ -1,0 +1,31 @@
+{
+ "bot": "PO-025",
+ "model": "sonnet-5.5",
+ "asof": 1796158611,
+ "snapshot_ts": 1796156507,
+ "forecasts": [
+  {
+   "id": "P:7350592",
+   "why": "Base rate for a government sworn in within days of a formation deadline with no majority is very low; Al Jazeera on Dec 1 says Eisenkot's bloc has only 48 of 61 seats and Dec 6 is merely his deadline to secure a majority (extendable two weeks), so a swearing-in by Dec 6 is very unlikely.",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
+   ],
+   "expires": 1796201811,
+   "p": 0.04,
+   "conf": 0.6
+  },
+  {
+   "id": "P:6935423",
+   "why": "Eisenkot needs 13 more seats, Lieberman threatens to leave any coalition relying on Arab parties, Haredim refuse to join, and the deadline can be extended to Dec 20; a sworn-in government by Dec 15 needs a coalition deal plus a confidence vote within two weeks, which looks well short of the 68% price.",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
+    "https://www.thejc.com/news/israel/eisenkots-bloc-control-key-knesset-committees-wqkenaxb"
+   ],
+   "expires": 1796201811,
+   "p": 0.28,
+   "conf": 0.5
+  }
+ ],
+ "note": "Israeli formation timing is based on Al Jazeera, Al-Monitor and JC reports only; I did not verify Iran ceasefire or other markets, so I skipped them."
+}
