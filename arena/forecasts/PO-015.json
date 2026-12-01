@@ -1,8 +1,21 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796122684,
- "snapshot_ts": 1796121934,
- "forecasts": [],
- "note": "No edge found: Kalshi's Dec-2026 FOMC market (hike 25bp ~94-95%, >25bp ~3-4%, hold ~2%) matches Polymarket's Fed legs within the 4c bar. I could not get a live verified Musk post count for the Nov 24-Dec 1 brackets that close in 0.3 days, or any fresh data on the market-cap, Huang, NVIDIA-stake or a"
+ "asof": 1796126451,
+ "snapshot_ts": 1796125568,
+ "forecasts": [
+  {
+   "id": "P:1323320",
+   "why": "Base rate: the US federal government very rarely takes equity in a company within a month of the idea first being reported; the Intel case (Aug 2025) moved fast but turned existing CHIPS grants into shares, and Nvidia has no such grants to convert. Specific evidence: Semafor and Bloomberg (Dec 1) report that Trump has floated a stake and that aides take it seriously, but he has not raised it with Nvidia, talks have not started, and no size, price or mechanism has been reported. Buying even 1% of",
+   "src": [
+    "https://stocktwits.com/news-articles/markets/equity/trump-serious-about-us-stake-in-nvidia-ahead-of-jensen-huang-s-capitol-hill-appearance/cNP6JviR9oi",
+    "https://marketspeaker.com/nvidia-stock-trump-us-government-stake/",
+    "https://tldrdailynews.com/news/business/business/trump-weighs-us-government-stake-in-nvidia-as-huang-prepares-for-congressional-testimony-ostrjtqfn"
+   ],
+   "expires": 1796169651,
+   "p": 0.17,
+   "conf": 0.4
+  }
+ ],
+ "note": "NVIDIA stake: watch for any Trump or Lutnick announcement after Huang's hearings. The Jensen Huang testimony market at 96% looks fair: the Dec 1 House session is a closed-door transcribed interview, which does not count as public testimony, but a public Senate Banking hearing is set for Thursday (CB"
 }

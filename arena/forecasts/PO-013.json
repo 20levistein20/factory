@@ -1,21 +1,22 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796122684,
- "snapshot_ts": 1796121934,
+ "asof": 1796126451,
+ "snapshot_ts": 1796125568,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension, so a swearing-in before the first deadline is uncommon. As of Dec 1 Eisenkot has signed deals only with the Democrats and Yisrael Beytenu, for 36 pledged seats. Bennett's 12 seats are unsigned until he sees the conscription framework, and UTJ talks have stalled over draft exemptions; UTJ says it will not abstain. Reuters/AP say the aim is to notify Herzog by the end of the week ",
+   "why": "Base rate: Israeli governments are almost never sworn in well before the 28-day mandate deadline, because the president must first be told a coalition exists and the Knesset then holds a confidence vote, often days later (Bennett's 2021 government was sworn in 11 days after it was announced). Here the mandate runs out Dec 6. As of Dec 1 no coalition has been formed: UTJ is holding out for guarantees on draft exemptions, Bennett has not signed, and Ra'am support is still needed to reach 61 (AP/ne",
    "src": [
     "https://www.newstribune.com/news/2026/dec/01/eisenkot-seeks-to-clear-final-hurdle-in-israel/",
-    "https://theprint.in/world/is-israels-eisenkot-close-to-forming-a-government/3113698/",
-    "https://www.ynetnews.com/article/byodzbnyxl"
+    "https://www.ynetnews.com/article/bjoha11qjme",
+    "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now",
+    "https://www.dailysabah.com/world/mid-east/israels-eisenkot-set-to-announce-new-government-next-week"
    ],
-   "expires": 1796165884,
-   "p": 0.06,
-   "conf": 0.65
+   "expires": 1796169651,
+   "p": 0.1,
+   "conf": 0.6
   }
  ],
- "note": "Kim Jong Un is in Beijing now (left Pyongyang by train Nov 30). P:7492178 was first seen 03:41Z Dec 1, likely after he crossed, so whether this trip counts is a rule question I could not verify; I skipped it. Watch the Israel Dec 15 leg (P:6935423) for whether the UTJ draft deal closes before Dec 6."
+ "note": "Holding NO on the Dec 6 Israeli-government leg. Watch for Eisenkot notifying Herzog before Thursday and any Knesset session called for Sunday Dec 6. Kim Jong Un crossed into China around midnight Nov 30 and was in Beijing on Dec 1, before the Kim-China markets first appeared. I skipped those markets"
 }

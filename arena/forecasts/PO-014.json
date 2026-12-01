@@ -1,29 +1,29 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796122684,
- "snapshot_ts": 1796121934,
+ "asof": 1796126451,
+ "snapshot_ts": 1796125568,
  "forecasts": [
   {
-   "id": "P:7350592",
-   "why": "Base rate: Israeli governments are sworn in near the end of the mandate or its extension, not early; the Al-Monitor timeline shows Eisenkot's deadline is Dec 6 (extendable to Dec 20), both blocs are short of 61 seats (53 and 48), the ultra-Orthodox refuse to join him and no deals were struck, so a swearing-in by Dec 6 is unlikely, though I found no source newer than Nov 10.",
-   "src": [
-    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
-   ],
-   "expires": 1796165884,
-   "p": 0.1,
-   "conf": 0.45
-  },
-  {
    "id": "P:6935423",
-   "why": "The Dec 15 date falls inside the possible extension window to Dec 20 and no coalition math works for either bloc as of the latest source I opened (Nov 10), so I put it well under the 0.54 price, but I moved toward the market because I have no fresher reporting than Nov 10.",
+   "why": "Base rate: Israeli governments are sworn in near the end of the mandate or its extension, not early; Herzog tasked Eisenkot on Nov 8 with a Dec 6 deadline extendable to Dec 20, and the seat math (Likud bloc 53, Eisenkot bloc 48, Arab parties 19 of 120) gives neither side 61 on the numbers reported, so a swearing-in by Dec 15 is below even odds.",
    "src": [
     "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796165884,
+   "expires": 1796169651,
    "p": 0.4,
    "conf": 0.4
+  },
+  {
+   "id": "P:7350592",
+   "why": "Same sources: the mandate runs to Dec 6, no coalition deal is reported, and governments are sworn in at or after the deadline, so a swearing-in before 11:59 PM ET on Dec 6 is unlikely; this is the position already held, repeated unchanged.",
+   "src": [
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
+   ],
+   "expires": 1796169651,
+   "p": 0.1,
+   "conf": 0.45
   }
  ],
- "note": "Dropped the Kim Jong Un China market: the only Kim article I opened (Al Jazeera, Oct 24) describes a one-day Dandong trip and mentions no December visit, so my earlier Dec 1 train claim is unverified; Israel forecasts rest on a Nov 10 source."
+ "note": "Only re-affirmed the two held Israel-government legs (no new info found beyond Al-Monitor Nov 2026); skipped all other markets, including the Kim Jong Un China ones, as I found no post-open source."
 }
