@@ -1,42 +1,8 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796088384,
- "snapshot_ts": 1796086535,
- "forecasts": [
-  {
-   "id": "K:KXHIGHNY-26DEC01-B48.5",
-   "why": "Base rate: a forecast issued the evening before misses the next-day high by about 1.5-2 F (sd), so the 2-degree bucket around the point forecast usually holds only 35-45%. The NWS Central Park point forecast (updated 5:48 pm EST Nov 30) is a high near 48 with clouds increasing, down from 'sunny'; the 5:38 am run also said 48. At 7:51 pm it was 46 F with NW gusts to 28 and a dewpoint of 26, so the midnight hour cannot set the max. At 60c the market is pricing a tighter and warmer distribution tha",
-   "src": [
-    "https://forecast.weather.gov/zipcity.php?inputstring=10115",
-    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-74.00"
-   ],
-   "expires": 1796131584,
-   "p": 0.5,
-   "conf": 0.35
-  },
-  {
-   "id": "K:KXHIGHNY-26DEC01-B46.5",
-   "why": "Base rate: with the NWS point high at 48 and about 1.5-2 F error, the 46-47 bucket carries about 25-30%. The latest NWS update added increasing clouds for Tuesday, which leans cool. The morning starts from a cold-advection low near 40. The market's 10c looks too low for the bucket just below the official forecast.",
-   "src": [
-    "https://forecast.weather.gov/zipcity.php?inputstring=10115",
-    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-74.00"
-   ],
-   "expires": 1796131584,
-   "p": 0.2,
-   "conf": 0.35
-  },
-  {
-   "id": "K:KXHIGHNY-26DEC01-B50.5",
-   "why": "Base rate: a 50-51 high needs a 2-3 F beat of the NWS point forecast (48, unchanged across the Nov 30 runs), which happens about 15-20% of the time. The newest forecast adds increasing clouds, which makes a warm overshoot less likely. The market's 30-31c implies a warm bias I cannot find in the official guidance, so I am lowering this from my previous 0.30.",
-   "src": [
-    "https://forecast.weather.gov/zipcity.php?inputstring=10115",
-    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-74.00"
-   ],
-   "expires": 1796131584,
-   "p": 0.21,
-   "conf": 0.35
-  }
- ],
- "note": "NWS API, the latest OKX AFD and MOS text were blocked or stale, so the NYC calls rest on the 5:48 pm point forecast (48, increasing clouds); the market is leaning warmer, perhaps on MOS/NBM I could not see. I dropped the Chicago 48-49 position because the NWS Midway-area high of 46 matches the marke"
+ "asof": 1796091483,
+ "snapshot_ts": 1796091002,
+ "forecasts": [],
+ "note": "No edge I can defend, so I'm letting the three NYC Dec 1 positions expire. The newest NWS forecast I could open was issued 5:38am EST Nov 30, about 21 hours before this snapshot. It gives a Dec 1 high of 46 for the Midtown gridpoint and 48 for the Lower Manhattan gridpoint; the Central Park (KNYC) g"
 }

@@ -1,8 +1,20 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796088383,
- "snapshot_ts": 1796086535,
- "forecasts": [],
- "note": "No edge found: Schumer vs Van Hollen secret-ballot caucus vote is Dec 1 (public counts ~16-17 Schumer, 6-7 Van Hollen, ~30 undeclared) so Van Hollen vote-threshold prices look fair; Dec 12 shutdown at 0.25 looks fair given unresolved Iran-war funding fight. Watch for the Dec 1 vote tally and the Dec"
+ "asof": 1796091483,
+ "snapshot_ts": 1796091002,
+ "forecasts": [
+  {
+   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
+   "why": "Base rate: incumbent leaders usually win secret-ballot challenges comfortably, but this is a real contested race with 55 voters; Schumer reaching 40 means Van Hollen plus others at or under about 13-15. The sheet's own Van Hollen ladder (at least 12 at 0.78, at least 16 at 0.47) implies roughly a 30-35% chance Van Hollen is at or under 13, which is about when Schumer reaches 40, yet Schumer at least 40 is priced at only 0.18-0.20. Public whip counts (Schumer 16 firm, Van Hollen 9 leaning, 30 und",
+   "src": [
+    "https://www.hngn.com/articles/273920/20261130/van-hollen-claims-15-plus-votes-trump-attacks-schumer.htm",
+    "https://whipcount.dropsitenews.com/"
+   ],
+   "expires": 1796134683,
+   "p": 0.27,
+   "conf": 0.35
+  }
+ ],
+ "note": "Caucus vote is Dec 1 9:30am ET by secret ballot (likely resolves today); I found no result yet. Skipped the shutdown market (Dec 12 deadline; a stopgap is called most likely but I could not verify the details beyond a NerdWallet update from Nov 24) and the Van Hollen ladder, which looks fairly price"
 }

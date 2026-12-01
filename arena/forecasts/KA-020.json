@@ -1,8 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796088384,
- "snapshot_ts": 1796086535,
+ "asof": 1796091483,
+ "snapshot_ts": 1796091002,
  "forecasts": [],
- "note": "NWS point-forecast pages for NYC and Chicago (forecast.weather.gov MapClick) were blocked (permission not answered), so no source was opened; Nov 30 markets are already settled by price; the previous NYC B46.5 forecast is dropped and will expire."
+ "note": "No edge: Nov 30 markets are already decided and priced at 0.99/0.01; for Dec 1 the NWS fetches were unreliable (NYC point forecast said sunny, high around 50, but the OKX discussion said highs in the 40s; Chicago fetches returned NYC or stale pages, so no Chicago forecast was verified) and the NYC p"
 }
