@@ -289,3 +289,4 @@
 {"ts":1796096743.2467856,"bot":"PO-011","inst":"P:7350103:N","side":"sell","qty":511.0,"px":0.09,"fee":0.41851,"maker":false,"tag":"stop","kind":"binary","title":"Will the price of Bitcoin be above $58,000 on December 2?"}
 {"ts":1796096743.2467856,"bot":"PO-011","inst":"P:7468897:N","side":"sell","qty":11.0,"px":0.28,"fee":0.02218,"maker":false,"tag":"stop","kind":"binary","title":"Will Bitcoin reach $62,000 November 30-December 6?"}
 {"ts":1796096743.2467856,"bot":"PO-011","inst":"P:7468897:N","side":"sell","qty":588.0,"px":0.27,"fee":1.15895,"maker":false,"tag":"stop","kind":"binary","title":"Will Bitcoin reach $62,000 November 30-December 6?"}
+{"ts":1796097223.2520025,"bot":"KA-007","inst":"K:KXSCHUMERVOTES-27JAN03-AL40:N","side":"buy","qty":245.0,"px":0.8,"fee":2.75,"maker":false,"tag":"no","kind":"binary","title":"Will Schumer get at least 40 votes on the first Senate leader ballot?"}
