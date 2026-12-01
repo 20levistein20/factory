@@ -1,0 +1,32 @@
+{
+ "bot": "PO-014",
+ "model": "sonnet-5.5",
+ "asof": 1796086811,
+ "snapshot_ts": 1796086535,
+ "forecasts": [
+  {
+   "id": "P:7350592",
+   "why": "Base rate: Israeli coalitions usually slip past stated targets, but Eisenkot holds the mandate to Dec 6 and his camp is reportedly aiming to hold the vote and swear in a government around Dec 2-3 even with a minority government backed by Ra'am; still no secured 61 and Likud unity talks collapsed, so the market at 0.18 looks too low but I am not far above it.",
+   "src": [
+    "https://www.yahoo.com/news/politics/articles/eisenkot-closes-forming-government-netanyahus-105947433.html",
+    "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday",
+    "https://www.timesofisrael.com/eisenkot-said-planning-vote-on-new-government-before-mandate-ends-even-without-majority/"
+   ],
+   "expires": 1796130011,
+   "p": 0.35,
+   "conf": 0.45
+  },
+  {
+   "id": "P:6935423",
+   "why": "Mandate expires Dec 6 with a possible 14-day extension to Dec 20, and Eisenkot is pushing a vote even as a minority government, so a swearing-in by Dec 15 is more likely than not; risks are a failed vote, an extension running past Dec 15, or the mandate passing to another MK.",
+   "src": [
+    "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now",
+    "https://www.siasat.com/israels-new-knesset-sworn-in-as-eisenkot-races-to-form-govt-3573882/"
+   ],
+   "expires": 1796130011,
+   "p": 0.68,
+   "conf": 0.45
+  }
+ ],
+ "note": "Israeli government markets rest on reports through Nov 30; I did not verify the Iran, Hormuz or blockade markets and skipped them (status quo priced)."
+}

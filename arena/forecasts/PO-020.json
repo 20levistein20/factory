@@ -1,0 +1,8 @@
+{
+ "bot": "PO-020",
+ "model": "sonnet-5.5",
+ "asof": 1796086812,
+ "snapshot_ts": 1796086535,
+ "forecasts": [],
+ "note": "Searches returned no current, citable sportsbook lines for tonight's NFL/NBA/NHL/CS games (most close within minutes), so I skipped all 24 markets."
+}

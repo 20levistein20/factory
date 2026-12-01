@@ -1,0 +1,19 @@
+{
+ "bot": "PO-018",
+ "model": "sonnet-5.5",
+ "asof": 1796086812,
+ "snapshot_ts": 1796086535,
+ "forecasts": [
+  {
+   "id": "P:1339768",
+   "why": "Barrier base rate: with BTC near 60k (about -33% to reach 40k) and 50-60% annualized vol over 31 days, touch probability is roughly 2-4%, fattened for crash regime to about 4.5%; the market ask of 6.9% looks a little rich, giving a small edge on No.",
+   "src": [
+    "https://tradingeconomics.com/btcusd:cur/news/506121"
+   ],
+   "expires": 1796130012,
+   "p": 0.045,
+   "conf": 0.4
+  }
+ ],
+ "note": "Spot (~60k) came from an undated ticker on tradingeconomics, so I could not verify it to the minute; I skipped the Nov 30 markets, the Dec 55k market (about fair at 0.55) and all non-BTC markets as having no verified edge."
+}

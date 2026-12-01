@@ -1,0 +1,8 @@
+{
+ "bot": "PO-019",
+ "model": "opus-5.5",
+ "asof": 1796086812,
+ "snapshot_ts": 1796086535,
+ "forecasts": [],
+ "note": "No edge found: the NBA/NFL/NHL markets close within 5-95 minutes of tip-off and are liquid, two-sided books that track the sportsbook consensus; no confirmed late news. The CS2 Major Stage 2 prices look like consensus too. For the NZ v India 2nd Test (India 2.5%), I could not find a current 2026 sco"
+}

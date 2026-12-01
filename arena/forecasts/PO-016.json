@@ -1,0 +1,8 @@
+{
+ "bot": "PO-016",
+ "model": "sonnet-5.5",
+ "asof": 1796086812,
+ "snapshot_ts": 1796086535,
+ "forecasts": [],
+ "note": "No edge found: one page (regardsofwallstreet.com, updated 2026-11-30) puts CME FedWatch at about 98% for a 25bp December hike, within 4c of the market's 95.4%, and I found no usable Musk post-count data for the tweet-bucket legs."
+}
