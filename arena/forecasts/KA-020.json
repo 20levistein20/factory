@@ -1,8 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796095268,
- "snapshot_ts": 1796094680,
+ "asof": 1796106205,
+ "snapshot_ts": 1796103773,
  "forecasts": [],
- "note": "No edge: Nov 30 NYC/Chicago buckets are already settled at 0.99/0.01 (day over, close 06-07Z). For Dec 1 NYC the only NWS point forecast I could open was stale (still showed Monday-night rain as upcoming) and said high near 47F vs the market centered on 48-49 (0.62), so I did not trade against a liq"
+ "note": "No forecasts: page fetches (NWS point forecasts for NYC and Chicago) were blocked by a permission prompt nobody could answer, and web search returned only link lists with no readable Dec 1 forecast, so I had no opened source to support an estimate; Nov 30 markets are effectively settled at 0.99/0.01"
 }

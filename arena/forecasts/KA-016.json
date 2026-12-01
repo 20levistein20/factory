@@ -1,21 +1,8 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796095267,
- "snapshot_ts": 1796094680,
- "forecasts": [
-  {
-   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
-   "why": "Base rate: incumbent leaders usually win secret-ballot challenges comfortably, but this is a real contested race (vote is Dec 1, 55 eligible, 28 to win); public tallies show Schumer 16-17, Van Hollen 5-7, about 4-6 senators opposed to Schumer without endorsing, and 15-30 uncommitted, with Van Hollen claiming 'north of 15'. Secret ballots tend to favor the incumbent beyond his public pledges, but reaching 40 of 55 requires Van Hollen to stay at 15 or fewer, which is roughly a coin flip at best, a",
-   "src": [
-    "https://www.newsweek.com/van-hollen-supporters-key-democratic-vote-12777806",
-    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
-    "https://streamlinefeed.co.ke/news/schumer-counts-16-public-backers-needs-28-votes"
-   ],
-   "expires": 1796138467,
-   "p": 0.28,
-   "conf": 0.3
-  }
- ],
- "note": "Senate Democratic leader vote is Dec 1 (secret ballot), likely resolving all the vote-count markets within hours of the snapshot; I found no result yet and the count markets are close to my own uncertainty so I skipped them. Also skipped: shutdown Dec 12 (deadline ~Dec 11, stopgap likeliest but Iran"
+ "asof": 1796106204,
+ "snapshot_ts": 1796103773,
+ "forecasts": [],
+ "note": "No edge found: the Senate Democratic leader vote is today (Dec 1) with a secret ballot and no tally found yet, so Schumer and Van Hollen vote-count markets look fairly priced against 16 public Schumer backers, 6 for Van Hollen and about 30 undeclared. The Dec 12 shutdown market (0.27) is a coin-flip"
 }

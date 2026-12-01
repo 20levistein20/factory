@@ -1,51 +1,64 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796095267,
- "snapshot_ts": 1796094680,
+ "asof": 1796106204,
+ "snapshot_ts": 1796103773,
  "forecasts": [
   {
-   "id": "K:KXHIGHNY-26DEC01-B46.5",
-   "why": "Base rate: a one-day NWS high forecast misses by 2-3 F, so with a 48 F point forecast a normal(48, 2) puts about 30% on 46-47. Specific evidence: the latest NWS Central Park point forecast (issued 9:19 pm EST Nov 30) is 'high near 48' with increasing clouds and northwest flow, and it was already 45 F at 9:51 pm with a forecast low of 40. Why the market is off: the 0.10 ask treats the low-side miss as unlikely even though afternoon clouds could cap the high. I shade toward the market because I co",
+   "id": "K:KXHIGHNY-26DEC01-B48.5",
+   "why": "Base rate: a 2 F bucket at the point forecast usually holds 35-45% one day out, and even a bucket centred on the mean only reaches about 50% with a 1.5 F error. Specific evidence: the latest NWS Central Park forecast (updated 9:19 pm Nov 30) was cut to a high near 47 with increasing clouds, while the Weather Company/Wunderground shows 52, so the sources disagree by 5 F. My blended distribution is <=45 0.10, 46-47 0.24, 48-49 0.40, 50-51 0.20, >=52 0.06. At 66% the market is treating a single 2 F",
    "src": [
-    "https://forecast.weather.gov/zipcity.php?inputstring=10023",
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97&FcstType=digital"
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
+    "https://www.wunderground.com/weather/us/ny/new-york-city"
    ],
-   "expires": 1796138467,
-   "p": 0.2,
+   "expires": 1796149404,
+   "p": 0.4,
    "conf": 0.4
   },
   {
-   "id": "K:KXHIGHNY-26DEC01-B48.5",
-   "why": "Base rate: a 2 F bucket centred on the point forecast usually holds 35-45% one day out. Specific evidence: the NWS forecasts a Central Park high near 48 F, at the bottom edge of this bucket, so misses on both sides (46-47 or 50-51) stay live. Why the market is off: 0.62 is too concentrated for 2-3 F typical error, and the bucket asks sum to about 1.05, so the ask is inflated. I hold back because the market may be reading model data I could not see.",
+   "id": "K:KXHIGHNY-26DEC01-B46.5",
+   "why": "Base rate: the bucket holding the NWS point forecast gets about 35% with a 2 F error. Specific evidence: the NWS Central Park point forecast is now a high near 47, down from 48, with increasing clouds. The Weather Company forecast of 52 pulls the blend warmer, so I put this bucket at 0.24 of a distribution that sums to one. The 0.11 ask underprices the bucket that holds the official NWS forecast.",
    "src": [
-    "https://forecast.weather.gov/zipcity.php?inputstring=10023"
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
+    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-73.99"
    ],
-   "expires": 1796138467,
-   "p": 0.5,
-   "conf": 0.3
+   "expires": 1796149404,
+   "p": 0.24,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXHIGHNY-26DEC01-T51",
+   "why": "Base rate: with a mean near 48-49 and a 2.5 F error, 52 F or more holds about 5-8%. Specific evidence: the Weather Company/Wunderground forecast for Tue 12/01 is 52, which is the resolution source's own model and argues against a 1-2 cent tail. NWS says 47, so I keep this small and size it low.",
+   "src": [
+    "https://www.wunderground.com/weather/us/ny/new-york-city",
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
+   ],
+   "expires": 1796149404,
+   "p": 0.06,
+   "conf": 0.25
   },
   {
    "id": "K:KXHIGHCHI-26DEC01-B48.5",
-   "why": "Base rate: with a 46 F point forecast and 2-3 F one-day error, 48-49 F holds roughly 15-20%. Specific evidence: the NWS Midway point forecast (8:26 pm CST Nov 30) calls for a high of 46 F, partly sunny, with south winds of 5-15 mph. That is warm advection, which tends to bring upside misses. Why the market is off: the 0.08 ask underprices the warm tail.",
+   "why": "Base rate: with a 46 F point forecast and a 1.5-2 F one-day error, 48-49 F holds about 15-19%. Specific evidence: the NWS Chicago forecast (high near 46, south wind 5-15 mph) and the Weather Company KMDW forecast (46) agree. Warm advection on south winds leaves an upside tail that a 5-6 cent price undercounts. The NWS update I could see is from midday Nov 30, so I shade the estimate toward the market.",
    "src": [
-    "https://forecast.weather.gov/zipcity.php?inputstring=60638",
-    "https://forecast.weather.gov/MapClick.php?lat=41.83&lon=-87.68"
+    "https://forecast.weather.gov/MapClick.php?lat=41.83&lon=-87.68",
+    "https://wunderground.com/forecast/us/il/chicago/KMDW"
    ],
-   "expires": 1796138467,
-   "p": 0.16,
-   "conf": 0.4
+   "expires": 1796149404,
+   "p": 0.12,
+   "conf": 0.3
   },
   {
    "id": "K:KXHIGHCHI-26DEC01-B46.5",
-   "why": "Base rate: a 2 F bucket at the point forecast holds about 35-45% one day out. Specific evidence: the NWS Midway forecast is 46 F, at the bottom of this bucket, so 44-45 and 48-49 both carry real weight. Why the market is off: the 0.52 bid is too concentrated given typical error and the about 1.03 overround on the bucket set.",
+   "why": "Base rate: the bucket holding the point forecast holds about 37-47% one day out. Specific evidence: NWS and the Weather Company both forecast 46 at Midway, which sits at the bottom edge of the 46-47 bucket. My distribution is <44 0.06, 44-45 0.36, 46-47 0.43, 48-49 0.12, >=50 0.03. The market's 0.50 is a little rich for a bucket the forecast only just reaches.",
    "src": [
-    "https://forecast.weather.gov/zipcity.php?inputstring=60638"
+    "https://forecast.weather.gov/MapClick.php?lat=41.83&lon=-87.68",
+    "https://wunderground.com/forecast/us/il/chicago/KMDW"
    ],
-   "expires": 1796138467,
-   "p": 0.42,
+   "expires": 1796149404,
+   "p": 0.43,
    "conf": 0.3
   }
  ],
- "note": "I could not get NBM/MOS or hourly model guidance (api.weather.gov was blocked by the proxy, and the OKX AFD I found was stale, from Nov 29), so all edges rest on the NWS point forecasts plus a generic error width. I skipped the Nov 30 markets (effectively settled) and Violent Night 2 (no edge)."
+ "note": "NYC Dec 1: NWS (47) and the Weather Company (52) disagree by 5 F, and the market is 66% on 48-49, so watch the morning NWS update. NWS hourly and AFD pages and api.weather.gov were blocked (permission timeouts), and the OKX AFD I could reach was stale (Nov 29). I skipped the rain markets: I found no"
 }
