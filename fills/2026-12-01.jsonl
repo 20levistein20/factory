@@ -1616,3 +1616,5 @@
 {"ts":1796143894.8053114,"bot":"DV-004","inst":"HL:TRUMP","side":"buy","qty":3188.808716,"px":0.93416,"fee":1.34049,"maker":false,"tag":"carry","kind":"perp","title":"TRUMP perp (Hyperliquid)"}
 {"ts":1796143894.8053114,"bot":"DV-008","inst":"HL:TRUMP","side":"buy","qty":3213.367609,"px":0.93416,"fee":1.35081,"maker":false,"tag":"fade","kind":"perp","title":"TRUMP perp (Hyperliquid)"}
 {"ts":1796144014.8477745,"bot":"PO-011","inst":"P:5784291:Y","side":"buy","qty":64.0,"px":0.29,"fee":0.13178,"maker":false,"tag":"fade","kind":"binary","title":"Next White House Press Secretary announced by December 31, 2026?"}
+{"ts":1796144134.803857,"bot":"DV-008","inst":"HL:TRUMP","side":"sell","qty":3213.367609,"px":0.93591,"fee":1.35334,"maker":false,"tag":"normalised","kind":"perp","title":"TRUMP perp (Hyperliquid)"}
+{"ts":1796144374.8553202,"bot":"KA-002","inst":"K:KXETH-26DEC0117-B1660:Y","side":"buy","qty":12.0,"px":0.33,"fee":0.19,"maker":false,"tag":"rv edge 0.040","kind":"binary","title":"Ethereum price at Dec 1, 2026 at 5pm EST? [$1,640 to 1,679.99]"}
