@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import importlib
 import signal
+import sys
 import threading
 import time
 
@@ -347,11 +348,18 @@ def run_tick(root, data, now=None, snapshot=None, http=http_json, build_site=Tru
         "ts": int(now), "n": tick_no, "ok": {k: v["ok"] for k, v in health["desks"].items()}, "fills": len(broker.fills),
         "bots": health["bots_active"], "errs": len(errors), "ms": health["elapsed_ms"], **({} if is_slow else {"f": 1})},
         separators=(",", ":"))])
+    site_error = None
     if do_site:
         from . import sitegen
-        sitegen.build(st, cfg, roster, now, view=view)
+        try:
+            sitegen.build(st, cfg, roster, now, view=view)
+        except Exception as e:           # the screen is drawn from the books; it must never cost a tick
+            site_error = f"{type(e).__name__}: {e}"[:300]
+            print(f"sitegen failed, tick kept: {site_error}", file=sys.stderr)
     summary = {"tick": tick_no, "slow": bool(is_slow), "ts": now, "bots": len(bots), "fills": len(broker.fills), "errors": errors,
                "killed": killed, "culled": culled, "health": health["desks"], "elapsed_ms": health["elapsed_ms"]}
+    if site_error:
+        summary["site_error"] = site_error
     if verbose:
         print(__import__("json").dumps(summary, indent=1, default=str))
     return summary

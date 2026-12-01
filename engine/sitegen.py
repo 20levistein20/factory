@@ -1,20 +1,53 @@
 """Builds the tracker: data/site/data.json (+ index.html copied from site/template.html).
 
 Everything on the screen comes from engine files. The page has no numbers of its own.
+
+data.json is plain JSON written one top-level key per line and one bot per line, so a reader that
+pages by line (a desk manager before it publishes the screen) can read all of it. The two heavy
+per-bot fields are capped: CURVE_POINTS equity points and RECENT_FILLS fills.
 """
 from __future__ import annotations
 
 import json
+import os
 import shutil
 from statistics import median
 
 from . import stats as stats_mod
 from .referee import vacancies
 from .scoring import downsample
-from .store import read_json, write_json
+from .store import read_json
 from .util import iso
 
 MODEL_LABEL = {"opus-5.5": "Opus 5.5", "sonnet-5.5": "Sonnet 5.5", "fable": "Fable (seed)"}
+CURVE_POINTS = 24            # equity points per bot (was 140); first and last point are always kept
+RECENT_FILLS = 5             # newest fills per bot (was 10)
+LINE_LISTS = ("bots", "graveyard")   # lists written one element per line
+
+
+def dump_lines(data):
+    """data.json as text: one top-level key per line, one element per line for LINE_LISTS. Still plain JSON."""
+    def enc(x):
+        return json.dumps(x, separators=(",", ":"))
+    parts = []
+    for k, v in data.items():
+        if k in LINE_LISTS and isinstance(v, list) and v:
+            parts.append(enc(k) + ":[\n" + ",\n".join(enc(x) for x in v) + "\n]")
+        else:
+            parts.append(enc(k) + ":" + enc(v))
+    return "{\n" + ",\n".join(parts) + "\n}\n"
+
+
+def _write_text(path, text):
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(text)
+    os.replace(tmp, path)                # the old file stays whole if anything above raised
+
+
+def _curve(points):
+    """[[ts, equity]] with whole-second timestamps (the page only draws them)."""
+    return [[int(t), e] for t, e in points]
 
 
 def _r(x, n=4):
@@ -55,7 +88,7 @@ def _group(bots, key):
 
 def build(st, cfg, roster, now, view=None):
     status = st.status()
-    stats = stats_mod.compute(st, cfg, roster, now)
+    stats = stats_mod.compute(st, cfg, roster, now, curve_points=CURVE_POINTS)
     health = read_json(st.data / "health.json", {})
     tstate = read_json(st.data / "tick_state.json", {})
     factory = read_json(st.root / "state.json", {})
@@ -91,8 +124,8 @@ def build(st, cfg, roster, now, view=None):
             pos.append({"inst": tok, "t": p.get("t") or tok, "q": _r(p["q"], 4), "avg": _r(p["avg"], 4), "mk": _r(mk, 4),
                         "val": _r(val, 2), "upnl": _r(upnl, 2), "kind": p["kind"]})
         pos.sort(key=lambda x: -abs(x["val"] or 0))
-        rec = [{"ts": f["ts"], "inst": f["inst"], "t": f.get("title"), "side": f["side"], "qty": f["qty"], "px": f["px"],
-                "fee": f.get("fee", 0), "tag": f.get("tag"), "maker": f.get("maker", False)} for f in by_bot.get(bid, [])[-10:]][::-1]
+        rec = [{"ts": int(f["ts"]), "inst": f["inst"], "t": f.get("title"), "side": f["side"], "qty": f["qty"], "px": f["px"],
+                "fee": f.get("fee", 0), "tag": f.get("tag"), "maker": f.get("maker", False)} for f in by_bot.get(bid, [])[-RECENT_FILLS:]][::-1]
         e = {
             "id": bid, "name": b.get("name"), "desk": b["desk"], "species": b.get("species", "quant"),
             "model": b.get("model"), "author": b.get("author"), "thesis": b.get("thesis"), "gen": b.get("gen", 1),
@@ -104,7 +137,7 @@ def build(st, cfg, roster, now, view=None):
             "born": s["born"], "fills": s["fills"], "closed": s["closed"], "winrate": _r(s["winrate"], 3),
             "fees": _r(s["fees"], 2), "funding": _r(s["funding"], 2), "npos": s["npos"], "nrest": s["nrest"],
             "errs": s["errs"], "last_error": acct.get("last_error") if s["errs"] else None, "last_fill": s["last_fill"],
-            "notes": (acct.get("notes") or [])[:3], "curve": s["curve"], "positions": pos[:8], "recent": rec,
+            "notes": (acct.get("notes") or [])[:3], "curve": _curve(s["curve"]), "positions": pos[:8], "recent": rec,
             "badge": _badge(s, stt, cfg, passes), "bar_fails": fails[:5],
         }
         if e["species"] == "forecaster":
@@ -170,7 +203,7 @@ def build(st, cfg, roster, now, view=None):
             "first_tick": tstate.get("first_ts"), "last_tick": last_tick, "tick_no": tstate.get("n", 0),
             "ticks_24h": landed, "ticks_expected_24h": round(expected), "tick_minutes": cfg["tick"]["minutes"],
             "fast_ticks_24h": fast_24h, "fast_seconds": cfg["tick"].get("fast_seconds"), "fast_n": tstate.get("fast_n", 0),
-            "vacancies": vacancies(cfg, roster, status), "curve": downsample(curve, 220),
+            "vacancies": vacancies(cfg, roster, status), "curve": _curve(downsample(curve, 220)),
             "review_date": (factory.get("kill_rule") or {}).get("review_date"),
             "decision_date": (factory.get("kill_rule") or {}).get("decision_date"),
         },
@@ -190,7 +223,7 @@ def build(st, cfg, roster, now, view=None):
     }
     out = st.data / "site"
     out.mkdir(parents=True, exist_ok=True)
-    write_json(out / "data.json", data)
+    _write_text(out / "data.json", dump_lines(data))
     tpl = st.root / "site" / "template.html"
     if tpl.exists():
         shutil.copyfile(tpl, out / "index.html")
