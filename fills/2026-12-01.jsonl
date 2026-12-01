@@ -1687,3 +1687,8 @@
 {"ts":1796148505.6279817,"bot":"PO-022","inst":"P:7492178:N","side":"sell","qty":15.0,"px":0.98,"fee":0.00294,"maker":false,"tag":"recycle","kind":"binary","title":"Kim Jong Un visits China by December 31, 2026?"}
 {"ts":1796148745.7283232,"bot":"KA-006","inst":"K:KXDFBPOKALSPREAD-26DEC01HOKKOE-KOE2:N","side":"sell","qty":250.0,"px":0.66,"fee":3.93,"maker":false,"tag":"stop: longshot alive","kind":"binary","title":"Reg Time: FC K\u00f6ln wins by more than 1.5 goals?"}
 {"ts":1796148745.7283232,"bot":"DV-008","inst":"HL:TRUMP","side":"sell","qty":3252.13828,"px":0.9176,"fee":1.34287,"maker":false,"tag":"normalised","kind":"perp","title":"TRUMP perp (Hyperliquid)"}
+{"ts":1796149105.655699,"bot":"PO-013","inst":"P:7350592:N","side":"sell","qty":25.0,"px":0.76,"fee":0.0456,"maker":false,"tag":"edge gone","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
+{"ts":1796149105.655699,"bot":"PO-013","inst":"P:7350592:N","side":"sell","qty":28.0,"px":0.75,"fee":0.0525,"maker":false,"tag":"edge gone","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
+{"ts":1796149105.655699,"bot":"PO-013","inst":"P:7350592:N","side":"sell","qty":61.0,"px":0.73,"fee":0.12023,"maker":false,"tag":"edge gone","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
+{"ts":1796149105.655699,"bot":"PO-013","inst":"P:7350592:N","side":"sell","qty":759.0,"px":0.72,"fee":1.53014,"maker":false,"tag":"edge gone","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
+{"ts":1796149105.655699,"bot":"PO-013","inst":"P:7350592:N","side":"sell","qty":25.0,"px":0.71,"fee":0.05148,"maker":false,"tag":"edge gone","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
