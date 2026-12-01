@@ -1,22 +1,22 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796093855,
- "snapshot_ts": 1796092866,
+ "asof": 1796104700,
+ "snapshot_ts": 1796103773,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments usually use most of the 28-day mandate, often with an extension, and swearing-in requires notifying the president and then a Knesset confidence vote, so a swearing-in by Sunday Dec 6 needs a Knesset sitting on Dec 2-3 (or an unusual Sunday session). As of Nov 30 late, Eisenkot has signed deals only with Yisrael Beytenu and the Democrats (36 pledged seats); Bennett (12) says he will not sign until he sees a Yashar-UTJ conscription deal, which Kan reports needs sever",
+   "why": "Base rate: Israeli governments are usually sworn in near or after the end of the 28-day mandate, often after an extension, and the government still has to win a Knesset vote after the president is told a coalition exists. Eisenkot's mandate ends Sunday Dec 6, and his camp has talked of telling Herzog by Wednesday Dec 2 and holding the vote around Thursday Dec 3. As of Nov 30, though, he had no UTJ deal: the UTJ rabbis still need to review the draft-law text, and Degel officials call a deal 'a lo",
    "src": [
-    "https://www.timesofisrael.com/liveblog-november-30-2026/",
-    "https://www.ynetnews.com/article/bjoha11qjme",
-    "https://investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264",
-    "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday"
+    "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
+    "https://www.timesofisrael.com/liveblog_entry/utj-figure-said-to-tell-eisenkot-party-will-not-abstain-in-vote-on-coalition-government/",
+    "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday",
+    "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/"
    ],
-   "expires": 1796137055,
-   "p": 0.1,
-   "conf": 0.6
+   "expires": 1796147900,
+   "p": 0.09,
+   "conf": 0.55
   }
  ],
- "note": "Held NO on P:7350592 renewed at p=0.10. Sources disagree on the target date: ToI says Dec 2, JFeed Dec 3, Ynet Dec 7. A signed Bennett plus UTJ deal on Dec 1-2 followed by a Wednesday or Thursday confidence vote would flip it, so watch the Dec 1-2 news. I skipped the Dec 15 market at 0.65 and all Ir"
+ "note": "Watch for Eisenkot notifying Herzog on Dec 2-3 with a Bennett plus Ra'am minority government (about 56 for vs 53 against if the Joint List abstains). That path could make a Dec 3 vote real, so exit the NO if notification lands with Bennett signed. Skipped Kim-China: he visited Oct 24, but I could no"
 }

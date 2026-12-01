@@ -1,8 +1,8 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796093855,
- "snapshot_ts": 1796092866,
+ "asof": 1796104700,
+ "snapshot_ts": 1796103773,
  "forecasts": [],
- "note": "No edge clears the engine bar (0.04/max(conf,0.3)). P:3215013 (Jan 2027 +25bp at 0.54 ask) matches Kalshi KXFEDDECISION-27JAN (~54-55% hike 25), so the prior P:3215013 forecast is deliberately not repeated and the position should close. December Fed legs (~95% +25bp) are consistent with consensus an"
+ "note": "No edge found. Fed Dec legs match CME/Kalshi (~95-96% +25bp, Nov 30). Huang testimony ~95%: Dec 1 House session is closed-door and likely does not count, but the public Senate Banking hearing on Dec 3 is set, so watch for a postponement. Apple leads by about $1.25T (Nov 13 data), consistent with 93%"
 }
