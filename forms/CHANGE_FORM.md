@@ -34,9 +34,9 @@ Leave a field blank to accept the default shown.
 
 | Field | Your answer | Default |
 |---|---|---|
-| Manager name | | Foreman ___ (Fable) |
+| Manager name | | Foreman ___ (Opus 5.5) |
 | Shift cadence | | every hour (options: 1 h, 2 h, 4 h, 6 h, daily) |
-| Seats | | 30 (22 quant, 8 forecasters; half Opus 5.5, half Sonnet 5.5) |
+| Seats | | 18 (12 quant, 6 forecasters; agents on Sonnet 5.5) |
 | Shift length cap | | 25 min |
 
 ## 5. Rules for this desk

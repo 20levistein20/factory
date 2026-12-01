@@ -1,7 +1,7 @@
 # The Factory: Arena edition
 
 A paper-trading tournament. Sixty bots, three desks, $10,000 of paper money each. Code keeps the
-score and removes the losers. Fable managers fill the empty seats with new bots written or driven
+score and removes the losers. Opus 5.5 managers fill the empty seats with new bots written or driven
 by Opus 5.5 and Sonnet 5.5 agents. Nothing here can place a real order.
 
 Owner: Levi. Started 2026-11-30. Repo: `20levistein20/factory`.
@@ -9,11 +9,11 @@ Owner: Levi. Started 2026-11-30. Repo: `20levistein20/factory`.
 ## Structure
 
 ```
-HQ      Commissioner Shannon (Fable, daily)      reads every desk, keeps the kill-rule clock, reports
+HQ      Commissioner Shannon (Opus 5.5, daily)      reads every desk, keeps the kill-rule clock, reports
         The Referee (code, daily in the tick)    removes losers by rule
         The Clock (GitHub Actions, every 30 min) pulls live data, runs all 60 bots, records everything
 
-Desk                    Manager (Fable, every 2 h)   Seats
+Desk                    Manager (Opus 5.5, hourly)   Seats
 ka  Kalshi              Foreman Keynes               12 quant + 6 forecasters
 po  Polymarket          Foreman Bayes                14 quant + 4 forecasters
 dv  Crypto derivatives  Foreman Black                12 quant + 4 strategists

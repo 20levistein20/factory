@@ -469,6 +469,193 @@
    "closed": 0,
    "post_mortem": "Owner restructure 2026-12-01: forecaster beat dropped. Sports lines and crypto direction are the most heavily arbitraged prices on these venues and an hourly research agent has no information edge on them; forecaster seats are kept for beats where reading primary sources can beat the price (economic releases, policy, weather, scheduled events). Not removed on results.",
    "replaced_by": null
+  },
+  {
+   "id": "KA-013",
+   "name": "Macro and Fed (Opus)",
+   "desk": "kalshi",
+   "species": "forecaster",
+   "model": "opus-5.5",
+   "module": "engine.forecast_trader",
+   "thesis": "Economic releases and central-bank decisions on Kalshi: Fed funds target, CPI and PCE prints, payrolls, unemployment, GDP, and index or rate levels on a date. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
+   "gen": 1,
+   "parent": null,
+   "beat": {
+    "cats": [
+     "economics",
+     "finance"
+    ]
+   },
+   "reason": "restructure",
+   "detail": "removed by the owner's decision, not on results",
+   "ts": 1796157247.236588,
+   "final_equity": 9859.72,
+   "age_days": 0.97,
+   "sharpe": null,
+   "fills": 15,
+   "closed": 3,
+   "post_mortem": "Owner decision 2026-12-01: every agent that drives a bot now runs on Sonnet 5.5 and the managers on Opus 5.5. This Opus forecaster was reseated as a Sonnet forecaster with the same beat and method; not removed on results.",
+   "replaced_by": null
+  },
+  {
+   "id": "KA-015",
+   "name": "Politics and policy (Opus)",
+   "desk": "kalshi",
+   "species": "forecaster",
+   "model": "opus-5.5",
+   "module": "engine.forecast_trader",
+   "thesis": "US and world politics on Kalshi: elections, nominations and confirmations, legislation, executive actions, court rulings, approval ratings. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
+   "gen": 1,
+   "parent": null,
+   "beat": {
+    "cats": [
+     "politics",
+     "geopolitics"
+    ]
+   },
+   "reason": "restructure",
+   "detail": "removed by the owner's decision, not on results",
+   "ts": 1796157247.236588,
+   "final_equity": 9982.5,
+   "age_days": 0.97,
+   "sharpe": null,
+   "fills": 32,
+   "closed": 1,
+   "post_mortem": "Owner decision 2026-12-01: every agent that drives a bot now runs on Sonnet 5.5 and the managers on Opus 5.5. This Opus forecaster was reseated as a Sonnet forecaster with the same beat and method; not removed on results.",
+   "replaced_by": null
+  },
+  {
+   "id": "KA-019",
+   "name": "Weather and culture (Opus)",
+   "desk": "kalshi",
+   "species": "forecaster",
+   "model": "opus-5.5",
+   "module": "engine.forecast_trader",
+   "thesis": "Daily temperature and precipitation markets, award shows, box office, product and model releases, and mention markets on Kalshi, closing within ten days. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
+   "gen": 1,
+   "parent": null,
+   "beat": {
+    "cats": [
+     "weather",
+     "culture",
+     "tech",
+     "mentions",
+     "other"
+    ],
+    "max_days": 10
+   },
+   "reason": "restructure",
+   "detail": "removed by the owner's decision, not on results",
+   "ts": 1796157247.236588,
+   "final_equity": 9974.53,
+   "age_days": 0.97,
+   "sharpe": null,
+   "fills": 315,
+   "closed": 4,
+   "post_mortem": "Owner decision 2026-12-01: every agent that drives a bot now runs on Sonnet 5.5 and the managers on Opus 5.5. This Opus forecaster was reseated as a Sonnet forecaster with the same beat and method; not removed on results.",
+   "replaced_by": null
+  },
+  {
+   "id": "PO-013",
+   "name": "World events (Opus)",
+   "desk": "polymarket",
+   "species": "forecaster",
+   "model": "opus-5.5",
+   "module": "engine.forecast_trader",
+   "thesis": "Geopolitics and world events on Polymarket: conflicts and ceasefires, sanctions, leadership changes, treaties, summits. These markets carry no taker fee. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
+   "gen": 1,
+   "parent": null,
+   "beat": {
+    "cats": [
+     "geopolitics"
+    ]
+   },
+   "reason": "restructure",
+   "detail": "removed by the owner's decision, not on results",
+   "ts": 1796157247.236588,
+   "final_equity": 9910.44,
+   "age_days": 0.97,
+   "sharpe": null,
+   "fills": 30,
+   "closed": 0,
+   "post_mortem": "Owner decision 2026-12-01: every agent that drives a bot now runs on Sonnet 5.5 and the managers on Opus 5.5. This Opus forecaster was reseated as a Sonnet forecaster with the same beat and method; not removed on results.",
+   "replaced_by": null
+  },
+  {
+   "id": "PO-015",
+   "name": "Elections and policy (Opus)",
+   "desk": "polymarket",
+   "species": "forecaster",
+   "model": "opus-5.5",
+   "module": "engine.forecast_trader",
+   "thesis": "Elections, nominations, legislation, court rulings and economic policy decisions on Polymarket, in any country. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
+   "gen": 1,
+   "parent": null,
+   "beat": {
+    "cats": [
+     "politics",
+     "economics"
+    ]
+   },
+   "reason": "restructure",
+   "detail": "removed by the owner's decision, not on results",
+   "ts": 1796157247.236588,
+   "final_equity": 10017.69,
+   "age_days": 0.97,
+   "sharpe": null,
+   "fills": 29,
+   "closed": 1,
+   "post_mortem": "Owner decision 2026-12-01: every agent that drives a bot now runs on Sonnet 5.5 and the managers on Opus 5.5. This Opus forecaster was reseated as a Sonnet forecaster with the same beat and method; not removed on results.",
+   "replaced_by": null
+  },
+  {
+   "id": "DV-015",
+   "name": "Altcoin catalysts (Opus)",
+   "desk": "derivs",
+   "species": "forecaster",
+   "model": "opus-5.5",
+   "module": "engine.forecast_trader",
+   "thesis": "Long and short views on altcoin perps around specific, dated catalysts: token unlocks, upgrades, listings, governance votes, court and regulatory decisions. A live Opus 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
+   "gen": 1,
+   "parent": null,
+   "beat": {
+    "exclude_unds": [
+     "BTC",
+     "ETH"
+    ]
+   },
+   "reason": "restructure",
+   "detail": "removed by the owner's decision, not on results",
+   "ts": 1796157247.236588,
+   "final_equity": 10133.31,
+   "age_days": 0.97,
+   "sharpe": null,
+   "fills": 11,
+   "closed": 3,
+   "post_mortem": "Owner decision 2026-12-01: every agent that drives a bot now runs on Sonnet 5.5 and the managers on Opus 5.5. This Opus forecaster was reseated as a Sonnet forecaster with the same beat and method; not removed on results.",
+   "replaced_by": null
+  },
+  {
+   "id": "DV-017",
+   "name": "Event calendar (Opus)",
+   "desk": "derivs",
+   "species": "forecaster",
+   "model": "opus-5.5",
+   "module": "engine.forecast_trader",
+   "thesis": "Positions around scheduled market-wide events: FOMC, CPI, payrolls, large option expiries, ETF decisions, protocol hard forks. A live Opus 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
+   "gen": 1,
+   "parent": null,
+   "beat": {},
+   "reason": "restructure",
+   "detail": "removed by the owner's decision, not on results",
+   "ts": 1796157247.236588,
+   "final_equity": 10007.96,
+   "age_days": 0.97,
+   "sharpe": null,
+   "fills": 3,
+   "closed": 1,
+   "post_mortem": "Owner decision 2026-12-01: every agent that drives a bot now runs on Sonnet 5.5 and the managers on Opus 5.5. This Opus forecaster was reseated as a Sonnet forecaster with the same beat and method; not removed on results.",
+   "replaced_by": null
   }
  ]
 }

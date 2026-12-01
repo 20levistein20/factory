@@ -393,26 +393,6 @@
    "cadence": "fast"
   },
   {
-   "id": "KA-013",
-   "name": "Macro and Fed (Opus)",
-   "desk": "kalshi",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "cats": [
-     "economics",
-     "finance"
-    ]
-   },
-   "params": {},
-   "thesis": "Economic releases and central-bank decisions on Kalshi: Fed funds target, CPI and PCE prints, payrolls, unemployment, GDP, and index or rate levels on a date. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071182
-  },
-  {
    "id": "KA-014",
    "name": "Macro and Fed (Sonnet)",
    "desk": "kalshi",
@@ -433,26 +413,6 @@
    "seated": 1796071182
   },
   {
-   "id": "KA-015",
-   "name": "Politics and policy (Opus)",
-   "desk": "kalshi",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "cats": [
-     "politics",
-     "geopolitics"
-    ]
-   },
-   "params": {},
-   "thesis": "US and world politics on Kalshi: elections, nominations and confirmations, legislation, executive actions, court rulings, approval ratings. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
    "id": "KA-016",
    "name": "Politics and policy (Sonnet)",
    "desk": "kalshi",
@@ -469,30 +429,6 @@
    "params": {},
    "thesis": "US and world politics on Kalshi: elections, nominations and confirmations, legislation, executive actions, court rulings, approval ratings. A live Sonnet 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
    "author": "Sonnet 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "KA-019",
-   "name": "Weather and culture (Opus)",
-   "desk": "kalshi",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "cats": [
-     "weather",
-     "culture",
-     "tech",
-     "mentions",
-     "other"
-    ],
-    "max_days": 10
-   },
-   "params": {},
-   "thesis": "Daily temperature and precipitation markets, award shows, box office, product and model releases, and mention markets on Kalshi, closing within ten days. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 forecaster, briefed every shift",
    "gen": 1,
    "seated": 1796071183
   },
@@ -521,25 +457,6 @@
    "seated": 1796071183
   },
   {
-   "id": "PO-013",
-   "name": "World events (Opus)",
-   "desk": "polymarket",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "cats": [
-     "geopolitics"
-    ]
-   },
-   "params": {},
-   "thesis": "Geopolitics and world events on Polymarket: conflicts and ceasefires, sanctions, leadership changes, treaties, summits. These markets carry no taker fee. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
    "id": "PO-014",
    "name": "World events (Sonnet)",
    "desk": "polymarket",
@@ -555,26 +472,6 @@
    "params": {},
    "thesis": "Geopolitics and world events on Polymarket: conflicts and ceasefires, sanctions, leadership changes, treaties, summits. These markets carry no taker fee. A live Sonnet 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
    "author": "Sonnet 5.5 forecaster, briefed every shift",
-   "gen": 1,
-   "seated": 1796071183
-  },
-  {
-   "id": "PO-015",
-   "name": "Elections and policy (Opus)",
-   "desk": "polymarket",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ForecastTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "cats": [
-     "politics",
-     "economics"
-    ]
-   },
-   "params": {},
-   "thesis": "Elections, nominations, legislation, court rulings and economic policy decisions on Polymarket, in any country. A live Opus 5.5 agent researches the beat every few hours and files probabilities; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 forecaster, briefed every shift",
    "gen": 1,
    "seated": 1796071183
   },
@@ -599,26 +496,6 @@
    "seated": 1796071183
   },
   {
-   "id": "DV-015",
-   "name": "Altcoin catalysts (Opus)",
-   "desk": "derivs",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ViewTrader",
-   "model": "opus-5.5",
-   "beat": {
-    "exclude_unds": [
-     "BTC",
-     "ETH"
-    ]
-   },
-   "params": {},
-   "thesis": "Long and short views on altcoin perps around specific, dated catalysts: token unlocks, upgrades, listings, governance votes, court and regulatory decisions. A live Opus 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 strategist, briefed every shift",
-   "gen": 1,
-   "seated": 1796071184
-  },
-  {
    "id": "DV-016",
    "name": "Altcoin catalysts (Sonnet)",
    "desk": "derivs",
@@ -635,21 +512,6 @@
    "params": {},
    "thesis": "Long and short views on altcoin perps around specific, dated catalysts: token unlocks, upgrades, listings, governance votes, court and regulatory decisions. A live Sonnet 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
    "author": "Sonnet 5.5 strategist, briefed every shift",
-   "gen": 1,
-   "seated": 1796071184
-  },
-  {
-   "id": "DV-017",
-   "name": "Event calendar (Opus)",
-   "desk": "derivs",
-   "species": "forecaster",
-   "module": "engine.forecast_trader",
-   "cls": "ViewTrader",
-   "model": "opus-5.5",
-   "beat": {},
-   "params": {},
-   "thesis": "Positions around scheduled market-wide events: FOMC, CPI, payrolls, large option expiries, ETF decisions, protocol hard forks. A live Opus 5.5 agent researches the beat every few hours and files target weights with stops; a fixed engine trades them. Wrong if its account loses money against the market prices it disagreed with.",
-   "author": "Opus 5.5 strategist, briefed every shift",
    "gen": 1,
    "seated": 1796071184
   },
@@ -767,6 +629,144 @@
    "gen": 2,
    "parent": "KA-004",
    "seated": 1796089702
+  },
+  {
+   "id": "KA-023",
+   "name": "Macro and Fed (Sonnet 2)",
+   "desk": "kalshi",
+   "species": "forecaster",
+   "module": "engine.forecast_trader",
+   "cls": "ForecastTrader",
+   "model": "sonnet-5.5",
+   "beat": {
+    "cats": [
+     "economics",
+     "finance"
+    ]
+   },
+   "params": {},
+   "thesis": "sonnet-5.5 agent forecasting its beat every shift; positions sized by fractional Kelly. See arena/agents/KA-023.md.",
+   "author": "Sonnet 5.5 forecaster, briefed every shift",
+   "gen": 1,
+   "seated": 1796157247
+  },
+  {
+   "id": "KA-024",
+   "name": "Politics and policy (Sonnet 2)",
+   "desk": "kalshi",
+   "species": "forecaster",
+   "module": "engine.forecast_trader",
+   "cls": "ForecastTrader",
+   "model": "sonnet-5.5",
+   "beat": {
+    "cats": [
+     "politics",
+     "geopolitics"
+    ]
+   },
+   "params": {},
+   "thesis": "sonnet-5.5 agent forecasting its beat every shift; positions sized by fractional Kelly. See arena/agents/KA-024.md.",
+   "author": "Sonnet 5.5 forecaster, briefed every shift",
+   "gen": 1,
+   "seated": 1796157247
+  },
+  {
+   "id": "KA-025",
+   "name": "Weather and culture (Sonnet 2)",
+   "desk": "kalshi",
+   "species": "forecaster",
+   "module": "engine.forecast_trader",
+   "cls": "ForecastTrader",
+   "model": "sonnet-5.5",
+   "beat": {
+    "cats": [
+     "weather",
+     "culture",
+     "tech",
+     "mentions",
+     "other"
+    ],
+    "max_days": 10
+   },
+   "params": {},
+   "thesis": "sonnet-5.5 agent forecasting its beat every shift; positions sized by fractional Kelly. See arena/agents/KA-025.md.",
+   "author": "Sonnet 5.5 forecaster, briefed every shift",
+   "gen": 1,
+   "seated": 1796157247
+  },
+  {
+   "id": "PO-025",
+   "name": "World events (Sonnet 2)",
+   "desk": "polymarket",
+   "species": "forecaster",
+   "module": "engine.forecast_trader",
+   "cls": "ForecastTrader",
+   "model": "sonnet-5.5",
+   "beat": {
+    "cats": [
+     "geopolitics"
+    ]
+   },
+   "params": {},
+   "thesis": "sonnet-5.5 agent forecasting its beat every shift; positions sized by fractional Kelly. See arena/agents/PO-025.md.",
+   "author": "Sonnet 5.5 forecaster, briefed every shift",
+   "gen": 1,
+   "seated": 1796157247
+  },
+  {
+   "id": "PO-026",
+   "name": "Elections and policy (Sonnet 2)",
+   "desk": "polymarket",
+   "species": "forecaster",
+   "module": "engine.forecast_trader",
+   "cls": "ForecastTrader",
+   "model": "sonnet-5.5",
+   "beat": {
+    "cats": [
+     "politics",
+     "economics"
+    ]
+   },
+   "params": {},
+   "thesis": "sonnet-5.5 agent forecasting its beat every shift; positions sized by fractional Kelly. See arena/agents/PO-026.md.",
+   "author": "Sonnet 5.5 forecaster, briefed every shift",
+   "gen": 1,
+   "seated": 1796157248
+  },
+  {
+   "id": "DV-023",
+   "name": "Altcoin catalysts (Sonnet 2)",
+   "desk": "derivs",
+   "species": "forecaster",
+   "module": "engine.forecast_trader",
+   "cls": "ViewTrader",
+   "model": "sonnet-5.5",
+   "beat": {
+    "exclude_unds": [
+     "BTC",
+     "ETH"
+    ]
+   },
+   "params": {},
+   "thesis": "sonnet-5.5 agent forecasting its beat every shift; positions sized by fractional Kelly. See arena/agents/DV-023.md.",
+   "author": "Sonnet 5.5 strategist, briefed every shift",
+   "gen": 1,
+   "seated": 1796157248
+  },
+  {
+   "id": "DV-024",
+   "name": "Event calendar (Sonnet 2)",
+   "desk": "derivs",
+   "species": "forecaster",
+   "module": "engine.forecast_trader",
+   "cls": "ViewTrader",
+   "model": "sonnet-5.5",
+   "beat": {},
+   "params": {},
+   "thesis": "sonnet-5.5 agent forecasting its beat every shift; positions sized by fractional Kelly. See arena/agents/DV-024.md.",
+   "author": "Sonnet 5.5 strategist, briefed every shift",
+   "gen": 1,
+   "seated": 1796157248
   }
  ]
 }

@@ -29,6 +29,9 @@ if __name__ == "__main__":
     a = ap.parse_args()
     r = roster()
     st = store()
+    want = st.config()["llm"].get("new_seat_model")
+    if want and a.model != want:
+        sys.exit(f"new seats run on {want} (arena/config.json llm.new_seat_model, the owner's rule); got {a.model}")
     params = json.loads(a.params) if a.params else {}
     if a.forecaster:
         if a.desk not in ("kalshi", "polymarket", "derivs") or not a.name:

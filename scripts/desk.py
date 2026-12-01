@@ -55,8 +55,8 @@ if __name__ == "__main__":
                            # restructure (derivs 12 + 4), half of the desk on either model.
                            "target_mix": {"quant": cfg["desks"][d].get("quant_seats", cfg["desks"][d]["target_bots"] - 8),
                                           "forecaster": cfg["desks"][d].get("forecaster_seats", 8),
-                                          "opus-5.5": cfg["desks"][d]["target_bots"] // 2,
-                                          "sonnet-5.5": cfg["desks"][d]["target_bots"] - cfg["desks"][d]["target_bots"] // 2},
+                                          # every new seat is on llm.new_seat_model since 2026-12-01
+                                          "new_seat_model": cfg["llm"].get("new_seat_model")},
                            "awaiting_retirement": dead, "forecasters_stalest_first": fc,
                            "refresh_now": [x["id"] for x in fc[: cfg["llm"]["forecasters_per_shift"]]],
                            "table": table, "errors": [e for e in health.get("strategy_errors", []) if e["bot"][:2] == d[:2].upper()]}

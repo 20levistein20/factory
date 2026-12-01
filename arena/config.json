@@ -173,7 +173,9 @@
     "models": [
       "opus-5.5",
       "sonnet-5.5"
-    ]
+    ],
+    "new_seat_model": "sonnet-5.5",
+    "_models_doc": "models: every model a seated or retired bot may carry. new_seat_model: the only model new_bot.py seats (owner's rule, 2026-12-01)."
   },
   "loop": {
     "_doc": "Fast loop (public repo only): one long job ticks every tick.fast_seconds. Strategies written for the 30-minute clock keep it; fast bots and forecasters act on every fast tick; resting orders, settlement, marks and kill rules run on every fast tick for everyone.",

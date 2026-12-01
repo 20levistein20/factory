@@ -1,7 +1,7 @@
 # Builder brief (new quant bot for a vacant seat)
 
 The desk manager fills in the four bracketed fields and spawns the builder with the Agent tool,
-`model` set to `opus` or `sonnet` (whichever keeps the desk's two models level).
+`model` set to `sonnet` (every builder runs on Sonnet 5.5 since 2026-12-01).
 
 ---
 

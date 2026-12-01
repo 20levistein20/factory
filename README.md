@@ -1,7 +1,7 @@
 # The Arena
 
 Sixty bots paper-trade Kalshi, Polymarket and crypto derivatives with $10,000 each. Code scores
-them by Sharpe ratio and removes the losers. Fable managers replace them with new bots written or
+them by Sharpe ratio and removes the losers. Opus 5.5 managers replace them with new bots written or
 driven by Opus 5.5 and Sonnet 5.5 agents. No real orders, no credentials, no secrets.
 
 * How it works, the rules and the kill rule: [FACTORY.md](FACTORY.md)

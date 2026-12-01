@@ -1,8 +1,8 @@
 # Strategist brief (derivatives desk)
 
 The desk manager sends this brief, then the agent's own file from `arena/agents/`, then the sheet
-from `scripts/sheet.py`. Spawn the agent with the Agent tool and `model` set to the bot's model
-(`opus` for opus-5.5, `sonnet` for sonnet-5.5).
+from `scripts/sheet.py`. Spawn the agent with the Agent tool and `model` set to `sonnet`
+(every forecaster and strategist runs on Sonnet 5.5 since 2026-12-01).
 
 ---
 

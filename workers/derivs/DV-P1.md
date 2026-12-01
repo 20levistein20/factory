@@ -1,7 +1,7 @@
 # DV-P1 DV-P1
 
 - role: processor on the derivs desk
-- model: fable + scripts/admit.py
+- model: opus-5.5 + scripts/admit.py
 - job: Gives a ship or rework verdict on every new strategy and every engine change before it is merged.
 - output each run: one line in plants/derivs/verdicts.jsonl
 - acceptance check: no merge without a verdict; tests in a clean worktree
