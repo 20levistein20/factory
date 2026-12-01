@@ -1741,3 +1741,4 @@
 {"ts":1796152024.6063964,"bot":"PO-010","inst":"P:7217542:N","side":"settle","qty":104.0,"px":1.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Will Elon Musk post 360-379 tweets from November 24 to December 1, 202","pnl":1.2357}
 {"ts":1796152024.6063964,"bot":"PO-010","inst":"P:7426870:Y","side":"settle","qty":463.0,"px":1.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Hersonissos 5: Pavlos Tsitsipas vs Dimitris Sakellaridis [Y=Pavlos Tsi","pnl":13.2163}
 {"ts":1796152144.613171,"bot":"DV-008","inst":"HL:WLFI","side":"buy","qty":209526.470177,"px":0.014487,"fee":1.36593,"maker":false,"tag":"normalised","kind":"perp","title":"WLFI perp (Hyperliquid)"}
+{"ts":1796152384.6121702,"bot":"KA-006","inst":"K:KXISRPLTOTAL-26DEC01ITIRGG-3:N","side":"buy","qty":263.0,"px":0.95,"fee":0.88,"maker":false,"tag":"fade longshot","kind":"binary","title":"Will over 2.5 goals be scored? [Over 2.5 goals scored]"}
