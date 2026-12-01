@@ -1,29 +1,29 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796162203,
- "snapshot_ts": 1796160145,
+ "asof": 1796165788,
+ "snapshot_ts": 1796163790,
  "forecasts": [
   {
-   "id": "P:6935423",
-   "why": "Base rate: Israeli governments are sworn in at or near the end of the mandate or its extension (Eisenkot's deadline is Dec 6, extendable to Dec 20), and as of mid-November his bloc held only 48 of 120 seats with ultra-Orthodox parties refusing to join; the market at 0.72 looks too confident, but I keep my standing estimate unchanged rather than churn the position.",
-   "src": [
-    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
-   ],
-   "expires": 1796205403,
-   "p": 0.55,
-   "conf": 0.4
-  },
-  {
    "id": "P:7350592",
-   "why": "Base rate: governments are almost never sworn in before the mandate deadline; Eisenkot lacks a majority (48 seats of 120) and has until Dec 6 with a two-week extension available, so a swearing-in by Dec 6 is unlikely; unchanged from my prior forecast.",
+   "why": "Base rate: Israeli governments are almost never sworn in before the mandate deadline; Eisenkot's initial deadline is December 6 and his bloc holds 48 of 120 seats without a majority, so a swearing-in by the 6th is unlikely; unchanged from my prior forecast.",
    "src": [
     "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796205403,
+   "expires": 1796208988,
    "p": 0.15,
    "conf": 0.45
+  },
+  {
+   "id": "P:6935423",
+   "why": "Base rate: governments are sworn in at or near the end of the mandate or its extension; Eisenkot's deadline is December 6, extendable two weeks to December 20, and his bloc lacks a majority, so a swearing-in by the 15th is well short of the 0.75 market price; kept unchanged from my prior number, no new evidence found.",
+   "src": [
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
+   ],
+   "expires": 1796208988,
+   "p": 0.55,
+   "conf": 0.4
   }
  ],
- "note": "Only re-checked the two held Israeli-government markets (Al-Monitor Nov 11 article); no newer coalition news found, forecasts kept unchanged to avoid churn; skipped all other markets for lack of verified edge."
+ "note": "Held legs repeated unchanged to avoid forced exit; could not find news after mid-November on coalition progress; skipped all other markets (no verified edge)."
 }

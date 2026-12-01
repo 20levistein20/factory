@@ -1,31 +1,31 @@
 {
  "bot": "PO-025",
  "model": "sonnet-5.5",
- "asof": 1796162203,
- "snapshot_ts": 1796160145,
+ "asof": 1796165788,
+ "snapshot_ts": 1796163790,
  "forecasts": [
   {
-   "id": "P:7350592",
-   "why": "Base rate for a government sworn in within 5 days is very low; as of Dec 1 Eisenkot has only 48 of 61 seats (deal with Bennett signed today), UTJ/Ra'am talks are unresolved and no vote date is set, and Dec 6 is just the end of his 28-day mandate (extendable to Dec 20), so a swearing-in by Dec 6 is unlikely.",
+   "id": "P:6935423",
+   "why": "Base rate: Israeli governments are usually sworn in near the end of the mandate window; Eisenkot signed the Bennett deal on Dec 1 but still lacks 61 seats and needs outside Arab or Haredi backing, with a mandate deadline of Dec 4 or an extension to Dec 20, so a Dec 15 swearing-in is plausible but well short of the 0.75 the market implies.",
    "src": [
-    "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
-    "https://jpost.com/israel-election-2026/2026-12-01/live-updates-916679"
+    "https://www.pbs.org/newshour/world/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government",
+    "https://www.ynetnews.com/article/bjulyy2cme"
    ],
-   "expires": 1796205403,
-   "p": 0.07,
-   "conf": 0.6
+   "expires": 1796208988,
+   "p": 0.55,
+   "conf": 0.4
   },
   {
-   "id": "P:6935423",
-   "why": "Updated up from 0.28: Eisenkot signed the Bennett deal on Dec 1 and is moving toward a minority government with outside Arab or Haredi support, but he is still 13 seats short, Netanyahu and Lieberman rule out Arab parties, and the Haredi conscription dispute is open; the mandate can run to Dec 20, so swearing-in by Dec 15 is possible but far from certain, and I stay below the 0.70 market.",
+   "id": "P:7350592",
+   "why": "A swearing-in by Dec 6 requires winning a Knesset confidence vote around the Dec 4 mandate deadline without a 61-seat majority and with Liberman and possibly Bennett reported against a minority government, so I keep it low while allowing for a fast vote.",
    "src": [
-    "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
-    "https://www.siasat.com/israels-new-knesset-sworn-in-as-eisenkot-races-to-form-govt-3573882/"
+    "https://www.pbs.org/newshour/world/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government",
+    "https://www.ynetnews.com/article/bjulyy2cme"
    ],
-   "expires": 1796205403,
-   "p": 0.58,
-   "conf": 0.4
+   "expires": 1796208988,
+   "p": 0.1,
+   "conf": 0.5
   }
  ],
- "note": "Held Israel markets only; I could not check the other 22 for edge. Dec 15 Israel forecast is low-confidence and I moved a lot after the Bennett deal, so watch UTJ/Ra'am talks and any extension request."
+ "note": "Could not find a scheduled Knesset vote date or exact seat count; watch for a confidence vote around Dec 4 or an extension to Dec 20. Skipped other markets as no edge over price."
 }

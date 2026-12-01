@@ -1,8 +1,8 @@
 {
  "bot": "PO-016",
  "model": "sonnet-5.5",
- "asof": 1796162203,
- "snapshot_ts": 1796160145,
+ "asof": 1796165788,
+ "snapshot_ts": 1796163790,
  "forecasts": [],
- "note": "No edge found. Dec 25bp hike: one article (regardsofwallstreet, updated Nov 30) cites CME FedWatch ~98% on Nov 25 vs ask 0.936, so my edge is about 3 cents, under the 4 cent bar. I did not open CME directly or check the other markets (Musk tweet counts, Brantford by-election, shutdown, Jan Fed leg);"
+ "note": "No edge found: Dec FOMC legs match futures (about 98% for 25 bp, none for 50 bp) within the fee bar; shutdown risk looks nearer 10-15% than 20% but evidence is thin (no numbers, only a Nov 30 NerdWallet note that another stopgap is likeliest); did not research Musk tweet counts, Brantford by-electio"
 }
