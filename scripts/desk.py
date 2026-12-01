@@ -51,7 +51,11 @@ if __name__ == "__main__":
         mix = {"quant": sum(1 for b in live if b.get("species") == "quant"), "forecaster": sum(1 for b in live if b.get("species") == "forecaster"),
                "opus-5.5": sum(1 for b in live if b.get("model") == "opus-5.5"), "sonnet-5.5": sum(1 for b in live if b.get("model") == "sonnet-5.5")}
         res["desks"][d] = {"health": (health.get("desks") or {}).get(d), "vacancies": vacancies(cfg, r, status)[d], "mix": mix,
-                           "target_mix": {"quant": 12, "forecaster": 8, "opus-5.5": 10, "sonnet-5.5": 10},
+                           # Seats come from config (target_bots); FACTORY.md gives every desk 8 forecaster seats
+                           # and the rest to quant bots, half of each on either model.
+                           "target_mix": {"quant": cfg["desks"][d]["target_bots"] - 8, "forecaster": 8,
+                                          "opus-5.5": cfg["desks"][d]["target_bots"] // 2,
+                                          "sonnet-5.5": cfg["desks"][d]["target_bots"] - cfg["desks"][d]["target_bots"] // 2},
                            "awaiting_retirement": dead, "forecasters_stalest_first": fc,
                            "refresh_now": [x["id"] for x in fc[: cfg["llm"]["forecasters_per_shift"]]],
                            "table": table, "errors": [e for e in health.get("strategy_errors", []) if e["bot"][:2] == d[:2].upper()]}
