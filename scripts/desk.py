@@ -51,9 +51,10 @@ if __name__ == "__main__":
         mix = {"quant": sum(1 for b in live if b.get("species") == "quant"), "forecaster": sum(1 for b in live if b.get("species") == "forecaster"),
                "opus-5.5": sum(1 for b in live if b.get("model") == "opus-5.5"), "sonnet-5.5": sum(1 for b in live if b.get("model") == "sonnet-5.5")}
         res["desks"][d] = {"health": (health.get("desks") or {}).get(d), "vacancies": vacancies(cfg, r, status)[d], "mix": mix,
-                           # Seats come from config (target_bots); FACTORY.md gives every desk 8 forecaster seats
-                           # and the rest to quant bots, half of each on either model.
-                           "target_mix": {"quant": cfg["desks"][d]["target_bots"] - 8, "forecaster": 8,
+                           # Seats come from config: quant_seats and forecaster_seats per desk since the 2026-12-01
+                           # restructure (derivs 12 + 4), half of the desk on either model.
+                           "target_mix": {"quant": cfg["desks"][d].get("quant_seats", cfg["desks"][d]["target_bots"] - 8),
+                                          "forecaster": cfg["desks"][d].get("forecaster_seats", 8),
                                           "opus-5.5": cfg["desks"][d]["target_bots"] // 2,
                                           "sonnet-5.5": cfg["desks"][d]["target_bots"] - cfg["desks"][d]["target_bots"] // 2},
                            "awaiting_retirement": dead, "forecasters_stalest_first": fc,
