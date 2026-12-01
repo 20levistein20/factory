@@ -1,20 +1,20 @@
 {
- "ts": 1796089812,
- "iso": "2026-12-01T01:50:12Z",
+ "ts": 1796091000,
+ "iso": "2026-12-01T02:10:00Z",
  "calls": [
   {
    "name": "kalshi markets",
-   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?limit=3&mve_filter=exclude&min_close_ts=1796089812&max_close_ts=1796694612",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/markets?limit=3&mve_filter=exclude&min_close_ts=1796091000&max_close_ts=1796695800",
    "method": "GET",
    "ok": true,
    "shape": {
-    "cursor": "\"CgYIkK3d2AYSG0tYTkhMR0FNRS0yNkRFQzA1UEhJTUlOLU1JTg\"",
+    "cursor": "\"CgYIoMnd2AYSH0tYQUxFQUdVRUdBTUUtMjZERUMwNVdQSEFEVS1BRFU\"",
     "markets": [
      "{...}",
      "... 3 items"
     ]
    },
-   "ms": 67
+   "ms": 127
   },
   {
    "name": "kalshi markets (alt host)",
@@ -22,13 +22,13 @@
    "method": "GET",
    "ok": true,
    "shape": {
-    "cursor": "\"CgwI08-42AYQsKW4mQISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjdZT0ZaSVQ3WFkzRk1NWEEtVEdLU05CSEo3\"",
+    "cursor": "\"CgwI9ti42AYQkJabkwISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjVUUkxRRjZVUUpHN1AyUk8tQ003S01KUjNJ\"",
     "markets": [
      "{...}",
      "... 2 items"
     ]
    },
-   "ms": 171
+   "ms": 101
   },
   {
    "name": "kalshi series list",
@@ -41,7 +41,7 @@
      "... 306 items"
     ]
    },
-   "ms": 39
+   "ms": 103
   },
   {
    "name": "kalshi perps",
@@ -56,11 +56,11 @@
    },
    "sample": [
     {
-     "ask": "7.0800",
-     "ask_size_fp": "1440.67",
+     "ask": "7.0809",
+     "ask_size_fp": "1440.49",
      "asset_class": "Equities",
-     "bid": "7.0774",
-     "bid_size_fp": "1573.00",
+     "bid": "7.0777",
+     "bid_size_fp": "4000.00",
      "contract_size": "0.020000",
      "exchange_index": 1,
      "fractional_trading_enabled": true,
@@ -77,8 +77,8 @@
       "1000000": 4.9628
      },
      "liquidation_mark_price": {
-      "price": "7.0788",
-      "ts_ms": 1796089812000
+      "price": "7.0795",
+      "ts_ms": 1796090999441
      },
      "long_leverage_estimates": {
       "1000": 4.9628,
@@ -89,9 +89,9 @@
      "market_id": "01a1a27b-4e12-74e9-9f59-0a07638c098e",
      "market_version": 1,
      "minimum_quantity": "0.01",
-     "open_interest": "71636.29",
-     "open_interest_notional_value_dollars": "506962.860701",
-     "price": "7.0769",
+     "open_interest": "71631.95",
+     "open_interest_notional_value_dollars": "507018.105295",
+     "price": "7.0781",
      "reference_price": {
       "price": "7.0816",
       "ts_ms": 1796086799000
@@ -102,8 +102,8 @@
       "next_open_ts": null
      },
      "settlement_mark_price": {
-      "price": "7.0769",
-      "ts_ms": 1796089809115
+      "price": "7.0793",
+      "ts_ms": 1796090999115
      },
      "short_leverage_estimates": {
       "1000": 4.9628,
@@ -116,17 +116,17 @@
      "ticker": "KXAAPLPERP",
      "title": "AAPL",
      "underlying_multiplier": "1.000000",
-     "volume": "37013051.62",
-     "volume_24h": "1184424.14",
-     "volume_24h_notional_value_dollars": "8432818.190680",
-     "volume_notional_value_dollars": "260111664.664766"
+     "volume": "37013086.38",
+     "volume_24h": "1176466.82",
+     "volume_24h_notional_value_dollars": "8375544.093909",
+     "volume_notional_value_dollars": "260111910.801225"
     },
     {
-     "ask": "0.9480",
-     "ask_size_fp": "527.00",
+     "ask": "0.9531",
+     "ask_size_fp": "1048.00",
      "asset_class": "Crypto",
-     "bid": "0.9475",
-     "bid_size_fp": "2109.00",
+     "bid": "0.9525",
+     "bid_size_fp": "1572.00",
      "contract_size": "0.010000",
      "exchange_index": 0,
      "fractional_trading_enabled": false,
@@ -135,56 +135,56 @@
      "funding_invalid_premium_handling": "dampen",
      "funding_limit_unit": "percentage",
      "halt_sources": [],
-     "leverage_estimate": 3.4585,
+     "leverage_estimate": 3.4704,
      "leverage_estimates": {
-      "1000": 3.443,
-      "10000": 3.3855,
-      "100000": 3.1191,
-      "1000000": 2.2015
+      "1000": 3.4548,
+      "10000": 3.3968,
+      "100000": 3.1301,
+      "1000000": 2.2082
      },
      "liquidation_mark_price": {
-      "price": "0.9479",
-      "ts_ms": 1796089812000
+      "price": "0.9529",
+      "ts_ms": 1796091000107
      },
      "long_leverage_estimates": {
-      "1000": 3.6505,
-      "10000": 3.5858,
-      "100000": 3.2884,
-      "1000000": 2.2845
+      "1000": 3.663,
+      "10000": 3.5979,
+      "100000": 3.3,
+      "1000000": 2.2914
      },
      "market_id": "01a045f4-92f6-79d4-8348-ba28f8d76d3b",
      "market_version": 1,
      "minimum_quantity": "1.00",
      "open_interest": "146979.00",
-     "open_interest_notional_value_dollars": "139380.185700",
-     "price": "0.9483",
+     "open_interest_notional_value_dollars": "139879.914300",
+     "price": "0.9517",
      "reference_price": {
-      "price": "0.9479",
-      "ts_ms": 1796089812000
+      "price": "0.9531",
+      "ts_ms": 1796091000000
      },
      "schedule": null,
      "settlement_mark_price": {
-      "price": "0.9482",
-      "ts_ms": 1796089809115
+      "price": "0.9517",
+      "ts_ms": 1796090999115
      },
      "short_leverage_estimates": {
-      "1000": 3.443,
-      "10000": 3.3855,
-      "100000": 3.1191,
-      "1000000": 2.2015
+      "1000": 3.4548,
+      "10000": 3.3968,
+      "100000": 3.1301,
+      "1000000": 2.2082
      },
      "status": "active",
      "tick_size": "0.0001",
      "ticker": "KXAAVEPERP",
      "title": "0.01 AAVE",
      "underlying_multiplier": "1.000000",
-     "volume": "31921277.00",
-     "volume_24h": "563308.00",
-     "volume_24h_notional_value_dollars": "525060.856500",
-     "volume_notional_value_dollars": "43266834.406100"
+     "volume": "31921302.00",
+     "volume_24h": "562196.00",
+     "volume_24h_notional_value_dollars": "524047.092000",
+     "volume_notional_value_dollars": "43266858.147800"
     }
    ],
-   "ms": 111
+   "ms": 121
   },
   {
    "name": "polymarket gamma markets",
@@ -199,18 +199,18 @@
      "slug": "\"nba-den-det-2026-11-30\"",
      "resolutionSource": "\"https://www.nba.com/\"",
      "endDate": "\"2026-12-01T00:00:00Z\"",
-     "liquidity": "\"199905.6322\"",
+     "liquidity": "\"213585.4981\"",
      "startDate": "\"2026-11-16T05:14:28Z\"",
      "image": "\"https://polymarket-upload.s3.us-east-2.amazonaws.com/super+cool+basketball+in+red+and+blu...",
      "icon": "\"https://polymarket-upload.s3.us-east-2.amazonaws.com/super+cool+basketball+in+red+and+blu...",
      "description": "\"In the upcoming NBA game between Nuggets and Pistons, originally scheduled for Monday, No...",
      "outcomes": "\"[\\\"Nuggets\\\", \\\"Pistons\\\"]\"",
-     "outcomePrices": "\"[\\\"0.245\\\", \\\"0.755\\\"]\"",
-     "volume": "\"3248854.9135380005\"",
+     "outcomePrices": "\"[\\\"0.025\\\", \\\"0.975\\\"]\"",
+     "volume": "\"3433272.1261620005\"",
      "active": "true",
      "closed": "false",
      "createdAt": "\"2026-11-16T05:14:20.620607Z\"",
-     "updatedAt": "\"2026-12-01T01:48:58.700865Z\"",
+     "updatedAt": "\"2026-12-01T02:08:58.928602Z\"",
      "new": "false",
      "featured": "false",
      "submitted_by": "\"0xAC9930b2AE455a671b62dE86876A7e8587825294\"",
@@ -220,17 +220,17 @@
      "groupItemThreshold": "\"0\"",
      "questionID": "\"0x1852cd444ab20c65db708399450a7b507d5fff963bdc89584b7d8cda66b739a0\"",
      "enableOrderBook": "true",
-     "orderPriceMinTickSize": "0.01",
+     "orderPriceMinTickSize": "0.001",
      "orderMinSize": "5",
-     "volumeNum": "3248854.9135380005",
-     "liquidityNum": "199905.6322",
+     "volumeNum": "3433272.1261620005",
+     "liquidityNum": "213585.4981",
      "endDateIso": "\"2026-12-01\"",
      "startDateIso": "\"2026-11-16\"",
      "hasReviewedDates": "true",
-     "volume24hr": "3299440.407226",
-     "volume1wk": "3324680.123194",
-     "volume1mo": "3324680.123194",
-     "volume1yr": "3324680.123194",
+     "volume24hr": "3462955.575448",
+     "volume1wk": "3488413.221241",
+     "volume1mo": "3488413.221241",
+     "volume1yr": "3488413.221241",
      "gameStartTime": "\"2026-12-01 00:00:00+00\"",
      "secondsDelay": "0",
      "clobTokenIds": "\"[\\\"73081989607610450645517203876589080714543704289978335718390835352630827376820\\\", \\\"105...",
@@ -241,12 +241,12 @@
      "comboStatus": "\"enabled\"",
      "umaBond": "\"250\"",
      "umaReward": "\"0.8\"",
-     "volume24hrClob": "3299440.407226",
-     "volume1wkClob": "3324680.123194",
-     "volume1moClob": "3324680.123194",
-     "volume1yrClob": "3324680.123194",
-     "volumeClob": "3248854.9135380005",
-     "liquidityClob": "199905.6322",
+     "volume24hrClob": "3462955.575448",
+     "volume1wkClob": "3488413.221241",
+     "volume1moClob": "3488413.221241",
+     "volume1yrClob": "3488413.221241",
+     "volumeClob": "3433272.1261620005",
+     "liquidityClob": "213585.4981",
      "makerBaseFee": "1000",
      "takerBaseFee": "1000",
      "customLiveness": "900",
@@ -361,6 +361,25 @@
      }
     },
     {
+     "q": "Wizards vs. Hornets",
+     "tags": [
+      "Sports",
+      "NBA",
+      "Games",
+      "Basketball"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+     }
+    },
+    {
      "q": "Will there be no change in Fed interest rates after the Dece",
      "tags": [
       "Fed",
@@ -381,25 +400,6 @@
      }
     },
     {
-     "q": "Wizards vs. Hornets",
-     "tags": [
-      "Sports",
-      "NBA",
-      "Games",
-      "Basketball"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "sports_fees_v3",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.15
-     }
-    },
-    {
      "q": "Spread: Buccaneers (-3.5)",
      "tags": [
       "Sports",
@@ -415,26 +415,6 @@
       "rate": 0.05,
       "takerOnly": true,
       "rebateRate": 0.15
-     }
-    },
-    {
-     "q": "Will the Fed decrease interest rates by 50+ bps after the De",
-     "tags": [
-      "Fed",
-      "fomc",
-      "Trump",
-      "Economy",
-      "Fed Rates"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "economics_fees",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.01,
-      "takerOnly": true,
-      "rebateRate": 0.25
      }
     },
     {
@@ -473,6 +453,26 @@
       "rate": 0.05,
       "takerOnly": true,
       "rebateRate": 0.15
+     }
+    },
+    {
+     "q": "Will the Fed decrease interest rates by 50+ bps after the De",
+     "tags": [
+      "Fed",
+      "fomc",
+      "Trump",
+      "Economy",
+      "Fed Rates"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "economics_fees",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.01,
+      "takerOnly": true,
+      "rebateRate": 0.25
      }
     },
     {
@@ -515,13 +515,12 @@
      }
     },
     {
-     "q": "Will Sunderland finish first in UEL league phase?",
+     "q": "Celtics vs. Mavericks",
      "tags": [
-      "UEL",
-      "Soccer",
       "Sports",
-      "Europa League",
-      "Hide From New"
+      "NBA",
+      "Games",
+      "Basketball"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -535,12 +534,13 @@
      }
     },
     {
-     "q": "Celtics vs. Mavericks",
+     "q": "Will Sunderland finish first in UEL league phase?",
      "tags": [
+      "UEL",
+      "Soccer",
       "Sports",
-      "NBA",
-      "Games",
-      "Basketball"
+      "Europa League",
+      "Hide From New"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -593,10 +593,11 @@
      }
     },
     {
-     "q": "Spread: Buccaneers (-2.5)",
+     "q": "Nuggets vs. Pistons: O/U 219.5",
      "tags": [
       "Sports",
-      "NFL",
+      "Basketball",
+      "NBA",
       "Games"
      ],
      "makerBaseFee": 1000,
@@ -611,11 +612,29 @@
      }
     },
     {
-     "q": "Nuggets vs. Pistons: O/U 219.5",
+     "q": "Pelicans vs. Kings: O/U 230.5",
      "tags": [
       "Sports",
       "Basketball",
       "NBA",
+      "Games"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+     }
+    },
+    {
+     "q": "Spread: Buccaneers (-2.5)",
+     "tags": [
+      "Sports",
+      "NFL",
       "Games"
      ],
      "makerBaseFee": 1000,
@@ -692,6 +711,25 @@
      }
     },
     {
+     "q": "Pelicans vs. Kings",
+     "tags": [
+      "Sports",
+      "NBA",
+      "Games",
+      "Basketball"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+     }
+    },
+    {
      "q": "Will Rapha\u00ebl Glucksmann win the 2027 French presidential ele",
      "tags": [
       "Politics",
@@ -712,45 +750,7 @@
      }
     },
     {
-     "q": "Pelicans vs. Kings",
-     "tags": [
-      "Sports",
-      "NBA",
-      "Games",
-      "Basketball"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "sports_fees_v3",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.15
-     }
-    },
-    {
      "q": "Spread: Celtics (-2.5)",
-     "tags": [
-      "Sports",
-      "Basketball",
-      "NBA",
-      "Games"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "sports_fees_v3",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.15
-     }
-    },
-    {
-     "q": "Spurs vs. Bucks: O/U 229.5",
      "tags": [
       "Sports",
       "Basketball",
@@ -776,6 +776,25 @@
       "Games",
       "Sports",
       "PGL Major Singapore 2026"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+     }
+    },
+    {
+     "q": "Spurs vs. Bucks: O/U 229.5",
+     "tags": [
+      "Sports",
+      "Basketball",
+      "NBA",
+      "Games"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -848,25 +867,6 @@
      }
     },
     {
-     "q": "Spread: Spurs (-13.5)",
-     "tags": [
-      "Sports",
-      "Basketball",
-      "NBA",
-      "Games"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "sports_fees_v3",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.15
-     }
-    },
-    {
      "q": "Spread: Pistons (-4.5)",
      "tags": [
       "Sports",
@@ -886,31 +886,12 @@
      }
     },
     {
-     "q": "Pelicans vs. Kings: O/U 230.5",
+     "q": "Spread: Spurs (-13.5)",
      "tags": [
       "Sports",
       "Basketball",
       "NBA",
       "Games"
-     ],
-     "makerBaseFee": 1000,
-     "takerBaseFee": 1000,
-     "feesEnabled": true,
-     "feeType": "sports_fees_v3",
-     "feeSchedule": {
-      "exponent": 1,
-      "rate": 0.05,
-      "takerOnly": true,
-      "rebateRate": 0.15
-     }
-    },
-    {
-     "q": "Blackhawks vs. Jets",
-     "tags": [
-      "Sports",
-      "NHL",
-      "Games",
-      "Hockey"
      ],
      "makerBaseFee": 1000,
      "takerBaseFee": 1000,
@@ -934,6 +915,25 @@
      ],
      "feesEnabled": false,
      "feeType": null
+    },
+    {
+     "q": "Blackhawks vs. Jets",
+     "tags": [
+      "Sports",
+      "NHL",
+      "Games",
+      "Hockey"
+     ],
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+     }
     },
     {
      "q": "Will Bitcoin reach $62,500 in November?",
@@ -976,16 +976,24 @@
      }
     },
     {
-     "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+     "q": "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Si",
      "tags": [
-      "Israel Election",
-      "Politics",
-      "Elections",
-      "Middle East",
-      "Israel"
+      "Esports",
+      "counter strike 2",
+      "Games",
+      "Sports",
+      "PGL Major Singapore 2026"
      ],
-     "feesEnabled": false,
-     "feeType": null
+     "makerBaseFee": 1000,
+     "takerBaseFee": 1000,
+     "feesEnabled": true,
+     "feeType": "sports_fees_v3",
+     "feeSchedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+     }
     },
     {
      "q": "Will Chuck Schumer be the next Senate Majority Leader?",
@@ -1008,7 +1016,7 @@
      }
     }
    ],
-   "ms": 184
+   "ms": 172
   },
   {
    "name": "hyperliquid metaAndAssetCtxs",
@@ -1032,7 +1040,7 @@
     },
     "... 2 items"
    ],
-   "ms": 488
+   "ms": 479
   },
   {
    "name": "hyperliquid candles",
@@ -1054,7 +1062,7 @@
     },
     "... 4 items"
    ],
-   "ms": 238
+   "ms": 192
   },
   {
    "name": "deribit futures BTC",
@@ -1067,12 +1075,12 @@
      "{...}",
      "... 13 items"
     ],
-    "usIn": "1796089812107833",
-    "usOut": "1796089812108354",
-    "usDiff": "521",
+    "usIn": "1796091000016407",
+    "usOut": "1796091000016518",
+    "usDiff": "111",
     "testnet": "false"
    },
-   "ms": 153
+   "ms": 138
   },
   {
    "name": "deribit options BTC",
@@ -1085,12 +1093,12 @@
      "{...}",
      "... 916 items"
     ],
-    "usIn": "1796089814002000",
-    "usOut": "1796089814002811",
-    "usDiff": "811",
+    "usIn": "1796091000007552",
+    "usOut": "1796091000007691",
+    "usDiff": "139",
     "testnet": "false"
    },
-   "ms": 153
+   "ms": 155
   },
   {
    "name": "deribit delivery prices",
@@ -1106,12 +1114,12 @@
      ],
      "records_total": "2685"
     },
-    "usIn": "1796089814152981",
-    "usOut": "1796089814156956",
-    "usDiff": "3975",
+    "usIn": "1796091001822161",
+    "usOut": "1796091001827080",
+    "usDiff": "4919",
     "testnet": "false"
    },
-   "ms": 132
+   "ms": 149
   },
   {
    "name": "polymarket clob books",
@@ -1120,20 +1128,20 @@
     {
      "market": "\"0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda\"",
      "asset_id": "\"73081989607610450645517203876589080714543704289978335718390835352630827376820\"",
-     "timestamp": "\"1796089814316\"",
-     "hash": "\"1ee573ef488c871ed77b69944cc087f79de8c906\"",
+     "timestamp": "\"1796091001047\"",
+     "hash": "\"b4a73a15902a1b2296e5fa9af263593ea07f3d11\"",
      "bids": [
       "{...}",
-      "... 21 items"
+      "... 13 items"
      ],
      "asks": [
       "{...}",
-      "... 66 items"
+      "... 120 items"
      ],
      "min_order_size": "\"5\"",
-     "tick_size": "\"0.01\"",
+     "tick_size": "\"0.001\"",
      "neg_risk": "false",
-     "last_trade_price": "\"0.780\""
+     "last_trade_price": "\"0.018\""
     },
     "... 1 items"
    ]
