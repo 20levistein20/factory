@@ -1,31 +1,33 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796090263,
- "snapshot_ts": 1796089814,
+ "asof": 1796093855,
+ "snapshot_ts": 1796092866,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli coalitions usually use the full mandate and extension; as of Nov 30 Eisenkot had signed only with Democrats and Yisrael Beytenu, the Bennett deal was unsigned and the UTJ talks were stuck on draft-evader and yeshiva-exemption language, so a swearing-in by Dec 6 looks unlikely when an extension to Dec 20 is available and expected.",
+   "why": "Base rate: Israeli governments are almost always sworn in at or after the mandate deadline, and the mandate ends Dec 6 (a Sunday); as of Nov 29 Yashar had signed only with Yisrael Beytenu and the Democrats, with Bennett's B'Yachad and UTJ still unsigned and a 48-seat bloc short of a majority, and ynet reports the swearing-in target is Monday Dec 7, which falls after this market's Dec 6 cutoff, so the 20 cent price looks too high.",
    "src": [
-    "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/",
-    "https://timesofisrael.com/liveblog-november-30-2026"
+    "https://www.ynetnews.com/article/bjoha11qjme",
+    "https://www.timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/",
+    "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government"
    ],
-   "expires": 1796133463,
-   "p": 0.14,
-   "conf": 0.5
+   "expires": 1796137055,
+   "p": 0.08,
+   "conf": 0.6
   },
   {
    "id": "P:6935423",
-   "why": "Mandate ends Dec 6 with a likely 14-day extension to Dec 20, so a swearing-in by Dec 15 is plausible, but the Bennett and UTJ deals were still unsigned on Nov 30 and the coalition is only about 55 seats, so I put it slightly below the 0.60 ask and make no bet.",
+   "why": "Eisenkot is targeting a Dec 7 swearing-in with a possible 14-day extension to Dec 20, two partner deals are signed and officials spoke of a breakthrough within days, but B'Yachad and UTJ are unsigned, UTJ is split, the Democrats have suspended talks once, and Bennett is flirting with a Likud unity deal, so slippage past Dec 15 remains a real risk; I am a few cents below the 65 cent market.",
    "src": [
+    "https://www.ynetnews.com/article/bjoha11qjme",
     "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/",
-    "https://timesofisrael.com/liveblog-november-30-2026"
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796133463,
-   "p": 0.52,
-   "conf": 0.4
+   "expires": 1796137055,
+   "p": 0.57,
+   "conf": 0.5
   }
  ],
- "note": "Only the Israel government markets were researched; I did not verify Iran ceasefire or blockade news, so I skipped those. Watch whether the Bennett and UTJ deals get signed and whether Eisenkot requests the extension."
+ "note": "Latest sources I found are dated Nov 29; I could not verify Nov 30 or Dec 1 developments on the Bennett and UTJ deals. P:6935423 sits inside the engine's bar, so it only keeps the existing position from expiring."
 }

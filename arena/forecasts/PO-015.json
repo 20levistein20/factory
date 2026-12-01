@@ -1,8 +1,8 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796090263,
- "snapshot_ts": 1796089814,
+ "asof": 1796093855,
+ "snapshot_ts": 1796092866,
  "forecasts": [],
- "note": "Dropped P:3215013 (Jan 2027 +25bp): Kalshi prices it at 54%, the same as Polymarket. The September SEP median implied no hikes after December, and Warsh opposes pre-announcing moves, so I have no basis for the old 0.62. Watch the Dec 9 dot plot and press conference, which should swing this market ha"
+ "note": "No edge clears the engine bar (0.04/max(conf,0.3)). P:3215013 (Jan 2027 +25bp at 0.54 ask) matches Kalshi KXFEDDECISION-27JAN (~54-55% hike 25), so the prior P:3215013 forecast is deliberately not repeated and the position should close. December Fed legs (~95% +25bp) are consistent with consensus an"
 }

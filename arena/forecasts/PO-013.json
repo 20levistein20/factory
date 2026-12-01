@@ -1,22 +1,22 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796090263,
- "snapshot_ts": 1796089814,
+ "asof": 1796093855,
+ "snapshot_ts": 1796092866,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments usually take most of the 28-day mandate, often with an extension, and a swearing-in needs every partner signed first. Eisenkot's first 28 days end Dec 6 and can be extended to Dec 20. Specific evidence: on Nov 30, Reuters and AP reported that Eisenkot has only 36 committed seats. UTJ talks are stalled over the draft law and still need approval from its rabbis. Bennett's 12 seats will not sign until he sees the UTJ deal. Ra'am has no formal deal. The AP timeline is ",
+   "why": "Base rate: Israeli governments usually use most of the 28-day mandate, often with an extension, and swearing-in requires notifying the president and then a Knesset confidence vote, so a swearing-in by Sunday Dec 6 needs a Knesset sitting on Dec 2-3 (or an unusual Sunday session). As of Nov 30 late, Eisenkot has signed deals only with Yisrael Beytenu and the Democrats (36 pledged seats); Bennett (12) says he will not sign until he sees a Yashar-UTJ conscription deal, which Kan reports needs sever",
    "src": [
-    "https://www.spokesman.com/stories/2026/nov/30/eisenkot-seeks-to-clear-final-hurdle-in-israel-pow/",
-    "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
-    "https://lufkindailynews.com/news_reuters/top_news/explainer-is-israels-eisenkot-close-to-forming-a-government/article_0f302a2d-eaef-558a-b80a-8ed93773cb15.html",
+    "https://www.timesofisrael.com/liveblog-november-30-2026/",
+    "https://www.ynetnews.com/article/bjoha11qjme",
+    "https://investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264",
     "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday"
    ],
-   "expires": 1796133463,
-   "p": 0.09,
+   "expires": 1796137055,
+   "p": 0.1,
    "conf": 0.6
   }
  ],
- "note": "Only Dec 6 Israel-government NO has edge (7-8c vs 6.7c bar at conf 0.6); skipped Dec 15 (my ~0.55 vs 0.60 market, under bar) and Iran/ceasefire/blockade markets (no fresh Dec info found); watch for a UTJ rabbis' approval or a Knesset vote scheduled for Dec 3, which would flip P:7350592."
+ "note": "Held NO on P:7350592 renewed at p=0.10. Sources disagree on the target date: ToI says Dec 2, JFeed Dec 3, Ynet Dec 7. A signed Bennett plus UTJ deal on Dec 1-2 followed by a Wednesday or Thursday confidence vote would flip it, so watch the Dec 1-2 news. I skipped the Dec 15 market at 0.65 and all Ir"
 }
