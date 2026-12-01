@@ -1,22 +1,22 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796126451,
- "snapshot_ts": 1796125568,
+ "asof": 1796129936,
+ "snapshot_ts": 1796129219,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are almost never sworn in well before the 28-day mandate deadline, because the president must first be told a coalition exists and the Knesset then holds a confidence vote, often days later (Bennett's 2021 government was sworn in 11 days after it was announced). Here the mandate runs out Dec 6. As of Dec 1 no coalition has been formed: UTJ is holding out for guarantees on draft exemptions, Bennett has not signed, and Ra'am support is still needed to reach 61 (AP/ne",
+   "why": "Base rate: Israeli governments are usually sworn in about a week or more after the designate notifies the president (2021: notice June 2, sworn in June 13; 2022: notice Dec 21, sworn in Dec 29), and the Dec 6 date is Eisenkot's deadline to notify, not the deadline for the swearing-in. Specific evidence: on Dec 1 Yashar signed with Bennett/Lapid's B'Yachad, so his bloc has 48 signed seats. That is still short of a majority, and there is no UTJ deal. A minority government would need Ra'am to vote ",
    "src": [
-    "https://www.newstribune.com/news/2026/dec/01/eisenkot-seeks-to-clear-final-hurdle-in-israel/",
-    "https://www.ynetnews.com/article/bjoha11qjme",
-    "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now",
-    "https://www.dailysabah.com/world/mid-east/israels-eisenkot-set-to-announce-new-government-next-week"
+    "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
+    "https://jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
+    "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/",
+    "https://www.businessday.co.za/world/middle-east/2026-11-30-explainer-will-key-parties-join-eisenkots-coalition/"
    ],
-   "expires": 1796169651,
-   "p": 0.1,
-   "conf": 0.6
+   "expires": 1796173136,
+   "p": 0.27,
+   "conf": 0.45
   }
  ],
- "note": "Holding NO on the Dec 6 Israeli-government leg. Watch for Eisenkot notifying Herzog before Thursday and any Knesset session called for Sunday Dec 6. Kim Jong Un crossed into China around midnight Nov 30 and was in Beijing on Dec 1, before the Kim-China markets first appeared. I skipped those markets"
+ "note": "Held No on the Israel Dec 6 government market: watch for an announced Knesset vote date this week (a vote set for Dec 2-6 means drop the position). I skipped the Kim-China markets: Kim left Pyongyang by train on Nov 30 and was in Beijing on Dec 1, so how they resolve depends on whether he entered Ch"
 }

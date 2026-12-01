@@ -1,21 +1,21 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796126451,
- "snapshot_ts": 1796125568,
+ "asof": 1796129936,
+ "snapshot_ts": 1796129219,
  "forecasts": [
   {
    "id": "P:1323320",
-   "why": "Base rate: the US federal government very rarely takes equity in a company within a month of the idea first being reported; the Intel case (Aug 2025) moved fast but turned existing CHIPS grants into shares, and Nvidia has no such grants to convert. Specific evidence: Semafor and Bloomberg (Dec 1) report that Trump has floated a stake and that aides take it seriously, but he has not raised it with Nvidia, talks have not started, and no size, price or mechanism has been reported. Buying even 1% of",
+   "why": "Base rate: a US federal equity stake in a company completed or announced within about a month of first being floated is rare; the Intel precedent (about 10%, Aug 2025) moved fast but was built on converting existing CHIPS grants, and Nvidia has no such grants to convert. Specific evidence: on Dec 1 Semafor reported that senior White House officials say Trump's comments should be taken seriously. Trump told the NY Post 'it's probably not too late', but he has not raised it with Nvidia and also vo",
    "src": [
-    "https://stocktwits.com/news-articles/markets/equity/trump-serious-about-us-stake-in-nvidia-ahead-of-jensen-huang-s-capitol-hill-appearance/cNP6JviR9oi",
-    "https://marketspeaker.com/nvidia-stock-trump-us-government-stake/",
-    "https://tldrdailynews.com/news/business/business/trump-weighs-us-government-stake-in-nvidia-as-huang-prepares-for-congressional-testimony-ostrjtqfn"
+    "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/",
+    "https://www.tradingview.com/news/seekingalpha:96cecf508094b:0-trump-serious-about-nvidia-stake-semafor/",
+    "https://www.ibtimes.com/trump-considers-government-stake-nvidia-report-3810339"
    ],
-   "expires": 1796169651,
-   "p": 0.17,
-   "conf": 0.4
+   "expires": 1796173136,
+   "p": 0.22,
+   "conf": 0.35
   }
  ],
- "note": "NVIDIA stake: watch for any Trump or Lutnick announcement after Huang's hearings. The Jensen Huang testimony market at 96% looks fair: the Dec 1 House session is a closed-door transcribed interview, which does not count as public testimony, but a public Senate Banking hearing is set for Thursday (CB"
+ "note": "Holding the NVDA-stake No position; I raised p to 0.22 after the Dec 1 Semafor report, so the engine should hold it but not add. Watch Huang's Senate Banking testimony this week and any Trump/Lutnick deal announcement. I skipped the Musk tweet counts (could not get a live count), the Dec 11 shutdown"
 }
