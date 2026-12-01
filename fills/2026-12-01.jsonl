@@ -851,3 +851,5 @@
 {"ts":1796117440.5273886,"bot":"PO-004","inst":"P:7473124:Y","side":"settle","qty":5.0,"px":1.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"W15 Gurugram: Laxmisiri Dandu vs Amodini Naik [Y=Laxmisiri Dandu, N=Am","pnl":0.1666}
 {"ts":1796117440.5273886,"bot":"PO-014","inst":"P:7492178:Y","side":"buy","qty":20.0,"px":0.375,"fee":0.04688,"maker":false,"tag":"forecast","kind":"binary","title":"Kim Jong Un visits China by December 31, 2026?"}
 {"ts":1796117560.524918,"bot":"PO-014","inst":"P:7492178:Y","side":"buy","qty":20.0,"px":0.373,"fee":0.04677,"maker":false,"tag":"forecast","kind":"binary","title":"Kim Jong Un visits China by December 31, 2026?"}
+{"ts":1796117680.501191,"bot":"KA-006","inst":"K:KXCOCACOLAPOS-26DEC03-T102.5:N","side":"buy","qty":14.0,"px":0.95,"fee":0.05,"maker":false,"tag":"fade longshot","kind":"binary","title":"Will Coca-Cola Point of Sale Growth for November 2026 be above 102.5 ?"}
+{"ts":1796117680.501191,"bot":"PO-014","inst":"P:7492178:Y","side":"buy","qty":20.0,"px":0.373,"fee":0.04677,"maker":false,"tag":"forecast","kind":"binary","title":"Kim Jong Un visits China by December 31, 2026?"}
