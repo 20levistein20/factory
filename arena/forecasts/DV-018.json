@@ -1,8 +1,8 @@
 {
  "bot": "DV-018",
  "model": "sonnet-5.5",
- "asof": 1796110647,
- "snapshot_ts": 1796109209,
+ "asof": 1796114194,
+ "snapshot_ts": 1796112838,
  "views": [],
- "note": "Flat: funding is at the +0.030%/day baseline on nearly every perp (no one-sided positioning), BTC/ETH implied vol is flat across expiries (about 50-60%, no event premium), and search returned no confirmed dated catalyst for this week. With a 0.045% taker fee per fill there is no edge in trading befo"
+ "note": "Flat: no clearly one-sided positioning into a dated event (BTC/ETH funding is a uniform +0.03%/day and ATM vol is flat across expiries), and round-trip costs of about 0.09% or more exceed any edge I can document. I did no web research this refresh."
 }

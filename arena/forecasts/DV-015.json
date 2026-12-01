@@ -1,17 +1,17 @@
 {
  "bot": "DV-015",
  "model": "opus-5.5",
- "asof": 1796110647,
- "snapshot_ts": 1796109209,
+ "asof": 1796114193,
+ "snapshot_ts": 1796112838,
  "views": [
   {
    "id": "HL:HYPE",
    "why": "Dec 6 core-contributor cliff modeled at ~9.92M HYPE (~$620M), but Labs unstaked only 60k HYPE on Nov 28 for the Dec 6 distribution (TokenPost); 7-day unstake queue means nothing unstaked after ~Nov 29 reaches market before Dec 6. Prior large tranches (Oct 2026 $330M) went OTC, not on-book. Franklin EZPZ adds HYPE ~Dec 1. Paired vs BTC short. Wrong if large Labs unstakes/exchange transfers show before Dec 6. Drop after Dec 6.",
    "src": [
-    "https://coinalertnews.com/news/2026/10/08/hyperliquid-hype-otc-distribution",
-    "https://www.btc-echo.de/schlagzeilen/hype-kurs-trotzt-unlock-angst-team-restaked-millionenbetraege-220589/"
+    "https://cryptobriefing.com/hyperliquid-labs-hype-otc-distribution/",
+    "https://pro.edgex.exchange/en-US/news/article/hyperlabs-hype-staking-withdrawal"
    ],
-   "expires": 1796153847,
+   "expires": 1796157393,
    "w": 0.3,
    "stop": 0.1
   },
@@ -19,12 +19,12 @@
    "id": "HL:BTC",
    "why": "Hedge leg for the HYPE Dec 6 unlock view: removes crypto beta into Dec 4 payrolls and Dec 9 FOMC (25bp hike ~95% priced), so the pair bets only on the modeled-vs-actual unlock gap. Short collects +0.03%/day funding, offsetting HYPE leg funding. Close with the HYPE leg after Dec 6.",
    "src": [
-    "https://coinstats.app/news/3fadcd8b946192f3644699fc551517abb08f21f09d55667562215dc1363489ef_Crypto-Events-December-2026-Every-Date-Worth-Watching/"
+    "https://cryptobriefing.com/hyperliquid-labs-hype-otc-distribution/"
    ],
-   "expires": 1796153847,
+   "expires": 1796157393,
    "w": -0.3,
    "stop": 0.08
   }
  ],
- "note": "Held HYPE/BTC pair unchanged (filed 1h ago; no new Labs unstake news found). Other Dec 1-3 unlocks (P, STO, WET, BIGTIME) are not on the sheet; no new views."
+ "note": "Held HYPE/BTC Dec 6 unlock pair unchanged (filed ~1h ago, no new unstake news found); no new dated catalysts worth the fees this refresh."
 }

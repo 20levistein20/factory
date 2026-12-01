@@ -1,19 +1,19 @@
 {
  "bot": "DV-017",
  "model": "opus-5.5",
- "asof": 1796110689,
- "snapshot_ts": 1796109209,
+ "asof": 1796114193,
+ "snapshot_ts": 1796112838,
  "views": [
   {
    "id": "DRB:BTC-PERPETUAL",
-   "why": "Held: small long into Fri Dec 4 payrolls, Dec 9 FOMC+SEP, Dec 10 CPI. Positioning bearish: BTC ETFs lost >$1B/wk twice in Nov and went negative YTD (The Block 11/14); market expects another Fed hike. Deribit funding 0, ATM vol ~48-56%, so a soft print or 'pause after Dec' signal is cheap upside. Wrong if BTC loses ~$57.6k (5% stop), payrolls run hot, or SEP signals several more hikes. Exit after CPI Dec 10.",
+   "why": "Held: small long into Fri Dec 4 payrolls, Dec 9 FOMC+SEP, Dec 10 CPI. Positioning bearish: BTC ETFs saw heavy Nov outflows, now negative YTD; market prices another Fed hike. Deribit funding 0 (HL pays 0.03%/d, so use DRB), ATM vol ~47-52%, so a soft print or 'pause after Dec' signal is cheap upside. Wrong if BTC loses ~$57.5k (5% stop), payrolls run hot, or SEP signals several more hikes. Exit after CPI Dec 10.",
    "src": [
-    "https://theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-continue-bleeding-440337"
+    "https://beincrypto.com/fed-hike-odds-bitcoin-etf-outflows/"
    ],
-   "expires": 1796153889,
+   "expires": 1796157393,
    "w": 0.15,
    "stop": 0.05
   }
  ],
- "note": "Kept the BTC long at 0.15 on Deribit (0 funding vs HL +0.03%/day), now citing an opened page (The Block, 11/14 ETF outflows); could not confirm the earlier $5.78B Nov total, so I dropped that number."
+ "note": "Unchanged from 07:38 filing: kept the small DRB BTC long into payrolls/FOMC/CPI; no new event edge found, so no new views."
 }
