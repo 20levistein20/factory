@@ -10,8 +10,29 @@ import time
 
 from _common import latest_snapshot, roster, store
 
+from engine.forecast_trader import ForecastTrader
 from engine.store import read_json
 from engine.util import iso
+
+P_MIN, P_MAX = 0.02, 0.98          # the limits scripts/submit_forecast.py puts on a forecast's p
+ASK_MIN, ASK_MAX = 0.01, 0.99      # engine/forecast_trader.py skips a side whose ask is at or outside these
+
+
+def sides_open(m):
+    """How many sides of a binary market (0, 1 or 2) the forecast engine could open on some allowed forecast.
+
+    The engine buys a side when its probability beats the ask plus the fee by min_edge / conf. The most a
+    forecast can claim for a side is P_MAX (p = 0.98 for YES, p = 0.02 for NO), so at conf 1 a side is open
+    only while its ask is at most P_MAX - min_edge (0.94 today), and above the engine's ASK_MIN. The fee is
+    left out, which makes this slightly generous (under 0.3 cents at these prices). A market at 0.951/0.952
+    has one side open (NO), one at 0.024/0.025 has one (YES), one at 0.001/0.002 has none: no forecast can
+    trade it. Ranking by volume alone filled the sheet with such rows (17 of 24 on one beat, 2026-12-01).
+    """
+    top = P_MAX - ForecastTrader.PARAMS["min_edge"]
+    ya, yb, na = m.get("ya"), m.get("yb"), m.get("na")
+    if na is None and yb is not None:
+        na = 1.0 - yb
+    return sum(1 for ask in (ya, na) if ask is not None and ASK_MIN < ask < ASK_MAX and ask <= top + 1e-9)
 
 
 def match(m, beat):
@@ -79,8 +100,14 @@ def build(bot, st, n, now):
     if max_days:
         ms = [m for m in ms if m.get("close") and (m["close"] - snap["ts"]) <= max_days * 86400]
     held = {t[:-2] for t in acct["pos"]}
-    ms.sort(key=lambda m: (m["id"] not in held and m["id"] not in prev, -(m.get("vol24") or 0)))
-    lines.append(f"{len(ms)} markets match the beat; showing {min(n, len(ms))} (held and previously forecast first, then by 24h volume).")
+    # held and previously forecast first; then markets a forecast can still trade, both sides before one side
+    # before none; then 24h volume. Nothing is dropped: the dead rows only move down.
+    ms.sort(key=lambda m: (m["id"] not in held and m["id"] not in prev, -sides_open(m), -(m.get("vol24") or 0)))
+    live = [sides_open(m) for m in ms]
+    lines.append(f"{len(ms)} markets match the beat; showing {min(n, len(ms))} (held and previously forecast first, then markets "
+                 f"where a forecast can open both sides, one side, neither; within each, by 24h volume).")
+    lines.append(f"Of the {len(ms)}: {live.count(2)} can be opened on both sides by an allowed forecast, {live.count(1)} on one side only "
+                 f"(the other side's ask is past {P_MAX - ForecastTrader.PARAMS['min_edge']:.2f}), {live.count(0)} on neither.")
     for m in ms[:n]:
         days = (m["close"] - snap["ts"]) / 86400 if m.get("close") else None
         pos = ", ".join(f"{k[-1]} x{v['q']:.0f} @ {v['avg']:.2f}" for k, v in acct["pos"].items() if k[:-2] == m["id"])
