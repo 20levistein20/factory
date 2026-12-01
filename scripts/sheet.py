@@ -56,6 +56,15 @@ def build(bot, st, n, now):
         if hedges:
             lines += ["", "Hedge legs (off your beat: list one only as the other side of a pair with a perp above):"]
             lines += head + [row(i) for i in hedges]
+        # Every refresh is a new agent. It saw the weight of a held view but not why it was opened, and a
+        # view that is not repeated is closed: 7 round trips in one shift were closed that way, each tagged
+        # "view expired" (LESSONS.md, 2026-12-01). With the reason printed, a close is a decision.
+        fc = st.forecast(bot["id"]) or {}
+        mine = [v for v in fc.get("views", []) if v.get("w")]
+        if mine:
+            lines += ["", f"Views you filed at {iso(fc['asof']) if fc.get('asof') else 'the last refresh'}, with the reason for each "
+                          "(repeat a view to keep it; leave one out only if its reason no longer holds, and say which in your note):"]
+            lines += [f"- {v['id']} w={v['w']:+g} stop={v.get('stop')}: {v.get('why') or '(no reason recorded)'}" for v in mine]
         ix = d.get("index") or {}
         lines += ["", "Index: " + ", ".join(f"{k} {v:,.6g}" for k, v in list(ix.items())[:8])]
         opts = [o for o in d.get("insts", []) if o["kind"] == "option" and o.get("iv")]

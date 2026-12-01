@@ -181,3 +181,23 @@ def test_sheet_gives_a_beat_that_excludes_the_majors_its_hedge_legs(tmp_path):
     assert "HL:BTC |" in hedge and "HL:ETH |" in hedge           # but the pair legs its method asks for are on the sheet
     plain, _ = sheet.build(dict(bot, beat={}), st, 24, NOW)
     assert "Hedge legs" not in plain and "HL:BTC |" in plain     # a beat with no exclusion is unchanged
+
+
+def test_sheet_prints_the_reason_of_each_held_view(tmp_path):
+    import sheet
+    bot = {"id": "DV-F2", "name": "events", "desk": "derivs", "species": "forecaster", "module": "engine.forecast_trader",
+           "cls": "ForecastTrader", "model": "sonnet-5.5", "beat": {}}
+    why = "Long into the 4 Dec payrolls: funding is negative and the skew is bid for puts; wrong if the print is hot."
+    fc = {"bot": "DV-F2", "asof": NOW - 3600, "views": [
+        {"id": "HL:BTC", "w": 0.2, "stop": 0.05, "why": why, "src": ["https://example.org/a"], "expires": NOW + 40000},
+        {"id": "HL:ETH", "w": 0, "stop": 0.05, "why": "a zero weight is not a held view", "src": [], "expires": NOW + 40000}]}
+    root = make_root(tmp_path, [bot], forecasts={"DV-F2": fc})
+    data = tmp_path / "data"
+    run_tick(root, data, now=NOW, http=fake_http(), build_site=False)
+    text, err = sheet.build(bot, Store(root, data), 24, NOW)
+    assert err is None
+    assert "- HL:BTC w=+0.2 stop=0.05: " + why in text           # a new agent reads why the view was opened
+    assert "a zero weight is not a held view" not in text
+    bare = make_root(tmp_path / "bare", [bot])                   # a seat with no forecast yet gets no such section
+    plain, _ = sheet.build(bot, Store(bare, data), 24, NOW)
+    assert "with the reason for each" not in plain
