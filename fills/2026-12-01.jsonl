@@ -1420,3 +1420,6 @@
 {"ts":1796136485.332761,"bot":"PO-023","inst":"P:7468892:Y","side":"sell","qty":72.0,"px":0.35,"fee":0.0,"maker":true,"tag":"exit at curve","kind":"binary","title":"Will Bitcoin reach $64,000 November 30-December 6?"}
 {"ts":1796136485.332761,"bot":"PO-023","inst":"P:7468892:Y","side":"sell","qty":72.0,"px":0.38,"fee":0.16963,"maker":false,"tag":"exit at curve","kind":"binary","title":"Will Bitcoin reach $64,000 November 30-December 6?"}
 {"ts":1796136485.332761,"bot":"PO-023","inst":"P:7468892:Y","side":"sell","qty":391.0,"px":0.37,"fee":0.91142,"maker":false,"tag":"exit at curve","kind":"binary","title":"Will Bitcoin reach $64,000 November 30-December 6?"}
+{"ts":1796136605.347802,"bot":"KA-003","inst":"K:KXSVKCUPGAME-26DEC01POHSLO-POH:N","side":"buy","qty":324.0,"px":0.91,"fee":1.86,"maker":false,"tag":"carry","kind":"binary","title":"FK Pohronie wins"}
+{"ts":1796136605.347802,"bot":"KA-003","inst":"K:KXU3-26NOV-T4.2:N","side":"buy","qty":54.0,"px":0.94,"fee":0.22,"maker":false,"tag":"carry","kind":"binary","title":"Will the unemployment rate (U-3) be above 4.2% in November?"}
+{"ts":1796136605.347802,"bot":"PO-023","inst":"P:7494383:Y","side":"buy","qty":20.0,"px":0.14,"fee":0.02408,"maker":false,"tag":"off-curve take","kind":"binary","title":"Will Bitcoin dip to $59,000 on December 1?"}
