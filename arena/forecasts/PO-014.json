@@ -1,42 +1,40 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796115597,
- "snapshot_ts": 1796114665,
+ "asof": 1796119116,
+ "snapshot_ts": 1796118293,
  "forecasts": [
   {
    "id": "P:7492178",
-   "why": "My earlier 0.12 is stale: Kim is on a first state visit to China, his train crossed at Dandong around 1am local on 30 Nov and reached Beijing about 2pm on 1 Dec (RTE, JoongAng Daily). The market looks under 24 hours old, so the crossing probably predates creation; the rule counts a visit between creation and the date, and the sheet cuts the rule text, so whether an ongoing visit that began before creation counts is unclear, and I put it near a coin flip, close to the price, so no trade.",
+   "why": "Al Jazeera (Dec 1) says Kim left Pyongyang by train on the evening of Nov 30 for a first state visit and is expected to spend two days in Beijing, but it does not say when he crossed the border. The desk's data shows the market opened Dec 1 at about 0.98 and has since fallen to about 0.37, which fits traders arguing that he entered China before market creation. The rule text I can see says 'visits between market creation and the date', and the part defining entry and creation timing is cut off. ",
    "src": [
-    "https://www.rte.ie/news/world/2026/1201/1601240-north-korea-china/",
-    "https://www.koreajoongangdaily.com/korea/kim-jonguns-train-reaches-beijing-for-his-first-state-visit-to-china/13000382"
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://bdnews24.com/world/1cyl16ay3b"
    ],
-   "expires": 1796158797,
-   "p": 0.55,
+   "expires": 1796162316,
+   "p": 0.5,
    "conf": 0.35
   },
   {
-   "id": "P:6935423",
-   "why": "Base rate: Israeli coalitions are usually sworn in at the end of the mandate or its extension; Eisenkot has only 36 of 61 seats committed (JTA, 29 Nov), his deadline is Dec 6, Herzog can extend it to Dec 20, and the swearing-in follows the deal, so a Dec 15 swearing-in needs a fast deal that closes before Dec 15; the market at 0.47 looks too high but I cannot see the private talks, so I stay moderate.",
+   "id": "P:7350592",
+   "why": "Base rate: Israeli governments are almost always sworn in near the end of the mandate or its extension. Eisenkot's 28-day deadline is Dec 6, extendable by 14 days to Dec 20. The anti-Netanyahu parties hold 67 seats but have no agreed coalition. Sworn in by Dec 6 would need a finished deal within days, so I stay far below the 0.21 price.",
    "src": [
-    "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
-    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
+    "https://www.siasat.com/israels-new-knesset-sworn-in-as-eisenkot-races-to-form-govt-3573882/"
    ],
-   "expires": 1796158797,
-   "p": 0.28,
+   "expires": 1796162316,
+   "p": 0.08,
    "conf": 0.45
   },
   {
-   "id": "P:7350592",
-   "why": "Eisenkot has about 36 of the 61 seats needed and no deal with Bennett's B'Yachad or UTJ as of Nov 29, and a government must be sworn in before the Knesset by Dec 6, which is unlikely given the stalled talks and the available extension to Dec 20; 0.18 prices too much chance of an early, last-minute deal.",
+   "id": "P:6935423",
+   "why": "The deadline is Dec 6, with a possible extension to Dec 20, and Dec 15 sits inside the extension window. A government is usually sworn in near the deadline, so success by Dec 15 needs an early deal. The anti-Netanyahu bloc has 67 seats but no agreed coalition. I put this below the 0.51 ask and hold the NO position.",
    "src": [
-    "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
-    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
+    "https://www.siasat.com/israels-new-knesset-sworn-in-as-eisenkot-races-to-form-govt-3573882/"
    ],
-   "expires": 1796158797,
-   "p": 0.06,
-   "conf": 0.5
+   "expires": 1796162316,
+   "p": 0.3,
+   "conf": 0.4
   }
  ],
- "note": "Could not open France24, NBC or Japan Times (blocked), so Kim's visit rests on RTE and JoongAng; creation time of P:7492178 and how the full rule treats a visit that began before creation are unverified, so I filed a no-trade forecast, and the held NO position there is now on the wrong side of news."
+ "note": "Could not see the full Kim rule text (creation-time and entry wording) or verify when his train crossed; Israel coalition talks after Nov 29 not checked beyond the deadline timeline."
 }

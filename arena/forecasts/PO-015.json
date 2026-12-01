@@ -1,8 +1,8 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796115597,
- "snapshot_ts": 1796114665,
+ "asof": 1796119116,
+ "snapshot_ts": 1796118293,
  "forecasts": [],
- "note": "No edge cleared the engine bar. Dec FOMC legs (25bp 95.6%, 50bp 2.3%, hold 2%) match CME FedWatch (94-98% 25bp, ~3.6% 50bp as of Nov 24-26; blackout to Dec 10); the Dec 4 jobs report is the swing risk for the 50bp leg. Huang 'testify' at 96%: Dec 1 is a closed-door interview that does not count, so "
+ "note": "No edge cleared the bar: Fed Dec legs match futures (~98% 25bp hike to 4.00-4.25%, regardsofwallstreet Nov 30) and Jan-27 25bp leg (54c) matches Kalshi KXFED-27JAN >4.25% at ~54%; Huang testify (96c) is backed by a public Senate Banking hearing Dec 3 (today's House session is closed-door and would n"
 }

@@ -1,22 +1,22 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796115597,
- "snapshot_ts": 1796114665,
+ "asof": 1796119116,
+ "snapshot_ts": 1796118293,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension; Bennett's 2021 government, for example, was announced on deadline day and sworn in 11 days later. Eisenkot's mandate ends Dec 6, and he wants a vote before then. The Speaker is from his party, and Yisrael Beytenu and the Democrats have signed. But unity talks with Likud collapsed on Nov 30, and Bennett (12 seats) will not sign until Yashar reaches a conscription deal with UTJ, w",
+   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension, and Eisenkot's mandate runs out on Sunday, December 6 (an extension to December 20 is available). Specific evidence: as of December 1 Bennett had still not signed and the UTJ talks over draft exemptions had hit a snag, with UTJ refusing to abstain. Eisenkot's bloc holds 48 seats, and the preferred December 2 date has slipped without being confirmed. HNGN reports a tentative swea",
    "src": [
-    "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
-    "https://www.thejournal.ie/netanyahu-unity-government-talks-7243465-Dec2026/",
-    "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
-    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916374"
+    "https://www.ynetnews.com/article/byodzbnyxl",
+    "https://www.hngn.com/articles/273998/20261130/eisenkot-rebuffs-netanyahu-rotation-trial-deal-talks-open.htm",
+    "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/",
+    "https://www.thenationalnews.com/news/mena/2026/11/30/key-players-in-eisenkots-push-to-form-new-israeli-government-this-week/"
    ],
-   "expires": 1796158797,
-   "p": 0.13,
-   "conf": 0.45
+   "expires": 1796162316,
+   "p": 0.08,
+   "conf": 0.55
   }
  ],
- "note": "Kim/China (P:7492178) skipped: Kim's train reportedly crossed at Dandong before midnight KST Nov 30 (~15:00Z), which is likely before the market was created, so the result depends on whether a visit already under way counts under 'between market creation'. I could not verify the creation time or any"
+ "note": "Kim/China (P:7492178): Kim's train reportedly crossed at Dandong around local midnight Nov 30-Dec 1, about 16:00Z Nov 30, and he is in Beijing now. Whether YES wins depends on the market's creation time relative to that entry, which I could not verify; the book is thin, so I skipped it. Dec 7 sweari"
 }
