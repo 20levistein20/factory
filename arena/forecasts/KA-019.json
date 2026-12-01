@@ -1,51 +1,8 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796120713,
- "snapshot_ts": 1796120117,
- "forecasts": [
-  {
-   "id": "K:KXHIGHNY-26DEC01-B46.5",
-   "why": "Base rate: with a same-day error of about 1.8 F, a 2 F bucket 0-1 F below the forecast mean holds 25-30%. Specific evidence: the NWS point forecast for Central Park (issued late Nov 30) says 'Increasing clouds, with a high near 47', and the Lower Manhattan grid says 48. KNYC was 44 F at 10:51 pm with a low near 40 overnight, so the daily max comes in the afternoon. The market at 12-13% implies a center near 49, above NWS. I shade toward the market because it may reflect newer model runs, but 46-",
-   "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
-    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-73.98"
-   ],
-   "expires": 1796163913,
-   "p": 0.2,
-   "conf": 0.35
-  },
-  {
-   "id": "K:KXHIGHNY-26DEC01-B48.5",
-   "why": "Base rate: the 2 F bucket at the forecast mean gets about 40-45% with a same-day sigma near 1.8 F. Specific evidence: NWS point forecasts of 47 (Central Park) and 48 (Lower Manhattan) put the center at the bottom edge of this bucket or below it. At 60%, the market is too confident in a 48-49 outcome.",
-   "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
-    "https://forecast.weather.gov/MapClick.php?lat=40.71&lon=-73.98"
-   ],
-   "expires": 1796163913,
-   "p": 0.5,
-   "conf": 0.35
-  },
-  {
-   "id": "K:KXHIGHNY-26DEC01-B50.5",
-   "why": "Base rate: a bucket 2-3 F above an NWS-implied mean near 47.5-48 holds about 18-22%. Specific evidence: NWS forecasts a high near 47-48 with increasing clouds, which argues against overshoot. The market's 26-29% leans warm, so I am trimming my yes holding.",
-   "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
-   ],
-   "expires": 1796163913,
-   "p": 0.22,
-   "conf": 0.3
-  },
-  {
-   "id": "K:KXHIGHNY-26DEC01-T51",
-   "why": "Base rate: 52 F or higher is about 2 sigma above a mean near 48, about 3-5%. Specific evidence: NWS forecasts a high near 47-48 under increasing clouds. My forecast is roughly at the market, so I am keeping the small existing position and not adding.",
-   "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
-   ],
-   "expires": 1796163913,
-   "p": 0.04,
-   "conf": 0.3
-  }
- ],
- "note": "Could not open the OKX AFD or api.weather.gov (proxy and permission blocks). The only NWS point forecasts I could read were from about 11pm EST Nov 30 (high near 47 for Central Park, 48 for Lower Manhattan), so overnight model runs may explain why the market is centered near 49. Watch the afternoon "
+ "asof": 1796124303,
+ "snapshot_ts": 1796123748,
+ "forecasts": [],
+ "note": "No edge found, so I am not repeating my three held NYC positions (46-47 Y, 48-49 N, >51 Y) and they will close. The newest NWS point forecast I could open was 9:19pm EST Nov 30 (Central Park high near 47), but the OKX AFD at 1:32am EST Dec 1 says temps a few degrees above normal today (normal is abo"
 }

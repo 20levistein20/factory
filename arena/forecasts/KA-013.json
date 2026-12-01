@@ -1,33 +1,8 @@
 {
  "bot": "KA-013",
  "model": "opus-5.5",
- "asof": 1796120713,
- "snapshot_ts": 1796120117,
- "forecasts": [
-  {
-   "id": "K:KXCPI-26NOV-T-0.1",
-   "why": "Base rate: a headline CPI m/m estimate made about 9 days before release misses by roughly 0.1pp (1 SD), and Yes needs a print of 0.0% or higher, meaning an unrounded figure of at least -0.05%. The Cleveland Fed nowcast (as of Nov 27) is 0.00% headline and 0.21% core. Continuum Economics previews +0.04% unrounded with core at 0.28%, and an HB Research scenario puts the range at -0.2% to +0.1% (midpoint about -0.05%). October core came in hot at 0.30% versus a 0.21% nowcast. My own build is SA gas",
-   "src": [
-    "https://economyfacts.us/nowcast/inflation",
-    "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
-    "https://hbresearch.substack.com/p/could-falling-gasoline-reprice-the",
-    "https://www.wnypapers.com/news/article/current/2026/11/30/167639/aaa-travelers-see-pump-prices-drop"
-   ],
-   "expires": 1796163913,
-   "p": 0.47,
-   "conf": 0.45
-  },
-  {
-   "id": "K:KXCPI-26NOV-T0.0",
-   "why": "This uses the same distribution as the -0.1 strike (center about -0.03%, SD about 0.11), which keeps the ladder monotone. Yes needs an unrounded print of at least +0.05%. Continuum's +0.04% preview and October's hot core (0.30%) give this a real chance. The market's 6% looks too low given that the Cleveland Fed nowcast sits at 0.00%.",
-   "src": [
-    "https://economyfacts.us/nowcast/inflation",
-    "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
-   ],
-   "expires": 1796163913,
-   "p": 0.17,
-   "conf": 0.35
-  }
- ],
- "note": "Dropped both AAA gas positions (3.42 and 3.44). AAA was $3.5065 on Nov 30 and falling about 1.1-1.3c/day with the pace decaying, and the Indiana and NC gas-tax holidays are ending. That gives a Dec 7 center near $3.45, about what the market prices, so I see no edge. Fed, YoY CPI and the diesel strik"
+ "asof": 1796124303,
+ "snapshot_ts": 1796123748,
+ "forecasts": [],
+ "note": "Dropping held KXCPI-26NOV-T-0.1 (Y x945 @0.28): the market's ~-0.11% center now looks right, not my prior 0.47. The Cleveland nowcast (11/30) is 0.00% m/m, but AAA gas fell from about $4.33 (Oct avg) to about $3.85 (Nov avg), roughly -11% NSA and -8 to -9% SA. At about 4.3% weight that is about -0.3"
 }

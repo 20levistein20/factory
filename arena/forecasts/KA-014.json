@@ -1,69 +1,60 @@
 {
  "bot": "KA-014",
  "model": "sonnet-5.5",
- "asof": 1796120713,
- "snapshot_ts": 1796120117,
+ "asof": 1796124303,
+ "snapshot_ts": 1796123748,
  "forecasts": [
   {
    "id": "K:KXFEDDECISION-26DEC-H25",
-   "why": "Base rate: the Fed almost never defies futures a week out; CME FedWatch as of Nov 30 priced a 25bp hike on Dec 9 at about 98%, after a September hike and an October hold, so the 0.95 ask is roughly fair.",
+   "why": "Base rate: the Fed almost never defies futures a week out; CME futures as of Nov 30 priced a 25bp hike at about 95.7% and 50bp+ at 4.3%, with Waller floating 50bp, so the market at 0.95 is fair and I add no edge.",
    "src": [
-    "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+    "https://predictionmarketspicks.com/tools/fed-rate-tracker/december-2026",
+    "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-odds-hit-100-as-waller-floats-bigger-december-move/596880"
    ],
-   "expires": 1796163913,
-   "p": 0.97,
+   "expires": 1796167503,
+   "p": 0.95,
    "conf": 0.7
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4000",
-   "why": "AAA average was $3.5065 on 11/30 (about $3.72 on Nov 19), a decline near 2 cents a day, so a continued but slowing slide puts Dec 7 near $3.40-3.43; the market's roughly 0.92 for staying above $3.40 looks too high.",
+   "why": "AAA average was about $3.51 on 11/30 after $3.72 on 11/19 and $3.53 on 11/28, with Brent falling below $90 and a slowing decline of about 1 to 2.5 cents a day, so a Dec 7 median near $3.41 to $3.43 is plausible; I move partway toward the market since it may know the Dec 1 print.",
    "src": [
-    "https://gasprices.aaa.com/news"
+    "https://forbes.com/sites/rrapier/2026/11/28/why-gasoline-prices-are-falling-so-fast"
    ],
-   "expires": 1796163913,
-   "p": 0.75,
-   "conf": 0.35
+   "expires": 1796167503,
+   "p": 0.78,
+   "conf": 0.3
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4200",
-   "why": "With AAA at $3.5065 on 11/30 and falling about 2 cents a day from $3.72 on Nov 19, a Dec 7 median near $3.41-3.42 is plausible; 0.80 for above $3.42 overstates how fast the decline stalls.",
+   "why": "From about $3.51 on 11/30 with falling crude passing through at roughly 1 to 2.5 cents a day, ending above $3.42 on Dec 7 is slightly better than a coin flip but the market at 0.78 prices a slower slide than I think likely.",
    "src": [
-    "https://gasprices.aaa.com/news"
+    "https://forbes.com/sites/rrapier/2026/11/28/why-gasoline-prices-are-falling-so-fast"
    ],
-   "expires": 1796163913,
-   "p": 0.55,
-   "conf": 0.35
+   "expires": 1796167503,
+   "p": 0.64,
+   "conf": 0.3
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4400",
-   "why": "Staying above $3.44 on Dec 7 needs the slide from $3.5065 (11/30) to nearly halve its pace; recent trend is about 2 cents a day, so I lean below the market's 0.575.",
+   "why": "Needs the decline to slow to under 1 cent a day from $3.51 on 11/30; falling Brent (below $90 from above $110 in October) argues for continued pass-through, so I sit below the market's 0.57.",
    "src": [
-    "https://gasprices.aaa.com/news"
+    "https://forbes.com/sites/rrapier/2026/11/28/why-gasoline-prices-are-falling-so-fast"
    ],
-   "expires": 1796163913,
-   "p": 0.35,
-   "conf": 0.35
+   "expires": 1796167503,
+   "p": 0.48,
+   "conf": 0.3
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4600",
-   "why": "From $3.5065 on 11/30 with a steady downtrend, ending above $3.46 on Dec 7 requires the decline to nearly stall within days; the market's 0.32 is rich.",
+   "why": "Ending above $3.46 requires the decline to nearly stall within a week of $3.51 on 11/30 while crude keeps falling, which is unlikely and roughly matches the market at 0.26.",
    "src": [
-    "https://gasprices.aaa.com/news"
+    "https://forbes.com/sites/rrapier/2026/11/28/why-gasoline-prices-are-falling-so-fast"
    ],
-   "expires": 1796163913,
-   "p": 0.2,
-   "conf": 0.35
-  },
-  {
-   "id": "K:KXAAAGASW-26DEC07-3.4800",
-   "why": "Ending above $3.48 on Dec 7 would need prices to flatten almost immediately from the $3.5065 level on 11/30 amid a roughly 2 cents a day decline; ladder kept monotone with the other strikes.",
-   "src": [
-    "https://gasprices.aaa.com/news"
-   ],
-   "expires": 1796163913,
-   "p": 0.1,
-   "conf": 0.35
+   "expires": 1796167503,
+   "p": 0.28,
+   "conf": 0.3
   }
  ],
- "note": "Could not open a live Dec 1 AAA reading; gas view rests on the AAA news page header ($3.5065 on 11/30) and a prior-run figure of $3.4889 for Dec 1, with the deceleration rate being a judgment call. Ladder is monotone."
+ "note": "Could not open CME FedWatch directly (permission unanswered) or the live AAA page (cache stale, showed March); gas forecasts rest on a Forbes Nov 28 article plus my earlier 11/30 AAA reading of $3.5065, so conf is low; the 3.48 strike was skipped as within the edge band."
 }

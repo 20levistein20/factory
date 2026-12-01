@@ -1,51 +1,41 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796120713,
- "snapshot_ts": 1796120117,
+ "asof": 1796124303,
+ "snapshot_ts": 1796123748,
  "forecasts": [
   {
-   "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most funding deadlines end in a last-minute stopgap; both sides say they want to avoid a lapse and Thune and Collins are open to a deal limiting offensive Iran funds, but Democrats are split on the Iran war and the White House wants a $350B add-on, so risk is real though a stopgap is the likeliest outcome.",
+   "id": "K:KXVANHOLLENVOTES-27JAN03-AL16",
+   "why": "Base rate: incumbent leaders usually win secret ballots by wide margins, but this challenge is unusually broad; public count (Newsweek Nov 17) is about 5 backers for Van Hollen, 16 for Schumer, 19 undecided, and roughly 6 to 12 members or senators-elect (Slotkin, Welch, Hamilton, Stratton, Jackson, Andrews, Pappas) calling for new leadership without endorsing him, while Schumer allies claim 40+ votes, which would cap Van Hollen near 15, so 16 is near the median and the 0.62 ask looks somewhat ri",
    "src": [
-    "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm",
-    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
+    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
+    "https://www.axios.com/2026/11/13/democrats-schumer-van-hollen-senate-leader"
    ],
-   "expires": 1796163913,
-   "p": 0.2,
-   "conf": 0.35
+   "expires": 1796167503,
+   "p": 0.45,
+   "conf": 0.3
   },
   {
    "id": "K:KXVANHOLLENVOTES-27JAN03-AL20",
-   "why": "Public tallies show only about 6 senators backing Van Hollen and about 16 backing Schumer, with 18 undecided; a secret ballot lifts the challenger somewhat, but 20 of 55 is a very high bar for a challenger against an incumbent.",
+   "why": "Reaching 20 requires roughly 14 votes beyond the 5 public backers, i.e. nearly all of the new-leadership camp plus about half of the undecided, while Schumer's allies claim 40+ and he has 16 public backers; the secret ballot makes it possible but the 0.20 ask overprices it slightly.",
    "src": [
-    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769"
+    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
+    "https://tennesseelookout.com/2026/11/15/repub/battle-for-us-senate-majority-leader-sets-off-with-van-hollen-uphill-challenge-to-schumer/"
    ],
-   "expires": 1796163913,
-   "p": 0.11,
+   "expires": 1796167503,
+   "p": 0.14,
    "conf": 0.35
   },
   {
-   "id": "K:KXVANHOLLENVOTES-27JAN03-AL16",
-   "why": "Public Van Hollen support is about 6 plus several new senators wanting new leadership without endorsing; reaching 16 needs most of the undecideds' dissent, which seems less likely than the market implies for an incumbent who vows a win.",
+   "id": "K:KXGOVTSHUTDOWN-26DEC12",
+   "why": "Base rate: most funding deadlines end in a last-minute stopgap, and NerdWallet (updated Nov 24) says another stopgap is the most likely outcome, though Iran-war funding demands from some Senate Democrats and two lapses this past year (43-day full and 76-day DHS partial) keep real risk; I put it a bit under the 0.26 ask.",
    "src": [
-    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769",
-    "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm"
+    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
    ],
-   "expires": 1796163913,
-   "p": 0.38,
-   "conf": 0.25
-  },
-  {
-   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
-   "why": "Incumbent leaders usually win secret ballots, but 40 of 55 requires near-unanimity amid a public challenge, with only about 16 public backers and 18 undecided.",
-   "src": [
-    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769"
-   ],
-   "expires": 1796163913,
-   "p": 0.13,
-   "conf": 0.4
+   "expires": 1796167503,
+   "p": 0.19,
+   "conf": 0.3
   }
  ],
- "note": "Ballot reportedly occurs Tue Dec 1 (today); result not yet found, so re-check before relying on these. Counts from Newsweek (Nov 17, modified Nov 30) are internally inconsistent."
+ "note": "The Senate Democratic leader vote is reportedly secret-ballot on Dec 1 (today); I found no result yet, so the Van Hollen and Schumer markets may reprice sharply. I could not find fresh reporting on Dec 12 funding negotiations beyond Nov 24."
 }

@@ -1,21 +1,22 @@
 {
  "bot": "KA-015",
  "model": "opus-5.5",
- "asof": 1796120713,
- "snapshot_ts": 1796120117,
+ "asof": 1796124303,
+ "snapshot_ts": 1796123748,
  "forecasts": [
   {
    "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most appropriations deadlines end in a stopgap (roughly 80-85%), though this Congress has already lapsed three times, including a partial DHS-only lapse, which counts under this rule. Specifics as of Nov 30: talks on a CR are stalled over Senate Democrats' Iran-war conditions and White House add-ons (Golden Dome, submarines, Artemis), and Republicans need 60 Senate votes. But Democrats take both chambers on Jan 3, so a short clean CR that punts decisions to their new majority suits th",
+   "why": "Base rate: most appropriations deadlines end in a stopgap (roughly 80-85%), but this Congress has already lapsed three times (Oct-Nov 2025, Jan 31-Feb 3 and the Feb 14-Apr 30 DHS lapse), so I start near 20-25%. The Dec 11 deadline falls in a lame duck after Democrats won both chambers, which gives mainstream Democrats (Reed, DeLauro, Jeffries, who has not made a war-funding cutoff a condition) a strong reason to take a short CR and fight in January with control. Senate Republicans have paused th",
    "src": [
-    "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm",
-    "https://tldrdailynews.com/news/nation/politics/congress-faces-dec-11-funding-deadline-amid-iran-war-and-leadership-disputes-hehrybjpy5",
-    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
+    "https://punchbowl.news/article/washington/why-shutdown-is-getting-more-likely/",
+    "https://jewishinsider.com/2026/12/senate-democrats-proposal-iran-war-funding-government-shutdown/",
+    "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble",
+    "https://townhall.com/news/jeff-charles/2026/12/01/duckworth-and-van-hollen-threaten-a-christmas-shutdown-unless-trump-caves-on-iran-war-n2687239"
    ],
-   "expires": 1796163913,
-   "p": 0.2,
-   "conf": 0.3
+   "expires": 1796167503,
+   "p": 0.19,
+   "conf": 0.35
   }
  ],
- "note": "The Senate Democratic leader vote (secret ballot, 55 eligible, 28 to win) is this morning, Dec 1, and no result was out at 10:16Z, so I skipped the Van Hollen and Schumer vote-count ladders. The ladders look internally consistent, allowing for 2-3 possible abstainers (Hamilton, Stratton). If Van Hol"
+ "note": "The Senate Democratic leader secret ballot (Schumer vs Van Hollen) is today, Dec 1, at 9:30 AM ET, about 3 hours after this snapshot. I skipped all the vote-count ladders: public commitments are about 16-19 for Schumer and 6-9 for Van Hollen with about 30 undeclared, which gives no edge over the pri"
 }
