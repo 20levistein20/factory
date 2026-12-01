@@ -1,40 +1,29 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796119116,
- "snapshot_ts": 1796118293,
+ "asof": 1796122684,
+ "snapshot_ts": 1796121934,
  "forecasts": [
   {
-   "id": "P:7492178",
-   "why": "Al Jazeera (Dec 1) says Kim left Pyongyang by train on the evening of Nov 30 for a first state visit and is expected to spend two days in Beijing, but it does not say when he crossed the border. The desk's data shows the market opened Dec 1 at about 0.98 and has since fallen to about 0.37, which fits traders arguing that he entered China before market creation. The rule text I can see says 'visits between market creation and the date', and the part defining entry and creation timing is cut off. ",
-   "src": [
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-    "https://bdnews24.com/world/1cyl16ay3b"
-   ],
-   "expires": 1796162316,
-   "p": 0.5,
-   "conf": 0.35
-  },
-  {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are almost always sworn in near the end of the mandate or its extension. Eisenkot's 28-day deadline is Dec 6, extendable by 14 days to Dec 20. The anti-Netanyahu parties hold 67 seats but have no agreed coalition. Sworn in by Dec 6 would need a finished deal within days, so I stay far below the 0.21 price.",
+   "why": "Base rate: Israeli governments are sworn in near the end of the mandate or its extension, not early; the Al-Monitor timeline shows Eisenkot's deadline is Dec 6 (extendable to Dec 20), both blocs are short of 61 seats (53 and 48), the ultra-Orthodox refuse to join him and no deals were struck, so a swearing-in by Dec 6 is unlikely, though I found no source newer than Nov 10.",
    "src": [
-    "https://www.siasat.com/israels-new-knesset-sworn-in-as-eisenkot-races-to-form-govt-3573882/"
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796162316,
-   "p": 0.08,
+   "expires": 1796165884,
+   "p": 0.1,
    "conf": 0.45
   },
   {
    "id": "P:6935423",
-   "why": "The deadline is Dec 6, with a possible extension to Dec 20, and Dec 15 sits inside the extension window. A government is usually sworn in near the deadline, so success by Dec 15 needs an early deal. The anti-Netanyahu bloc has 67 seats but no agreed coalition. I put this below the 0.51 ask and hold the NO position.",
+   "why": "The Dec 15 date falls inside the possible extension window to Dec 20 and no coalition math works for either bloc as of the latest source I opened (Nov 10), so I put it well under the 0.54 price, but I moved toward the market because I have no fresher reporting than Nov 10.",
    "src": [
-    "https://www.siasat.com/israels-new-knesset-sworn-in-as-eisenkot-races-to-form-govt-3573882/"
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796162316,
-   "p": 0.3,
+   "expires": 1796165884,
+   "p": 0.4,
    "conf": 0.4
   }
  ],
- "note": "Could not see the full Kim rule text (creation-time and entry wording) or verify when his train crossed; Israel coalition talks after Nov 29 not checked beyond the deadline timeline."
+ "note": "Dropped the Kim Jong Un China market: the only Kim article I opened (Al Jazeera, Oct 24) describes a one-day Dandong trip and mentions no December visit, so my earlier Dec 1 train claim is unverified; Israel forecasts rest on a Nov 10 source."
 }

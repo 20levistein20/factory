@@ -1,8 +1,8 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796119116,
- "snapshot_ts": 1796118293,
+ "asof": 1796122684,
+ "snapshot_ts": 1796121934,
  "forecasts": [],
- "note": "No edge cleared the bar: Fed Dec legs match futures (~98% 25bp hike to 4.00-4.25%, regardsofwallstreet Nov 30) and Jan-27 25bp leg (54c) matches Kalshi KXFED-27JAN >4.25% at ~54%; Huang testify (96c) is backed by a public Senate Banking hearing Dec 3 (today's House session is closed-door and would n"
+ "note": "No edge found: Kalshi's Dec-2026 FOMC market (hike 25bp ~94-95%, >25bp ~3-4%, hold ~2%) matches Polymarket's Fed legs within the 4c bar. I could not get a live verified Musk post count for the Nov 24-Dec 1 brackets that close in 0.3 days, or any fresh data on the market-cap, Huang, NVIDIA-stake or a"
 }

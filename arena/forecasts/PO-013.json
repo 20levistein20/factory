@@ -1,22 +1,21 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796119116,
- "snapshot_ts": 1796118293,
+ "asof": 1796122684,
+ "snapshot_ts": 1796121934,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension, and Eisenkot's mandate runs out on Sunday, December 6 (an extension to December 20 is available). Specific evidence: as of December 1 Bennett had still not signed and the UTJ talks over draft exemptions had hit a snag, with UTJ refusing to abstain. Eisenkot's bloc holds 48 seats, and the preferred December 2 date has slipped without being confirmed. HNGN reports a tentative swea",
+   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension, so a swearing-in before the first deadline is uncommon. As of Dec 1 Eisenkot has signed deals only with the Democrats and Yisrael Beytenu, for 36 pledged seats. Bennett's 12 seats are unsigned until he sees the conscription framework, and UTJ talks have stalled over draft exemptions; UTJ says it will not abstain. Reuters/AP say the aim is to notify Herzog by the end of the week ",
    "src": [
-    "https://www.ynetnews.com/article/byodzbnyxl",
-    "https://www.hngn.com/articles/273998/20261130/eisenkot-rebuffs-netanyahu-rotation-trial-deal-talks-open.htm",
-    "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/",
-    "https://www.thenationalnews.com/news/mena/2026/11/30/key-players-in-eisenkots-push-to-form-new-israeli-government-this-week/"
+    "https://www.newstribune.com/news/2026/dec/01/eisenkot-seeks-to-clear-final-hurdle-in-israel/",
+    "https://theprint.in/world/is-israels-eisenkot-close-to-forming-a-government/3113698/",
+    "https://www.ynetnews.com/article/byodzbnyxl"
    ],
-   "expires": 1796162316,
-   "p": 0.08,
-   "conf": 0.55
+   "expires": 1796165884,
+   "p": 0.06,
+   "conf": 0.65
   }
  ],
- "note": "Kim/China (P:7492178): Kim's train reportedly crossed at Dandong around local midnight Nov 30-Dec 1, about 16:00Z Nov 30, and he is in Beijing now. Whether YES wins depends on the market's creation time relative to that entry, which I could not verify; the book is thin, so I skipped it. Dec 7 sweari"
+ "note": "Kim Jong Un is in Beijing now (left Pyongyang by train Nov 30). P:7492178 was first seen 03:41Z Dec 1, likely after he crossed, so whether this trip counts is a rule question I could not verify; I skipped it. Watch the Israel Dec 15 leg (P:6935423) for whether the UTJ draft deal closes before Dec 6."
 }
