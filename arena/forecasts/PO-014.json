@@ -1,41 +1,42 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796112263,
- "snapshot_ts": 1796111023,
+ "asof": 1796115597,
+ "snapshot_ts": 1796114665,
  "forecasts": [
   {
-   "id": "P:7350592",
-   "why": "Base rate: Israeli governments are sworn in at or near the end of the mandate, rarely early. Eisenkot's bloc holds 48 of 120 seats, the ultra-Orthodox parties refuse to join, and the Netanyahu-Eisenkot unity talks ended without agreement on Nov 29, so a sworn-in government by Dec 6 is very unlikely.",
+   "id": "P:7492178",
+   "why": "My earlier 0.12 is stale: Kim is on a first state visit to China, his train crossed at Dandong around 1am local on 30 Nov and reached Beijing about 2pm on 1 Dec (RTE, JoongAng Daily). The market looks under 24 hours old, so the crossing probably predates creation; the rule counts a visit between creation and the date, and the sheet cuts the rule text, so whether an ongoing visit that began before creation counts is unclear, and I put it near a coin flip, close to the price, so no trade.",
    "src": [
-    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government",
-    "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+    "https://www.rte.ie/news/world/2026/1201/1601240-north-korea-china/",
+    "https://www.koreajoongangdaily.com/korea/kim-jonguns-train-reaches-beijing-for-his-first-state-visit-to-china/13000382"
    ],
-   "expires": 1796155463,
-   "p": 0.03,
-   "conf": 0.75
+   "expires": 1796158797,
+   "p": 0.55,
+   "conf": 0.35
   },
   {
    "id": "P:6935423",
-   "why": "Base rate: coalitions usually use the full mandate plus extension (Dec 6, extendable to Dec 20), and the swearing-in follows the Knesset confidence vote. Eisenkot has 48 seats with no 61, unity talks with Netanyahu collapsed on Nov 29, and a Dec 15 swearing-in would need a rapid deal. The market at 0.44 looks too high, though a late surprise deal with Arab-led parties or a unity deal is possible.",
+   "why": "Base rate: Israeli coalitions are usually sworn in at the end of the mandate or its extension; Eisenkot has only 36 of 61 seats committed (JTA, 29 Nov), his deadline is Dec 6, Herzog can extend it to Dec 20, and the swearing-in follows the deal, so a Dec 15 swearing-in needs a fast deal that closes before Dec 15; the market at 0.47 looks too high but I cannot see the private talks, so I stay moderate.",
    "src": [
-    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government",
-    "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+    "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796155463,
-   "p": 0.18,
-   "conf": 0.6
+   "expires": 1796158797,
+   "p": 0.28,
+   "conf": 0.45
   },
   {
-   "id": "P:7492178",
-   "why": "Base rate: Kim travels to China about once a year. He already visited Dandong on Oct 24, 2026 (after his Sept 2025 Beijing trip, and Xi visited Pyongyang in June 2026), and no further visit is reported as planned. A new entry into China in the Dec 1-31 window is unlikely. The 0.45/0.62 spread is wide and illiquid, so this forecast sits well below the ask.",
+   "id": "P:7350592",
+   "why": "Eisenkot has about 36 of the 61 seats needed and no deal with Bennett's B'Yachad or UTJ as of Nov 29, and a government must be sworn in before the Knesset by Dec 6, which is unlikely given the stalled talks and the available extension to Dec 20; 0.18 prices too much chance of an early, last-minute deal.",
    "src": [
-    "https://www.aljazeera.com/news/2026/10/24/north-koreas-kim-jong-un-arrives-in-china-south-korean-media-says"
+    "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796155463,
-   "p": 0.12,
-   "conf": 0.6
+   "expires": 1796158797,
+   "p": 0.06,
+   "conf": 0.5
   }
  ],
- "note": "Could not verify the creation date of P:7492178 (if it was created before Oct 24 the Oct visit would count and the market would already be Yes, so check the rule text); did not research the Iran ceasefire/blockade markets."
+ "note": "Could not open France24, NBC or Japan Times (blocked), so Kim's visit rests on RTE and JoongAng; creation time of P:7492178 and how the full rule treats a visit that began before creation are unverified, so I filed a no-trade forecast, and the held NO position there is now on the wrong side of news."
 }

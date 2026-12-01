@@ -1,8 +1,8 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796112263,
- "snapshot_ts": 1796111023,
+ "asof": 1796115597,
+ "snapshot_ts": 1796114665,
  "forecasts": [],
- "note": "No edge clears the engine bar. Dec FOMC: futures price about 98% for +25bp (range 3.75-4.00, core PCE 3.3% y/y), so the PM legs at 95.5/2.2/2.2 are within 3 pts; watch the Dec 4 jobs report (Waller is floating 50bp). Jensen Huang testimony (P:6994508): House Dec 1-2 sessions are closed-door transcri"
+ "note": "No edge cleared the engine bar. Dec FOMC legs (25bp 95.6%, 50bp 2.3%, hold 2%) match CME FedWatch (94-98% 25bp, ~3.6% 50bp as of Nov 24-26; blackout to Dec 10); the Dec 4 jobs report is the swing risk for the 50bp leg. Huang 'testify' at 96%: Dec 1 is a closed-door interview that does not count, so "
 }

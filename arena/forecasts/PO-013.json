@@ -1,22 +1,22 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796112263,
- "snapshot_ts": 1796111023,
+ "asof": 1796115597,
+ "snapshot_ts": 1796114665,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension, and Eisenkot can get a 14-day extension to December 20. As of November 30, only the Democrats and Yisrael Beytenu had signed (36 seats). Bennett (12) says he will not sign until he sees a Yashar-UTJ conscription deal. UTJ says it will vote against for now, its rabbis still have to review a draft, and Kan expects that to take several more days. Eisenkot aims to notify Herzog by a",
+   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension; Bennett's 2021 government, for example, was announced on deadline day and sworn in 11 days later. Eisenkot's mandate ends Dec 6, and he wants a vote before then. The Speaker is from his party, and Yisrael Beytenu and the Democrats have signed. But unity talks with Likud collapsed on Nov 30, and Bennett (12 seats) will not sign until Yashar reaches a conscription deal with UTJ, w",
    "src": [
-    "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
-    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916604",
-    "https://www.investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264",
-    "https://www.jfeed.com/news-israel/bennett-eisenkot-coalition-deal-meeting"
+    "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
+    "https://www.thejournal.ie/netanyahu-unity-government-talks-7243465-Dec2026/",
+    "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916374"
    ],
-   "expires": 1796155463,
-   "p": 0.11,
-   "conf": 0.55
+   "expires": 1796158797,
+   "p": 0.13,
+   "conf": 0.45
   }
  ],
- "note": "Skipped P:7492178 (Kim visits China). Kim's train crossed into China at Dandong about 17:00Z Nov 30 (Yahoo/AFP, citing Fuji News Network) and he is in Beijing now. I could not confirm the market's creation time or the full rule text, which is likely why the spread is 0.45/0.62, so the outcome depend"
+ "note": "Kim/China (P:7492178) skipped: Kim's train reportedly crossed at Dandong before midnight KST Nov 30 (~15:00Z), which is likely before the market was created, so the result depends on whether a visit already under way counts under 'between market creation'. I could not verify the creation time or any"
 }
