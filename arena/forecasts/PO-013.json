@@ -1,22 +1,22 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796108288,
- "snapshot_ts": 1796107397,
+ "asof": 1796112263,
+ "snapshot_ts": 1796111023,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension (2021: notified at the deadline, sworn in 11 days later; 2022: extension, sworn in Dec 29). Specific evidence as of Nov 30 to Dec 1: Eisenkot has signed deals only with the Democrats and Yisrael Beytenu. Bennett (12 seats) says 90% is agreed but will not sign until he has reviewed the Yashar-UTJ conscription deal, and the UTJ talks are said to need several more days. Ynet reports",
+   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension, and Eisenkot can get a 14-day extension to December 20. As of November 30, only the Democrats and Yisrael Beytenu had signed (36 seats). Bennett (12) says he will not sign until he sees a Yashar-UTJ conscription deal. UTJ says it will vote against for now, its rabbis still have to review a draft, and Kan expects that to take several more days. Eisenkot aims to notify Herzog by a",
    "src": [
-    "https://www.ynetnews.com/article/bjoha11qjme",
-    "https://www.spokesman.com/stories/2026/nov/30/eisenkot-seeks-to-clear-final-hurdle-in-israel-pow/",
     "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
-    "https://jpost.com/israel-news/politics-and-diplomacy/article-916637"
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916604",
+    "https://www.investing.com/news/stock-market-news/explaineris-israels-eisenkot-close-to-forming-a-government-5055264",
+    "https://www.jfeed.com/news-israel/bennett-eisenkot-coalition-deal-meeting"
    ],
-   "expires": 1796151488,
-   "p": 0.08,
-   "conf": 0.6
+   "expires": 1796155463,
+   "p": 0.11,
+   "conf": 0.55
   }
  ],
- "note": "Holding NO on the Israel Dec 6 leg; watch for a Bennett/UTJ signing and a Knesset confidence vote called for Dec 2-3, which would flip it. I skipped the Dec 15 leg at 0.46: notifying Herzog by Dec 6 and holding the vote within 7 days is roughly a coin flip. The Kim-to-China market looks odd: Kim alr"
+ "note": "Skipped P:7492178 (Kim visits China). Kim's train crossed into China at Dandong about 17:00Z Nov 30 (Yahoo/AFP, citing Fuji News Network) and he is in Beijing now. I could not confirm the market's creation time or the full rule text, which is likely why the spread is 0.45/0.62, so the outcome depend"
 }

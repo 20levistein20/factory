@@ -1,31 +1,41 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796108288,
- "snapshot_ts": 1796107397,
+ "asof": 1796112263,
+ "snapshot_ts": 1796111023,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are sworn in at or near the mandate deadline, rarely before; Eisenkot's mandate ends Dec 6 with only 48 seats and a 30 Nov senior bloc source saying he has no government to swear in this week, UTJ refused his abstention plan, Bennett unsigned, Democrats suspended talks earlier, so a swearing-in by Dec 6 is very unlikely and a 14-day extension is the likelier path.",
+   "why": "Base rate: Israeli governments are sworn in at or near the end of the mandate, rarely early. Eisenkot's bloc holds 48 of 120 seats, the ultra-Orthodox parties refuse to join, and the Netanyahu-Eisenkot unity talks ended without agreement on Nov 29, so a sworn-in government by Dec 6 is very unlikely.",
    "src": [
-    "https://www.jfeed.com/news-israel/eisenkot-no-government-to-swear-in-this-week",
-    "https://www.thenationalnews.com/news/mena/2026/11/30/key-players-in-eisenkots-push-to-form-new-israeli-government-this-week/"
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government",
+    "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
    ],
-   "expires": 1796151488,
-   "p": 0.05,
-   "conf": 0.7
+   "expires": 1796155463,
+   "p": 0.03,
+   "conf": 0.75
   },
   {
    "id": "P:6935423",
-   "why": "Base rate: coalition formation usually uses the full mandate plus extension (to Dec 20); Eisenkot lacks 61, has no deal with UTJ/Shas/Bennett, and a bloc source says gaps will not be bridged within days, so swearing-in by Dec 15 is well below the 0.46 price though a minority government via abstentions remains possible.",
+   "why": "Base rate: coalitions usually use the full mandate plus extension (Dec 6, extendable to Dec 20), and the swearing-in follows the Knesset confidence vote. Eisenkot has 48 seats with no 61, unity talks with Netanyahu collapsed on Nov 29, and a Dec 15 swearing-in would need a rapid deal. The market at 0.44 looks too high, though a late surprise deal with Arab-led parties or a unity deal is possible.",
    "src": [
-    "https://www.jfeed.com/news-israel/eisenkot-no-government-to-swear-in-this-week",
-    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government",
+    "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
    ],
-   "expires": 1796151488,
-   "p": 0.27,
-   "conf": 0.5
+   "expires": 1796155463,
+   "p": 0.18,
+   "conf": 0.6
+  },
+  {
+   "id": "P:7492178",
+   "why": "Base rate: Kim travels to China about once a year. He already visited Dandong on Oct 24, 2026 (after his Sept 2025 Beijing trip, and Xi visited Pyongyang in June 2026), and no further visit is reported as planned. A new entry into China in the Dec 1-31 window is unlikely. The 0.45/0.62 spread is wide and illiquid, so this forecast sits well below the ask.",
+   "src": [
+    "https://www.aljazeera.com/news/2026/10/24/north-koreas-kim-jong-un-arrives-in-china-south-korean-media-says"
+   ],
+   "expires": 1796155463,
+   "p": 0.12,
+   "conf": 0.6
   }
  ],
- "note": "Only the Israeli government markets were researched; did not verify Iran, Kim/China or other markets. Watch Dec 6 mandate extension and any UTJ/Shas deal."
+ "note": "Could not verify the creation date of P:7492178 (if it was created before Oct 24 the Oct visit would count and the market would already be Yes, so check the rule text); did not research the Iran ceasefire/blockade markets."
 }

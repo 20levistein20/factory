@@ -1,8 +1,8 @@
 {
  "bot": "PO-016",
  "model": "sonnet-5.5",
- "asof": 1796108288,
- "snapshot_ts": 1796107397,
+ "asof": 1796112263,
+ "snapshot_ts": 1796111023,
  "forecasts": [],
- "note": "No edge found: Dec Fed 25bp hike (~0.95-0.99 per CME FedWatch via secondary blogs) and Huang testimony (House Dec 1, Senate Banking Dec 3) are priced about right; Jan 2027 25bp leg (mkt 0.535 vs ~0.60 implied by a single blog citing FedWatch cumulative) is under the conf-adjusted bar; Musk 320-339 b"
+ "note": "No edge found. The Fed December 25bp hike leg (ask 0.955) is about 2.5 cents under the one aggregator page I opened that quoted about 98% on FedWatch (Nov 25), which is inside the trade bar. I could not verify FedWatch odds for the January 2027 leg (P:3215013, 0.53/0.54), and I could not find an Elo"
 }

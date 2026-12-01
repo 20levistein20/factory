@@ -1,8 +1,8 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796108288,
- "snapshot_ts": 1796107397,
+ "asof": 1796112263,
+ "snapshot_ts": 1796111023,
  "forecasts": [],
- "note": "No edge clears the bar. Fed Dec legs match futures (CME FedWatch 95.9% +25bp / 4.1% +50bp, ~100% hike, range 3.75-4.00 per CFO Dive 11/30); Huang testimony at 95% is fair: today's Dec 1 House session is a closed-door transcribed interview (likely does NOT count as public), so YES depends on the publ"
+ "note": "No edge clears the engine bar. Dec FOMC: futures price about 98% for +25bp (range 3.75-4.00, core PCE 3.3% y/y), so the PM legs at 95.5/2.2/2.2 are within 3 pts; watch the Dec 4 jobs report (Waller is floating 50bp). Jensen Huang testimony (P:6994508): House Dec 1-2 sessions are closed-door transcri"
 }
