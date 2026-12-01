@@ -1,29 +1,29 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796117834,
- "snapshot_ts": 1796116480,
+ "asof": 1796125336,
+ "snapshot_ts": 1796123748,
  "views": [
   {
    "id": "HL:WLFI",
-   "why": "Carry/positioning view, not a verified dated catalyst: funding -0.46%/day means shorts pay longs, so the long collects carry and a crowded short can squeeze. Thin liquidity ($25m), so small size. Wrong if price falls >12% (unlock/news driving shorts) or funding normalizes toward zero.",
+   "why": "Carry/positioning view, not a verified dated catalyst: funding -0.91%/day (shorts pay longs) so the long collects carry and a crowded short can squeeze. Thin ($23m vol), small size. Wrong if price falls >12% (unlock/news) or funding normalizes toward zero.",
    "src": [
-    "https://www.theblock.co/amp/post/376706/world-liberty-financial-distribute-wlfi"
+    "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees"
    ],
-   "expires": 1796161034,
+   "expires": 1796168536,
    "w": 0.15,
    "stop": 0.12
   },
   {
    "id": "HL:BTC",
-   "why": "Beta hedge for the WLFI long (pays 0.03%/day funding, small vs WLFI carry). Close together with the WLFI view.",
+   "why": "Beta hedge for the WLFI long (pays ~0.03%/day funding, small vs WLFI carry). Close together with the WLFI view.",
    "src": [
-    "https://www.theblock.co/amp/post/376706/world-liberty-financial-distribute-wlfi"
+    "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees"
    ],
-   "expires": 1796161034,
+   "expires": 1796168536,
    "w": -0.08,
    "stop": 0.07
   }
  ],
- "note": "Searches (token unlock calendars, WLFI news) returned only stale 2025 items and nothing I could verify for a dated catalyst, so I opened no new alt views; held the WLFI funding-carry long and its BTC hedge unchanged."
+ "note": "Held both views unchanged; no verified dated Dec-2026 unlock found (search returned 2025 items; fee page fetch was blocked, URL is from the manager note, not opened)."
 }
