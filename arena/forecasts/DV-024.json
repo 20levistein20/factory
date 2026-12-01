@@ -1,0 +1,8 @@
+{
+ "bot": "DV-024",
+ "model": "sonnet-5.5",
+ "asof": 1796161010,
+ "snapshot_ts": 1796160145,
+ "views": [],
+ "note": "Flat. Payrolls are Fri 2026-12-04 and CPI is Thu 2026-12-10 (BLS schedule, opened). Funding on BTC, ETH and SOL is near zero to slightly positive and 1d to 3d implied vol is 48-57%, so there is no one-sided positioning to trade. I did not open the FOMC date (I think it is Dec 8-9), so I took no view"
+}

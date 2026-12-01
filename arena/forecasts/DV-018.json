@@ -1,8 +1,8 @@
 {
  "bot": "DV-018",
  "model": "sonnet-5.5",
- "asof": 1796128616,
- "snapshot_ts": 1796127407,
+ "asof": 1796161010,
+ "snapshot_ts": 1796160145,
  "views": [],
- "note": "Flat: payrolls Dec 4, FOMC Dec 9, CPI Dec 10 are 3-9 days out, BTC/ETH funding only mildly positive (0.03%/day) after a +3% day, so no one-sided positioning to fade; will revisit before Dec 4 and Dec 9-10."
+ "note": "Flat. Calendar (financecalendar.com): Nov payrolls Dec 4, FOMC decision Dec 9, Nov CPI Dec 10. BTC/ETH funding about 0 to +0.02%/day and IV flat at 48-55%, so positioning is not one-sided and there is no asymmetric trade yet. Fees of 0.045% each way would eat a small pre-event bet. Will revisit befo"
 }
