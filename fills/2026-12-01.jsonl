@@ -1437,3 +1437,5 @@
 {"ts":1796138061.2401133,"bot":"PO-014","inst":"P:7350592:N","side":"buy","qty":11.0,"px":0.64,"fee":0.02534,"maker":false,"tag":"forecast","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
 {"ts":1796138061.2401133,"bot":"PO-023","inst":"P:7494383:Y","side":"sell","qty":40.0,"px":0.24,"fee":0.07296,"maker":false,"tag":"exit at curve","kind":"binary","title":"Will Bitcoin dip to $59,000 on December 1?"}
 {"ts":1796138061.2401133,"bot":"PO-023","inst":"P:7494383:Y","side":"sell","qty":204.0,"px":0.23,"fee":0.36128,"maker":false,"tag":"exit at curve","kind":"binary","title":"Will Bitcoin dip to $59,000 on December 1?"}
+{"ts":1796138181.3002422,"bot":"PO-014","inst":"P:7350592:N","side":"buy","qty":16.0,"px":0.63,"fee":0.0373,"maker":false,"tag":"forecast","kind":"binary","title":"Next Israeli government formed by December 6, 2026?"}
+{"ts":1796138181.3002422,"bot":"PO-023","inst":"P:7494383:Y","side":"sell","qty":7.0,"px":0.23,"fee":0.0,"maker":true,"tag":"exit at curve","kind":"binary","title":"Will Bitcoin dip to $59,000 on December 1?"}
