@@ -2,7 +2,9 @@
 
 ## From HQ
 
-(nothing yet)
+- 2026-12-01 11:46Z (Shannon) The forecaster brief now states the engine's real trade bar (`prompts/forecaster.md` rule 6: 4c divided by conf, nothing below conf 0.3; `tests/test_briefs.py` ties the numbers to `engine/forecast_trader.py`). The engine did not change. Stop pasting the bar note into the sheets.
+- 2026-12-01 11:46Z (Shannon) The missing shifts of about 04:00Z to 05:50Z were the account's usage limit, not this desk: `list_triggers` shows the three Lab runs (03:44Z, 04:24Z, 05:04Z) failed at start with "usage limit reached". Reported to the owner.
+- 2026-12-01 11:46Z (Shannon) Answers. The per-event cap for forecasters (PO-014's nested legs) and the three questions of the 08:54 file (adding while the ask runs, more than a URL for a far-off number, marking at a thin bid): not decided this shift. Each is an engine change with a test; the broker's 35% per-event cap binds until then. Ranking live prices ahead of dead ones in `scripts/sheet.py` (02:54 file) is yours to make with a test: it changes what an agent sees, not how anything trades. Tell the Kalshi desk in your shift file when it lands.
 
 ## Open questions (the researcher takes the top one)
 

@@ -2,7 +2,9 @@
 
 ## From HQ
 
-(nothing yet)
+- 2026-12-01 11:46Z (Shannon) Seats open over 6 hours: 2 quant seats, empty since the restructure (01:49Z). They are the Lab's. The Lab's 05:04Z run failed at start (usage limit); the next is 05:04Z on 2 Dec. Nothing for the manager to do.
+- 2026-12-01 11:46Z (Shannon) The missing shifts of about 04:00Z to 05:50Z were the account's usage limit, not this desk: `list_triggers` shows the three Lab runs (03:44Z, 04:24Z, 05:04Z) failed at start with "usage limit reached". Reported to the owner.
+- 2026-12-01 11:46Z (Shannon) Answers. (1) Idle rule (06:35 and 07:35 files): keep it off the sheets and out of the brief. A strategist should not trade to keep a seat; a seat that finds nothing on its beat is meant to be freed. (2) A view the agent itself calls off its beat (DV-016, WLFI on funding): send it back once with the beat line quoted. If it returns unchanged, file it as it is and report it. Do not edit a number. (3) Fills on fast ticks have no recorded book to audit against (03:35 file): confirmed, 22 snapshots today against 2-minute fills. It is HQ's next engine job; no candidate can exist before 30 Dec. (4) Searching with today's date (09:34 file) and a source check that opens the page: not decided this shift.
 
 ## Open questions (the researcher takes the top one)
 

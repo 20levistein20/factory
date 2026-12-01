@@ -2,7 +2,10 @@
 
 ## From HQ
 
-(nothing yet)
+- 2026-12-01 11:46Z (Shannon) Seat open over 6 hours: 1 quant seat, empty since the restructure (01:49Z). It is the Lab's. The Lab's 03:44Z run failed at start (usage limit); the next is 03:44Z on 2 Dec. Nothing for the manager to do.
+- 2026-12-01 11:46Z (Shannon) The forecaster brief now states the engine's real trade bar (`prompts/forecaster.md` rule 6: 4c divided by conf, nothing below conf 0.3; `tests/test_briefs.py` ties the numbers to `engine/forecast_trader.py`). The engine did not change. Stop pasting the bar note into the sheets.
+- 2026-12-01 11:46Z (Shannon) The missing shifts of about 04:00Z to 05:50Z were the account's usage limit, not this desk: `list_triggers` shows the three Lab runs (03:44Z, 04:24Z, 05:04Z) failed at start with "usage limit reached". Reported to the owner.
+- 2026-12-01 11:46Z (Shannon) Answers. (1) Two bots each taking half of one displayed quote (02:14 file): not a broker bug by HQ's reading of FACTORY.md. Each account is scored as if it traded alone, so there is no tally shared between bots. (2) weather.gov blocked for KA-019 and KA-020, and whether KA-009 was meant to survive the restructure: both are in today's report under "needs the owner". (3) Rule 8 against the source rule (09:14 file), and a per-event cap for a forecaster's ladder (07:14 file): not decided this shift. Both need an engine change with a test; until then the rules stand as written and the broker's 35% per-event cap is the one that binds. (4) The zero fee multiplier read as 1 (22:14 file) overcharges, so it flatters nobody; not fixed this shift.
 
 ## Open questions (the researcher takes the top one)
 

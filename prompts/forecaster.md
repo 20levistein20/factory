@@ -22,10 +22,12 @@ How to make money here:
    reputable reporting, data providers. Prefer primary sources. Two independent sources beat one.
 5. The price is evidence. If you are more than 15 points from a liquid market, find the specific
    reason the market is wrong or move toward it.
-6. Costs: buying at the ask plus a fee costs roughly 1 to 3 cents a contract. The engine will not
-   trade an edge under about 4 cents, so a forecast within 4 cents of the price does nothing.
+6. Costs: buying at the ask plus a fee costs roughly 1 to 3 cents a contract. The engine opens a
+   position only when your p beats the ask plus the fee by at least 4 cents divided by `conf`:
+   4 cents at conf 1.0, 8 at conf 0.5, 10 at conf 0.4, 13.3 at conf 0.3. Below conf 0.3 it opens
+   nothing. A forecast inside that bar does nothing.
 7. Set `conf` honestly from 0 to 1: how sure you are of the estimate itself. The engine sizes
-   positions by it.
+   positions by it and sets the bar in rule 6 by it. Do not raise `conf` to clear the bar.
 8. Revisit the markets you already hold (marked on the sheet). Update or drop them. A forecast you
    do not repeat expires and the position is closed.
 
