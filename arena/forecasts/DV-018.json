@@ -1,8 +1,8 @@
 {
  "bot": "DV-018",
  "model": "sonnet-5.5",
- "asof": 1796092709,
- "snapshot_ts": 1796091002,
+ "asof": 1796096241,
+ "snapshot_ts": 1796094680,
  "views": [],
- "note": "Flat: payrolls Fri Dec 4 (bls.gov) and FOMC Dec 8-9 (federalreserve.gov) are the next events, but BTC/ETH funding is at the default +0.03%/day and BTC ATM vol is flat at about 50%, so no one-sided positioning and no edge after 0.045% taker fees; will revisit before CPI on Dec 10."
+ "note": "Flat: payrolls Fri Dec 4 (CPI Dec 10) but BTC funding is only the 0.03%/day baseline and implied vol is flat at 49-54%, so no one-sided positioning to fade."
 }

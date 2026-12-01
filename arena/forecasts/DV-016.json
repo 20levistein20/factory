@@ -1,30 +1,8 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796092723,
- "snapshot_ts": 1796091002,
- "views": [
-  {
-   "id": "HL:HYPE",
-   "why": "Team/Hyperliquid Labs HYPE unstaking and distribution is reported to recur on the 6th of each month (about 1.2M HYPE for the Jan 6, 2026 cycle); supply tends to weigh on price into the date. Short collects +0.036%/day funding. Wrong if price rises 10% from entry or the Dec 6 distribution is cancelled. The Dec 2026 size is not verifiable at source, so the weight stays small.",
-   "src": [
-    "https://beincrypto.com/hyperliquid-hype-token-monthly-unlock-schedule",
-    "https://www.theblock.co/news/defi/2025-12-29-hype-tokens-unstaked-for-hyperliquid-labs-first-allocation-383880"
-   ],
-   "expires": 1796135923,
-   "w": -0.2,
-   "stop": 0.1
-  },
-  {
-   "id": "HL:ETH",
-   "why": "Beta hedge for the HYPE short, which rests on the monthly 6th-of-month unlock cited here; ETH funding matches what the short collects. Close it when the HYPE view closes after the unlock date.",
-   "src": [
-    "https://beincrypto.com/hyperliquid-hype-token-monthly-unlock-schedule"
-   ],
-   "expires": 1796135923,
-   "w": 0.2,
-   "stop": 0.08
-  }
- ],
- "note": "Held both views unchanged: HYPE short into the ~Dec 6 unlock with an ETH hedge. The monthly 6th-of-month schedule was confirmed, but the Dec 2026 size could not be, so weights stay small. Fixed the ETH hedge leg by adding a source."
+ "asof": 1796096241,
+ "snapshot_ts": 1796094680,
+ "views": [],
+ "note": "Flat: dropped HYPE short and ETH hedge. The Block (Dec 2025) shows the 6th-of-month HYPE distribution is only stated as \"if any\", non-linear, no schedule or Dec 2026 size at source; ~1.2M HYPE is about $83M at 69, tiny vs float, so the catalyst is too weak. No other verified dated catalyst found."
 }
