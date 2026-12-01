@@ -1,29 +1,29 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796158611,
- "snapshot_ts": 1796156507,
+ "asof": 1796162203,
+ "snapshot_ts": 1796160145,
  "forecasts": [
   {
-   "id": "P:7350592",
-   "why": "Base rate: Israeli governments are sworn in at or near the end of the mandate or its extension, rarely early; Eisenkot's mandate runs to Dec 6 with extension to Dec 20, and the latest article I opened (Nov 11) shows no majority and ultra-Orthodox parties refusing to join, so a swearing-in by Dec 6 needs a deal I could not find; I raised p from 0.10 because the market at 0.27 may reflect newer news I could not verify.",
-   "src": [
-    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
-   ],
-   "expires": 1796201811,
-   "p": 0.15,
-   "conf": 0.45
-  },
-  {
    "id": "P:6935423",
-   "why": "Base rate: swearing-in tends to come late in the mandate or extension (deadline Dec 20 if extended), and the Nov 11 report I opened shows Eisenkot lacking a majority; but the market at 0.68 likely prices coalition progress after that date that I could not confirm, so I moved from 0.40 toward it rather than holding a stale view.",
+   "why": "Base rate: Israeli governments are sworn in at or near the end of the mandate or its extension (Eisenkot's deadline is Dec 6, extendable to Dec 20), and as of mid-November his bloc held only 48 of 120 seats with ultra-Orthodox parties refusing to join; the market at 0.72 looks too confident, but I keep my standing estimate unchanged rather than churn the position.",
    "src": [
     "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
    ],
-   "expires": 1796201811,
+   "expires": 1796205403,
    "p": 0.55,
    "conf": 0.4
+  },
+  {
+   "id": "P:7350592",
+   "why": "Base rate: governments are almost never sworn in before the mandate deadline; Eisenkot lacks a majority (48 seats of 120) and has until Dec 6 with a two-week extension available, so a swearing-in by Dec 6 is unlikely; unchanged from my prior forecast.",
+   "src": [
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
+   ],
+   "expires": 1796205403,
+   "p": 0.15,
+   "conf": 0.45
   }
  ],
- "note": "Could not open any Israeli coalition reporting dated after Nov 14 (i24 page needed JavaScript); Israeli government markets are the only ones I touched, other markets skipped for no verified edge."
+ "note": "Only re-checked the two held Israeli-government markets (Al-Monitor Nov 11 article); no newer coalition news found, forecasts kept unchanged to avoid churn; skipped all other markets for lack of verified edge."
 }
