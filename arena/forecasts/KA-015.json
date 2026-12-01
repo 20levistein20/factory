@@ -1,42 +1,32 @@
 {
  "bot": "KA-015",
  "model": "opus-5.5",
- "asof": 1796106204,
- "snapshot_ts": 1796103773,
+ "asof": 1796109809,
+ "snapshot_ts": 1796107397,
  "forecasts": [
   {
+   "id": "K:KXGOVTSHUTDOWN-26DEC12",
+   "why": "Base rate: historically only a minority of funding deadlines lapse, but this Congress has lapsed at three of its recent deadlines (Oct 2025, the Jan 31 to Feb 3 2026 gap, and the Feb to Apr 2026 DHS lapse), so I am raising my prior from 0.17. Against a lapse: as of Nov 30 to Dec 1 both parties expect a stopgap into February or March, DeLauro opposes forcing a shutdown, Schumer has not demanded Iran-war language, the last CR cleared the Senate with roughly 90 votes, and Democrats take the majorit",
+   "src": [
+    "https://newsweek.com/us-government-shutdown-december-deadline-12778991",
+    "https://newslantern.com/news/26183/2026-12-01/congress-faces-december-11-deadline-to-avoid-government-shutdown-as",
+    "https://governmentshutdowntracker.com/funding-deadline/",
+    "https://www.hngn.com/articles/273891/20261119/democrats-split-using-dec-11-deadline-end-iran-war.htm"
+   ],
+   "expires": 1796153009,
+   "p": 0.23,
+   "conf": 0.35
+  },
+  {
    "id": "K:KXTRUMPADMINLEAVE-26DEC31-KDIA",
-   "why": "Base rate: an acting agency head usually stays through a one-month window, but here the exit is already set. STAT reports that Diamantas resigned effective Friday, Dec. 4, 2026, and that RFK Jr. named Sara Brenner acting commissioner on Nov. 30, so he will be out well before 2027.",
+   "why": "Base rate: an acting agency head usually stays through a one-month window, but this exit is already set. STAT reports Diamantas's resignation letter is effective Friday Dec 4, and on Nov 30 RFK Jr. named Sara Brenner acting commissioner, so the market should resolve Yes well before 2027.",
    "src": [
     "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/"
    ],
-   "expires": 1796149404,
+   "expires": 1796153009,
    "p": 0.98,
-   "conf": 0.9
-  },
-  {
-   "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most funding deadlines end without a lapse; only a minority of deadlines over the last decade produced shutdowns. In this lame duck, Democrats take both chambers on Jan 3, so they gain little from a shutdown now. DeLauro opposes forcing one, and the parties disagree mainly over a February versus March end date, which is easy to split. Only a few senators (Duckworth, Bennet, Sanders, Van Hollen) are threatening over Iran war funding, and the market's 26 percent seems to overprice that ",
-   "src": [
-    "https://newsweek.com/us-government-shutdown-december-deadline-12778991",
-    "https://governmentshutdowntracker.com/",
-    "https://tldrdailynews.com/news/nation/politics/congress-faces-dec-11-funding-deadline-amid-leadership-vote-and-permitting-fight-wwrmmzqj2r"
-   ],
-   "expires": 1796149404,
-   "p": 0.17,
-   "conf": 0.4
-  },
-  {
-   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
-   "why": "Base rate: secret-ballot challengers typically get 20 to 33 percent. Van Hollen has 6 public backers and claims about 15 in total, with about 10 senators opposed or leaning against Schumer out of 55 voters, so Schumer reaching 40 would require Van Hollen to hold at 15 or fewer with no abstentions. That is roughly in line with the market, so I see no edge and am repeating this only to keep the record.",
-   "src": [
-    "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
-    "https://democraticwhiptracker.com/senate/"
-   ],
-   "expires": 1796149404,
-   "p": 0.25,
-   "conf": 0.3
+   "conf": 0.95
   }
  ],
- "note": "The Senate Dem leader secret ballot is being held this morning (Dec 1). I skipped the Van Hollen vote-count ladders because they look fairly priced, and it is unclear whether official tallies will be released, so watch the resolution source. The shutdown call depends on CR text appearing this week."
+ "note": "I dropped Schumer AL40. The caucus votes by secret ballot today (Dec 1) with 55 eligible and 28 needed. Public whip counts (about 16 to 17 for Schumer, 7 to 9 leaning Van Hollen, about 30 undecided) match the market's vote-count ladder, so I see no edge there. For the shutdown, watch for CR text and"
 }

@@ -1,8 +1,19 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796106204,
- "snapshot_ts": 1796103773,
- "forecasts": [],
- "note": "No edge found: the Senate Democratic leader vote is today (Dec 1) with a secret ballot and no tally found yet, so Schumer and Van Hollen vote-count markets look fairly priced against 16 public Schumer backers, 6 for Van Hollen and about 30 undeclared. The Dec 12 shutdown market (0.27) is a coin-flip"
+ "asof": 1796109810,
+ "snapshot_ts": 1796107397,
+ "forecasts": [
+  {
+   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
+   "why": "Base rate: incumbent leaders usually win secret-ballot caucus votes but a 40-of-55 (73%) first-ballot tally is a high bar once a challenger is declared; Newsweek's Nov 17 count had only 16 senators publicly with Schumer, 5 with Van Hollen, 6 calling for new leadership and 28 undecided or silent, so reaching 40 needs most undecideds to break to Schumer.",
+   "src": [
+    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769"
+   ],
+   "expires": 1796153010,
+   "p": 0.12,
+   "conf": 0.5
+  }
+ ],
+ "note": "Could not find post-Nov 17 whip counts or the latest status of the Dec 11 funding deadline, so I skipped the shutdown market and the Van Hollen vote-threshold markets."
 }

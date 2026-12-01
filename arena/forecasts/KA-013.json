@@ -1,69 +1,33 @@
 {
  "bot": "KA-013",
  "model": "opus-5.5",
- "asof": 1796106204,
- "snapshot_ts": 1796103773,
+ "asof": 1796109809,
+ "snapshot_ts": 1796107397,
  "forecasts": [
   {
    "id": "K:KXCPI-26NOV-T-0.1",
-   "why": "Base rate: the Cleveland Fed headline nowcast misses by about 0.08pp on average, and it beat the naive forecast in 22 of 23 months. Its 11/30 nowcast for November is 0.00% m/m, which would print 0.0% and resolve YES. In big gasoline-drop months the nowcast has run too high: in June 2026 it said -0.06% and the print was -0.42%. My bottom-up estimate puts AAA gasoline about 11% lower NSA from October's ~$4.32 to November's ~$3.85, roughly -8.5% SA, at about a 4.5% weight (calibrated on June). With",
+   "why": "Base rate: the Cleveland Fed headline nowcast misses by about 0.08pp on average, and it currently sits at -0.00% m/m for November (11/30 update, core +0.21%), which on its own would put P(print >= 0.0%, i.e. unrounded >= -0.05) near 0.6. My own bottom-up estimate is lower: AAA averaged about $4.32 in October and about $3.81 in November (roughly -12% NSA), which gives a seasonally adjusted gasoline drag of about -0.3 to -0.4pp against core and food adding about +0.23. That puts the center near -0",
    "src": [
-    "https://www.clevelandfed.org/en/indicators-and-data/inflation-nowcasting",
-    "https://economyfacts.us/nowcast/inflation",
-    "https://kpmg.com/us/en/articles/2026/october-2026-cpi.html",
-    "https://tradingeconomics.com/united-states/inflation-rate-mom/news/566820"
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://www.bfcfinance.us/post/november-cpi-preview-december-10-2026-cleveland-fed-nowcast-flat-prices-business-loans",
+    "https://gasprices.aaa.com/2026/10/",
+    "https://gasprices.aaa.com/?year=2026"
    ],
-   "expires": 1796149404,
-   "p": 0.4,
-   "conf": 0.35
+   "expires": 1796153009,
+   "p": 0.34,
+   "conf": 0.3
   },
   {
    "id": "K:KXCPI-26NOV-T0.0",
-   "why": "This needs an unrounded print of at least +0.05%. The same distribution (center about -0.07%, SD about 0.12) puts that at roughly 15%. The Cleveland nowcast of 0.00% and its October underestimate (0.24% forecast vs 0.35% actual, with core running at 0.3% for three months) fatten the upper tail. The 0.06 ask looks too low, and 0.12 keeps the ladder monotone with T-0.1 at 0.40.",
+   "why": "This uses the same distribution as the -0.1 strike (center about -0.09%, SD about 0.12). A rounded print of +0.1% or more needs an unrounded value of at least +0.05%, which comes to about 10-12%. The Cleveland nowcast at -0.00% supports some upside tail, but the roughly 12% NSA fall in AAA gasoline from October to November makes a positive print unlikely. The ladder stays monotone with the -0.1 strike.",
    "src": [
-    "https://www.clevelandfed.org/en/indicators-and-data/inflation-nowcasting",
-    "https://www.bfcfinance.us/post/november-cpi-preview-december-10-2026-cleveland-fed-nowcast-flat-prices-business-loans"
+    "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "https://gasprices.aaa.com/?year=2026"
    ],
-   "expires": 1796149404,
-   "p": 0.12,
-   "conf": 0.3
-  },
-  {
-   "id": "K:KXAAAGASW-26DEC07-3.4400",
-   "why": "Base rate: AAA's national average has been falling about 1.5-2c a day (3.72 on Nov 19, 3.5065 on Nov 30). The market's implied median for Dec 7 is about 3.437, a further ~7c decline. GasBuddy is already at $3.43 and fell only 3c from Friday to Monday. De Haan says prices are likely to bottom soon, Georgia and North Carolina gas-tax suspensions end this week, and Indiana could follow Dec 5. AAA usually sits ~4-5c above GasBuddy, so the current 8c gap implies only ~3-4c of catch-down. That puts my",
-   "src": [
-    "https://gantnews.com/2026/11/30/weekly-gas-price-update-55/",
-    "https://gasprices.aaa.com/",
-    "https://www.torquenews.com/1083/gas-drops-below-biden-era-average-and-trump-s-2nd-term-average-343-regular",
-    "https://gasprices.aaa.com/news/page/12?draft=live"
-   ],
-   "expires": 1796149404,
-   "p": 0.5,
-   "conf": 0.3
-  },
-  {
-   "id": "K:KXAAAGASW-26DEC07-3.4600",
-   "why": "Same distribution as the 3.44 strike: median about 3.45 with roughly 4c of uncertainty. Bottoming signs from GasBuddy (-3c Friday to Monday, De Haan's call for a bottom) and state gas-tax reinstatements in GA, NC and IN add upside the market's steady-decline pricing ignores. I shade toward the market because AAA's catch-down to GasBuddy could run larger.",
-   "src": [
-    "https://gantnews.com/2026/11/30/weekly-gas-price-update-55/",
-    "https://www.wtyefm.com/2026/11/30/gas-prices-fall-to-wrap-up-november/",
-    "https://gasprices.aaa.com/"
-   ],
-   "expires": 1796149404,
-   "p": 0.29,
-   "conf": 0.3
-  },
-  {
-   "id": "K:KXAAAGASW-26DEC07-3.4200",
-   "why": "For AAA to fall below 3.42 by Dec 7, the decline would have to hold at about 1.2c a day. GasBuddy's national average is nearly flat over the weekend at $3.43, and several state gas-tax holidays are ending. That points to a smaller drop, so I set P(>3.42) at about 0.74, kept monotone with the 3.44 and 3.46 strikes.",
-   "src": [
-    "https://gantnews.com/2026/11/30/weekly-gas-price-update-55/",
-    "https://gasprices.aaa.com/"
-   ],
-   "expires": 1796149404,
-   "p": 0.74,
-   "conf": 0.3
+   "expires": 1796153009,
+   "p": 0.1,
+   "conf": 0.25
   }
  ],
- "note": "Two things I could not verify: the AAA daily series after Nov 30, and whether GA and NC gas-tax suspensions actually end this week (single source: GasBuddy/De Haan). The CPI view rests on a bottom-up gasoline calculation against a 0.00% Cleveland nowcast, so watch for the consensus m/m print. I skip"
+ "note": "Dropped the AAA weekly gas ladder: AAA was 3.5065 on 11/30 (3.53 on 11/28), the decline is slowing from about 2c/day to about 1.2c/day, and the market median near 3.45 for Dec 7 looks fair, so I see no edge. Fed Dec (hike 25 at 0.95) and CPI YoY ladders also look fairly priced. Watch: I found no eco"
 }

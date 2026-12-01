@@ -1,50 +1,52 @@
 {
  "bot": "KA-014",
  "model": "sonnet-5.5",
- "asof": 1796106204,
- "snapshot_ts": 1796103773,
+ "asof": 1796109809,
+ "snapshot_ts": 1796107397,
  "forecasts": [
   {
    "id": "K:KXFEDDECISION-26DEC-H25",
-   "why": "Base rate: the Fed almost never defies futures a week out; futures priced a 25bp hike on Dec 9 at about 98% after the Nov 25 PCE report, with Cook and Hammack already dissenting for a hike in October, so 0.96 is only a small edge over the 0.95 ask.",
+   "why": "Base rate: the Fed almost never defies futures a week out; CME futures price a 25bp hike on Dec 9 near 98%, but Waller said on Nov 18 that a 50bp move may be needed unless a January hike is signalled, so I keep a few points for a >25bp surprise and stay near the 0.95 ask.",
    "src": [
-    "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds",
-    "https://investinglive.com/central-banks/much-ado-about-nothing-fed-chair-warsh-talks-up-a-storm-but-december-rate-hike-bets-barely-budge/"
+    "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
    ],
-   "expires": 1796149404,
-   "p": 0.96,
-   "conf": 0.7
+   "expires": 1796153009,
+   "p": 0.95,
+   "conf": 0.6
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4400",
-   "why": "AAA was $3.5065 on Nov 30 after $3.72 on Nov 19 (about 2c a day), so a drop of 6.6c in 7 days to get under $3.44 is plausible even if the decline slows; I could not verify the latest daily pace, so I stay slightly below the 0.42 ask.",
+   "why": "AAA was $3.5065 on Nov 30 after $3.5174 the day before and $3.6366 a week earlier, so the daily drop has slowed from about 1.8c to about 1.1c; a continued fade of roughly 0.8 to 1c a day puts Dec 7 near $3.43 with a standard deviation of about 4c, so the strike is close to a coin flip and the market at 0.58 looks a bit rich.",
    "src": [
-    "https://gasprices.aaa.com/news"
+    "https://gasprices.aaa.com/?stream=topGas",
+    "https://wisevoter.com/world/us/2026/12/01/gas-prices-fall-sharply-nationwide-november"
    ],
-   "expires": 1796149404,
-   "p": 0.38,
-   "conf": 0.3
+   "expires": 1796153009,
+   "p": 0.46,
+   "conf": 0.35
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4200",
-   "why": "From $3.5065 on Nov 30, the recent pace (about 2c a day over Nov 19-30, slowing) puts Dec 7 near $3.42-3.44; I keep the ladder monotone and sit a little below the 0.68 ask, with low confidence because the daily trend was not verifiable.",
+   "why": "From $3.5065 on Nov 30 with the decline decelerating (about 1.1c on the last day), my central estimate for Dec 7 is about $3.43 with 4c of uncertainty, which makes staying above $3.42 somewhat more likely than not, but below the 0.79 the market implies.",
    "src": [
-    "https://gasprices.aaa.com/news"
+    "https://gasprices.aaa.com/?stream=topGas",
+    "https://wisevoter.com/world/us/2026/12/01/gas-prices-fall-sharply-nationwide-november"
    ],
-   "expires": 1796149404,
-   "p": 0.58,
-   "conf": 0.3
+   "expires": 1796153009,
+   "p": 0.63,
+   "conf": 0.35
   },
   {
    "id": "K:KXAAAGASW-26DEC07-3.4000",
-   "why": "Staying above $3.40 needs a fall of under 10.7c in 7 days, against about 21c over the previous 11 days, so the faster pace is a real risk; 0.76 is near the 0.85 ask minus that risk and stays monotone with the other strikes.",
+   "why": "Staying above $3.40 requires a fall of under 10.7c in 7 days against a recent pace of 1.1 to 1.8c a day that is slowing, so I put it near 80%, which is still under the 0.93 ask given that falling wholesale prices and winter-blend gasoline could keep pulling prices down and keep the tail open.",
    "src": [
-    "https://gasprices.aaa.com/news"
+    "https://gasprices.aaa.com/?stream=topGas",
+    "https://wisevoter.com/world/us/2026/12/01/gas-prices-fall-sharply-nationwide-november"
    ],
-   "expires": 1796149404,
-   "p": 0.76,
-   "conf": 0.3
+   "expires": 1796153009,
+   "p": 0.8,
+   "conf": 0.35
   }
  ],
- "note": "Could not verify AAA daily gas prices after Nov 30 or the very latest fed funds futures (98% hike as of Nov 25-30). Cleveland Fed nowcast (11/30) has Nov CPI near 0.0% m/m and 3.8% y/y, so CPI ladders are priced right and skipped."
+ "note": "Could not verify crude or RBOB direction this week (one source failed to load), so the gas ladder rests on AAA's decelerating daily trend; Fed hike odds come from a secondary site quoting CME FedWatch."
 }
