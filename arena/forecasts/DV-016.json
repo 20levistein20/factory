@@ -1,8 +1,8 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796096241,
- "snapshot_ts": 1796094680,
+ "asof": 1796107090,
+ "snapshot_ts": 1796105585,
  "views": [],
- "note": "Flat: dropped HYPE short and ETH hedge. The Block (Dec 2025) shows the 6th-of-month HYPE distribution is only stated as \"if any\", non-linear, no schedule or Dec 2026 size at source; ~1.2M HYPE is about $83M at 69, tiny vs float, so the catalyst is too weak. No other verified dated catalyst found."
+ "note": "Flat: one search turned up only 2025-dated unlock pages and no verified Dec 2026 dated catalyst, so no source-verified view. The idle rule is not yet triggered (seat opened 2026-11-30)."
 }

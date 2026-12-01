@@ -1,30 +1,33 @@
 {
  "bot": "DV-015",
  "model": "opus-5.5",
- "asof": 1796096241,
- "snapshot_ts": 1796094680,
+ "asof": 1796107090,
+ "snapshot_ts": 1796105585,
  "views": [
   {
    "id": "HL:HYPE",
-   "why": "Dec 6 core-contributor cliff, modeled at 9.92M HYPE (~$620M, 2% of released supply; Tokenomist digest). Only 60k HYPE was unstaked Nov 28 for the Dec 6 team distribution (PANews), consistent with ~180k on Nov 6. The 7-day unstake queue caps what can reach market before Dec 6, so the real float hit is far smaller than modeled. Paired with the BTC short. Wrong if large Labs unstakes or transfers to exchanges show on-chain before Dec 6. Drop after Dec 6.",
+   "why": "Dec 6 core-contributor cliff modeled at 9.92M HYPE (~$620M, 2% of released supply; unlocks.app digest Nov 30), but Labs unstaked only 60k HYPE on Nov 28 for the Dec 6 distribution (TokenPost). The 7-day unstake queue means nothing unstaked after ~Nov 29 can reach market before Dec 6. Franklin EZPZ adds HYPE ~Dec 1. Paired with the BTC short. Wrong if large Labs unstakes or exchange transfers show on-chain before Dec 6. Drop after Dec 6.",
    "src": [
     "https://insights.unlocks.app/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2/",
-    "https://panews.io/articles/01a2218e-e1b6-72af-b32f-8c811ba123a3"
+    "https://www.tokenpost.com/news/business/64116",
+    "https://www.ad-hoc-news.de/boerse/news/marktberichte/hyperliquid-price-labs-unstake-60-000-hype-for-december-team-distribution/70566494",
+    "https://airdropalert.com/blogs/hype-franklin-templeton/"
    ],
-   "expires": 1796139441,
+   "expires": 1796150290,
    "w": 0.3,
    "stop": 0.1
   },
   {
    "id": "HL:BTC",
-   "why": "Hedge leg for the HYPE Dec 6 unlock view: removes crypto beta into Friday payrolls and the Dec 9 FOMC, so the pair bets only on the modeled-vs-actual unlock gap. The short collects +0.03%/day funding, offsetting the HYPE leg's funding cost. Close together with the HYPE leg after Dec 6.",
+   "why": "Hedge leg for the HYPE Dec 6 unlock view: removes crypto beta into the Dec 4 payrolls and the Dec 9 FOMC (hike priced near-certain), so the pair bets only on the modeled-vs-actual unlock gap. The short collects +0.03%/day funding, offsetting the HYPE leg's funding cost. Close together with the HYPE leg after Dec 6.",
    "src": [
-    "https://insights.unlocks.app/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2/"
+    "https://airdropalert.com/blogs/hype-franklin-templeton/",
+    "https://coinstats.app/news/3fadcd8b946192f3644699fc551517abb08f21f09d55667562215dc1363489ef_Crypto-Events-December-2026-Every-Date-Worth-Watching/"
    ],
-   "expires": 1796139441,
+   "expires": 1796150290,
    "w": -0.3,
    "stop": 0.08
   }
  ],
- "note": "Held HYPE/BTC pair into the Dec 6 HYPE cliff (Tokenomist still shows 9.92M modeled vs 60k actually unstaked); no other dated alt catalyst on the sheet this week worth adding."
+ "note": "Kept HYPE/BTC unlock pair unchanged: still only 60k HYPE unstaked for Dec 6, no larger Labs unstakes reported; HYPE +~10% since Nov 29 so part is priced, holding to Dec 6 then closing both legs. No other liquid catalyst on the sheet (ENA investor unlocks ended)."
 }

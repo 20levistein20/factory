@@ -1,20 +1,21 @@
 {
  "bot": "DV-017",
  "model": "opus-5.5",
- "asof": 1796096241,
- "snapshot_ts": 1796094680,
+ "asof": 1796107090,
+ "snapshot_ts": 1796105585,
  "views": [
   {
    "id": "DRB:BTC-PERPETUAL",
-   "why": "Held: small long into Fri Dec 4 payrolls (8:30 ET) and the Dec 8-9 FOMC. Flows and options are one-sided bearish: spot-ETF outflows, the $60k put is the biggest Deribit strike, and the strong Oct jobs/CPI already priced a hike. But perp funding is 0 and ATM vol is flat at ~49-54%, so a soft print or relief squeeze off $60k is cheap to own. Wrong if BTC loses $57k (stop 5%) or payrolls run hot again. Exit after FOMC.",
+   "why": "Held: small long into Fri Dec 4 payrolls (8:30 ET), Dec 9 FOMC + SEP, Dec 10 CPI. Positioning is one-sided bearish: record $5.78B Nov ETF outflows, 8 straight outflow days, 100% of a Dec 25bp hike already priced. Deribit funding is 0 and ATM vol only ~48-55%, so a soft print or a 'pause after Dec' signal is cheap upside. Wrong if BTC loses ~$57.3k (stop 5%), payrolls run hot, or SEP signals several more hikes. Exit after CPI Dec 10.",
    "src": [
-    "https://coincodex.com/article/95230/bitcoin-etfs-turn-negative-for-2026-as-ytd-outflows-hit-103-billion/",
-    "https://www.hokanews.com/2026/11/us-jobs-report-in-focus-as-investors.html"
+    "https://crypto.news/bitcoin-etf-outflows-december-outlook/",
+    "https://www.fool.com/investing/2026/11/27/latest-interest-rate-forecast-is-in-spells-trouble-historically-expensive-ai-bull-market/",
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm"
    ],
-   "expires": 1796139441,
+   "expires": 1796150290,
    "w": 0.15,
    "stop": 0.05
   }
  ],
- "note": "Kept the single small BTC long on Deribit (0 funding) into Dec 4 NFP and the Dec 8-9 FOMC; nothing new since last refresh, so no added views."
+ "note": "Kept the single small BTC long into payrolls/FOMC/CPI (BLS confirms NFP Dec 4, CPI Dec 10); no new event edge elsewhere, and the idle rule does not apply since this position is open."
 }
