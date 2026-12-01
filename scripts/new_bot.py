@@ -73,4 +73,6 @@ if __name__ == "__main__":
     bot["seated"] = int(time.time())
     r["bots"].append(bot)
     save_roster(r)
+    import subprocess, sys                      # every seat gets its worker card (validate.py requires one)
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "roster.py")], check=False, capture_output=True)
     out({"seated": bot["id"], "desk": bot["desk"], "species": bot["species"], "model": bot["model"], "name": bot["name"]})
