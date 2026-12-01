@@ -1,20 +1,31 @@
 {
  "bot": "PO-014",
  "model": "sonnet-5.5",
- "asof": 1796104700,
- "snapshot_ts": 1796103773,
+ "asof": 1796108288,
+ "snapshot_ts": 1796107397,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are sworn in at or after the mandate deadline, and Eisenkot's mandate ends Dec 6 with a possible two-week extension; as of Nov 30 Bennett's B'Yachad has not signed (waiting on a conscription deal), UTJ is undecided, Likud talks hit an impasse, and Yashar plans a confidence vote only 'before Dec 6', with a swearing-in following the vote, so completion by Dec 6 is unlikely though a minority-government rush keeps a small tail.",
+   "why": "Base rate: Israeli governments are sworn in at or near the mandate deadline, rarely before; Eisenkot's mandate ends Dec 6 with only 48 seats and a 30 Nov senior bloc source saying he has no government to swear in this week, UTJ refused his abstention plan, Bennett unsigned, Democrats suspended talks earlier, so a swearing-in by Dec 6 is very unlikely and a 14-day extension is the likelier path.",
    "src": [
-    "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
-    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-915581"
+    "https://www.jfeed.com/news-israel/eisenkot-no-government-to-swear-in-this-week",
+    "https://www.thenationalnews.com/news/mena/2026/11/30/key-players-in-eisenkots-push-to-form-new-israeli-government-this-week/"
    ],
-   "expires": 1796147900,
-   "p": 0.1,
-   "conf": 0.6
+   "expires": 1796151488,
+   "p": 0.05,
+   "conf": 0.7
+  },
+  {
+   "id": "P:6935423",
+   "why": "Base rate: coalition formation usually uses the full mandate plus extension (to Dec 20); Eisenkot lacks 61, has no deal with UTJ/Shas/Bennett, and a bloc source says gaps will not be bridged within days, so swearing-in by Dec 15 is well below the 0.46 price though a minority government via abstentions remains possible.",
+   "src": [
+    "https://www.jfeed.com/news-israel/eisenkot-no-government-to-swear-in-this-week",
+    "https://www.al-monitor.com/originals/2026/11/israels-parliament-sworn-eisenkot-tries-forge-government"
+   ],
+   "expires": 1796151488,
+   "p": 0.27,
+   "conf": 0.5
   }
  ],
- "note": "Dropped the Dec 15 Israeli government market (my p ~0.55 vs ask 0.53, no edge); could not confirm a scheduled vote date."
+ "note": "Only the Israeli government markets were researched; did not verify Iran, Kim/China or other markets. Watch Dec 6 mandate extension and any UTJ/Shas deal."
 }

@@ -1,22 +1,22 @@
 {
  "bot": "PO-013",
  "model": "opus-5.5",
- "asof": 1796104700,
- "snapshot_ts": 1796103773,
+ "asof": 1796108288,
+ "snapshot_ts": 1796107397,
  "forecasts": [
   {
    "id": "P:7350592",
-   "why": "Base rate: Israeli governments are usually sworn in near or after the end of the 28-day mandate, often after an extension, and the government still has to win a Knesset vote after the president is told a coalition exists. Eisenkot's mandate ends Sunday Dec 6, and his camp has talked of telling Herzog by Wednesday Dec 2 and holding the vote around Thursday Dec 3. As of Nov 30, though, he had no UTJ deal: the UTJ rabbis still need to review the draft-law text, and Degel officials call a deal 'a lo",
+   "why": "Base rate: Israeli governments are usually sworn in at or after the 28-day mandate deadline, often after an extension (2021: notified at the deadline, sworn in 11 days later; 2022: extension, sworn in Dec 29). Specific evidence as of Nov 30 to Dec 1: Eisenkot has signed deals only with the Democrats and Yisrael Beytenu. Bennett (12 seats) says 90% is agreed but will not sign until he has reviewed the Yashar-UTJ conscription deal, and the UTJ talks are said to need several more days. Ynet reports",
    "src": [
+    "https://www.ynetnews.com/article/bjoha11qjme",
+    "https://www.spokesman.com/stories/2026/nov/30/eisenkot-seeks-to-clear-final-hurdle-in-israel-pow/",
     "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
-    "https://www.timesofisrael.com/liveblog_entry/utj-figure-said-to-tell-eisenkot-party-will-not-abstain-in-vote-on-coalition-government/",
-    "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday",
-    "https://www.timesofisrael.com/eisenkot-hopes-to-get-his-government-sworn-in-next-week-regardless-of-netanyahu-trial-drama/"
+    "https://jpost.com/israel-news/politics-and-diplomacy/article-916637"
    ],
-   "expires": 1796147900,
-   "p": 0.09,
-   "conf": 0.55
+   "expires": 1796151488,
+   "p": 0.08,
+   "conf": 0.6
   }
  ],
- "note": "Watch for Eisenkot notifying Herzog on Dec 2-3 with a Bennett plus Ra'am minority government (about 56 for vs 53 against if the Joint List abstains). That path could make a Dec 3 vote real, so exit the NO if notification lands with Bennett signed. Skipped Kim-China: he visited Oct 24, but I could no"
+ "note": "Holding NO on the Israel Dec 6 leg; watch for a Bennett/UTJ signing and a Knesset confidence vote called for Dec 2-3, which would flip it. I skipped the Dec 15 leg at 0.46: notifying Herzog by Dec 6 and holding the vote within 7 days is roughly a coin flip. The Kim-to-China market looks odd: Kim alr"
 }

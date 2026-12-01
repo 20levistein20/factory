@@ -1,8 +1,8 @@
 {
  "bot": "PO-015",
  "model": "opus-5.5",
- "asof": 1796104700,
- "snapshot_ts": 1796103773,
+ "asof": 1796108288,
+ "snapshot_ts": 1796107397,
  "forecasts": [],
- "note": "No edge found. Fed Dec legs match CME/Kalshi (~95-96% +25bp, Nov 30). Huang testimony ~95%: Dec 1 House session is closed-door and likely does not count, but the public Senate Banking hearing on Dec 3 is set, so watch for a postponement. Apple leads by about $1.25T (Nov 13 data), consistent with 93%"
+ "note": "No edge clears the bar. Fed Dec legs match futures (CME FedWatch 95.9% +25bp / 4.1% +50bp, ~100% hike, range 3.75-4.00 per CFO Dive 11/30); Huang testimony at 95% is fair: today's Dec 1 House session is a closed-door transcribed interview (likely does NOT count as public), so YES depends on the publ"
 }
