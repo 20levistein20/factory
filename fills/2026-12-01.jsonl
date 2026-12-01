@@ -1742,3 +1742,10 @@
 {"ts":1796152024.6063964,"bot":"PO-010","inst":"P:7426870:Y","side":"settle","qty":463.0,"px":1.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Hersonissos 5: Pavlos Tsitsipas vs Dimitris Sakellaridis [Y=Pavlos Tsi","pnl":13.2163}
 {"ts":1796152144.613171,"bot":"DV-008","inst":"HL:WLFI","side":"buy","qty":209526.470177,"px":0.014487,"fee":1.36593,"maker":false,"tag":"normalised","kind":"perp","title":"WLFI perp (Hyperliquid)"}
 {"ts":1796152384.6121702,"bot":"KA-006","inst":"K:KXISRPLTOTAL-26DEC01ITIRGG-3:N","side":"buy","qty":263.0,"px":0.95,"fee":0.88,"maker":false,"tag":"fade longshot","kind":"binary","title":"Will over 2.5 goals be scored? [Over 2.5 goals scored]"}
+{"ts":1796152398.4258811,"bot":"PO-010","inst":"P:7502736:N","side":"settle","qty":471.0,"px":1.0,"fee":0.0,"maker":false,"tag":"settlement","kind":"binary","title":"Counter-Strike: Iberian Soul vs B8 - Map 2 Winner [Y=Iberian Soul, N=B","pnl":22.4314}
+{"ts":1796152398.4258811,"bot":"DV-008","inst":"HL:TRUMP","side":"buy","qty":3425.322265,"px":0.87625,"fee":1.35065,"maker":false,"tag":"fade","kind":"perp","title":"TRUMP perp (Hyperliquid)"}
+{"ts":1796152638.4280598,"bot":"DV-002","inst":"HL:VVV","side":"buy","qty":118.687318,"px":25.2821,"fee":1.3503,"maker":false,"tag":"carry+mom","kind":"perp","title":"VVV perp (Hyperliquid)"}
+{"ts":1796152638.4280598,"bot":"DV-002","inst":"HL:XMR","side":"sell","qty":2.285364,"px":391.225,"fee":0.40234,"maker":false,"tag":"carry+mom","kind":"perp","title":"XMR perp (Hyperliquid)"}
+{"ts":1796152638.4280598,"bot":"DV-002","inst":"HL:BTC","side":"sell","qty":0.03729,"px":60781.0,"fee":1.01994,"maker":false,"tag":"carry+mom","kind":"perp","title":"BTC perp (Hyperliquid)"}
+{"ts":1796152638.4280598,"bot":"DV-002","inst":"HL:ETH","side":"sell","qty":1.013803,"px":1691.4,"fee":0.77164,"maker":false,"tag":"carry+mom","kind":"perp","title":"ETH perp (Hyperliquid)"}
+{"ts":1796152638.4280598,"bot":"DV-002","inst":"HL:ENA","side":"sell","qty":10259.704942,"px":0.109582,"fee":0.50593,"maker":false,"tag":"carry+mom","kind":"perp","title":"ENA perp (Hyperliquid)"}

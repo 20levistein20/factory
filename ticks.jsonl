@@ -538,3 +538,7 @@
 {"ts":1796152144,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":1,"bots":49,"errs":0,"ms":1458,"f":1}
 {"ts":1796152264,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":0,"bots":49,"errs":0,"ms":1823,"f":1}
 {"ts":1796152384,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":1,"bots":49,"errs":0,"ms":1629,"f":1}
+{"ts":1796152398,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":2,"bots":49,"errs":0,"ms":11662,"f":1}
+{"ts":1796152518,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":0,"bots":49,"errs":0,"ms":1371,"f":1}
+{"ts":1796152638,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":5,"bots":49,"errs":0,"ms":1217,"f":1}
+{"ts":1796152758,"n":41,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":0,"bots":49,"errs":0,"ms":1575,"f":1}
