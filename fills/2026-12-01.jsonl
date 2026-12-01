@@ -1725,3 +1725,5 @@
 {"ts":1796151184.631052,"bot":"PO-011","inst":"P:6618795:Y","side":"buy","qty":44.0,"px":0.84,"fee":0.29568,"maker":false,"tag":"fade","kind":"binary","title":"Will Joy O'Donnell win the 2026 Brantford\u2014Brant South by-election?"}
 {"ts":1796151184.631052,"bot":"PO-023","inst":"P:7468911:N","side":"sell","qty":214.0,"px":0.95,"fee":0.0,"maker":true,"tag":"exit at curve","kind":"binary","title":"Will Bitcoin dip to $52,000 November 30-December 6?"}
 {"ts":1796151184.631052,"bot":"PO-023","inst":"P:7468911:N","side":"sell","qty":2.0,"px":0.95,"fee":0.00095,"maker":false,"tag":"back on curve","kind":"binary","title":"Will Bitcoin dip to $52,000 November 30-December 6?"}
+{"ts":1796151304.6249936,"bot":"KA-002","inst":"K:KXBTCD-26DEC0117-T60499.99:N","side":"sell","qty":11.0,"px":0.26,"fee":0.15,"maker":false,"tag":"model fair reached","kind":"binary","title":"Bitcoin price on Dec 1, 2026? [$60,500 or above]"}
+{"ts":1796151424.5949192,"bot":"PO-001","inst":"P:7350110:N","side":"buy","qty":10.0,"px":0.78,"fee":0.01716,"maker":false,"tag":"chain edge","kind":"binary","title":"Will the price of Bitcoin be above $62,000 on December 2?"}
