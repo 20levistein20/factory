@@ -1,20 +1,19 @@
 {
  "bot": "KA-024",
  "model": "sonnet-5.5",
- "asof": 1796160101,
- "snapshot_ts": 1796158328,
+ "asof": 1796163676,
+ "snapshot_ts": 1796161974,
  "forecasts": [
   {
    "id": "K:KXGOVTSHUTDOWN-26DEC12",
-   "why": "Base rate: most funding deadlines end in another stopgap (2025 was the exception); NerdWallet (Nov 30) says another stopgap is the most likely outcome, and Newsweek (Nov 19) reports Jeffries floating an extension into 2027, Shaheen/Coons/Warner/Booker warning against a shutdown, and Democrats taking control of Congress Jan 3, which removes the incentive to force a fight now. Only Van Hollen/Sanders/Bennet-type Iran-war-funding demands keep tail risk alive, and Republicans need 7 Democratic Senat",
+   "why": "Base rate: most funding deadlines end in another stopgap (the 2025 shutdown was the exception); NerdWallet (Nov 30) calls another stopgap the most likely outcome, though some Senate Democrats want Iran war funding limits and there is a Dec 11 to 12 lapse risk, so I keep a modest premium over the bare base rate and sit slightly below the 0.22 to 0.23 market.",
    "src": [
-    "https://www.nerdwallet.com/finance/news/government-shutdown-news",
-    "https://newsweek.com/democrats-weigh-shutdown-over-iran-war-but-some-warn-against-the-risk-12742468"
+    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
    ],
-   "expires": 1796203301,
-   "p": 0.13,
+   "expires": 1796206876,
+   "p": 0.15,
    "conf": 0.5
   }
  ],
- "note": "Could not confirm the outcome of Huang's Dec 1 closed-door House session (he gave an opening statement; Senate Banking Dec 3), so I skipped the Fifth Amendment market (est ~8% vs 12-14% ask, inside the bar); Israel PM markets look fairly priced after Herzog tasked Eisenkot with 67 recommendations, b"
+ "note": "Only the shutdown market (held) was researched; I could not verify the latest Senate vote counts or whether a CR is already moving, and I skipped the other 18 markets as having no identifiable edge over the price."
 }

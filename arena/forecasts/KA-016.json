@@ -1,8 +1,8 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796160101,
- "snapshot_ts": 1796158328,
+ "asof": 1796163675,
+ "snapshot_ts": 1796161974,
  "forecasts": [],
- "note": "No edge found. Shutdown (Dec 12): NerdWallet Nov 30 update says funding lapses after Dec 11 and another stopgap is the most likely outcome, but Senate Democrats are threatening to withhold votes over Iran war funding, so the 0.24 price looks roughly fair. Huang Fifth Amendment: I found no date or st"
+ "note": "No edge found. Only verified source was a NerdWallet Nov 30 update: the shutdown deadline is Dec 11 and another stopgap is called most likely. Some Senate Democrats are tying their votes to Iran war funding limits, so I put the Dec 12 shutdown near 15%. That is too close to the 22-23c market to clea"
 }

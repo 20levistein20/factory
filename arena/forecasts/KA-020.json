@@ -1,8 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796160101,
- "snapshot_ts": 1796158328,
+ "asof": 1796163675,
+ "snapshot_ts": 1796161974,
  "forecasts": [],
- "note": "No edge: NWS point-forecast fetches for NYC and Chicago were blocked (permission not granted) and web search returned only link lists with no forecast data, so I opened no source and skipped all markets. Day-of Dec 1 markets are already priced near-certain; Dec 2 NYC/Chicago bucket prices looked coh"
+ "note": "No edge: NWS point-forecast pages (forecast.weather.gov) were blocked (permission request unanswered) and web search returned only titles with no usable Dec 2 NYC/Chicago forecast data, so I could not verify any forecast; Dec 1 markets are near-settled and the Violent Night 2 RT market is at 1c, so "
 }
