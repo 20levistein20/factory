@@ -1,16 +1,16 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796114213,
- "snapshot_ts": 1796112838,
+ "asof": 1796117834,
+ "snapshot_ts": 1796116480,
  "views": [
   {
    "id": "HL:WLFI",
-   "why": "Positioning/funding view, not a verified dated catalyst: funding -0.476%/day means shorts pay longs, so a long collects carry and a crowded short can squeeze. Hedged with a BTC short. Wrong if price drops >12% (an unlock/news driving the shorts) or funding normalizes.",
+   "why": "Carry/positioning view, not a verified dated catalyst: funding -0.46%/day means shorts pay longs, so the long collects carry and a crowded short can squeeze. Thin liquidity ($25m), so small size. Wrong if price falls >12% (unlock/news driving shorts) or funding normalizes toward zero.",
    "src": [
-    "https://tokenomist.ai/research/december-unlocks-least-dilutive-month-of-2025-except-these"
+    "https://www.theblock.co/amp/post/376706/world-liberty-financial-distribute-wlfi"
    ],
-   "expires": 1796157413,
+   "expires": 1796161034,
    "w": 0.15,
    "stop": 0.12
   },
@@ -18,12 +18,12 @@
    "id": "HL:BTC",
    "why": "Beta hedge for the WLFI long (pays 0.03%/day funding, small vs WLFI carry). Close together with the WLFI view.",
    "src": [
-    "https://tokenomist.ai/research/december-unlocks-least-dilutive-month-of-2025-except-these"
+    "https://www.theblock.co/amp/post/376706/world-liberty-financial-distribute-wlfi"
    ],
-   "expires": 1796157413,
+   "expires": 1796161034,
    "w": -0.08,
    "stop": 0.07
   }
  ],
- "note": "Searched Dec 2026 unlocks; found no verifiable dated catalysts, so only a small funding-carry pair (long WLFI vs short BTC); otherwise flat."
+ "note": "Searches (token unlock calendars, WLFI news) returned only stale 2025 items and nothing I could verify for a dated catalyst, so I opened no new alt views; held the WLFI funding-carry long and its BTC hedge unchanged."
 }

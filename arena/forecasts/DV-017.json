@@ -1,19 +1,19 @@
 {
  "bot": "DV-017",
  "model": "opus-5.5",
- "asof": 1796114193,
- "snapshot_ts": 1796112838,
+ "asof": 1796117818,
+ "snapshot_ts": 1796116480,
  "views": [
   {
    "id": "DRB:BTC-PERPETUAL",
-   "why": "Held: small long into Fri Dec 4 payrolls, Dec 9 FOMC+SEP, Dec 10 CPI. Positioning bearish: BTC ETFs saw heavy Nov outflows, now negative YTD; market prices another Fed hike. Deribit funding 0 (HL pays 0.03%/d, so use DRB), ATM vol ~47-52%, so a soft print or 'pause after Dec' signal is cheap upside. Wrong if BTC loses ~$57.5k (5% stop), payrolls run hot, or SEP signals several more hikes. Exit after CPI Dec 10.",
+   "why": "Held: small long into Fri Dec 4 payrolls, Dec 9 FOMC+SEP, Dec 10 CPI. Positioning bearish: heavy Nov BTC ETF outflows; futures lean to a Dec 9 hike (core PCE 3.1%, 2 dissents for hike in Oct). Deribit funding ~0 vs HL 0.03%/d, so use DRB. ATM vol ~48-49%, so a soft payrolls or 'one and done' SEP is cheap upside vs a priced hike. Wrong if BTC loses ~$57.8k (5% stop), payrolls run hot, or SEP signals several more hikes. Exit after CPI Dec 10.",
    "src": [
-    "https://beincrypto.com/fed-hike-odds-bitcoin-etf-outflows/"
+    "https://cryptoticker.io/en/fed-rate-hike-december-core-inflation/"
    ],
-   "expires": 1796157393,
+   "expires": 1796161018,
    "w": 0.15,
    "stop": 0.05
   }
  ],
- "note": "Unchanged from 07:38 filing: kept the small DRB BTC long into payrolls/FOMC/CPI; no new event edge found, so no new views."
+ "note": "Kept the single small DRB BTC long into payrolls/FOMC/CPI unchanged; reason still holds (hike priced, bearish positioning). Web search available, but results were mostly 2025-dated, so I found no fresh 2026 flow data."
 }
