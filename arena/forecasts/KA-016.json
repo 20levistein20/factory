@@ -1,19 +1,42 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796109810,
- "snapshot_ts": 1796107397,
+ "asof": 1796113389,
+ "snapshot_ts": 1796112838,
  "forecasts": [
   {
-   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
-   "why": "Base rate: incumbent leaders usually win secret-ballot caucus votes but a 40-of-55 (73%) first-ballot tally is a high bar once a challenger is declared; Newsweek's Nov 17 count had only 16 senators publicly with Schumer, 5 with Van Hollen, 6 calling for new leadership and 28 undecided or silent, so reaching 40 needs most undecideds to break to Schumer.",
+   "id": "K:KXGOVTSHUTDOWN-26DEC12",
+   "why": "Base rate: most funding deadlines end in a last-minute stopgap, and the shutdown must still be in force at 10am ET Dec 12, a day after the Dec 11 deadline; reporting says both parties expect another CR and the fight is over its length, though Iran war demands and the lame-duck handover add real risk, so I sit below the 27% price.",
    "src": [
-    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769"
+    "https://newslantern.com/news/26183/2026-12-01/congress-faces-december-11-deadline-to-avoid-government-shutdown-as",
+    "https://www.nerdwallet.com/finance/news/government-shutdown-news"
    ],
-   "expires": 1796153010,
-   "p": 0.12,
-   "conf": 0.5
+   "expires": 1796156589,
+   "p": 0.17,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXSCHUMERVOTES-27JAN03-AL40",
+   "why": "Incumbent leaders usually win secret ballots, but 40 of 55 is a very high bar: the Nov 25 whip count had Schumer leaning 16, Van Hollen 9, 30 undecided, and Axios noted neither side had a clear majority, so a 40+ tally would mean a near-landslide against a visible insurgency, and the 22-25 cent price looks too high.",
+   "src": [
+    "https://whipcount.dropsitenews.com/",
+    "https://www.axios.com/2026/11/13/democrats-schumer-van-hollen-senate-leader"
+   ],
+   "expires": 1796156589,
+   "p": 0.13,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXVANHOLLENVOTES-27JAN03-AL20",
+   "why": "Van Hollen's public base is about 5 to 9 senators plus some undecideds; 20 votes would need most of the 30 undecided, which is unlikely against an incumbent with the stronger public base, although secret ballots can hide protest votes, so I shade below the 15-20 cent price.",
+   "src": [
+    "https://whipcount.dropsitenews.com/",
+    "https://www.axios.com/2026/11/13/democrats-schumer-van-hollen-senate-leader"
+   ],
+   "expires": 1796156589,
+   "p": 0.11,
+   "conf": 0.35
   }
  ],
- "note": "Could not find post-Nov 17 whip counts or the latest status of the Dec 11 funding deadline, so I skipped the shutdown market and the Van Hollen vote-threshold markets."
+ "note": "The Senate Dem leader vote was scheduled for Dec 1 (today), so results may be public soon; I could not find a tally yet. Skipped Israel PM, Hormuz and Huang markets as unverified or no edge."
 }

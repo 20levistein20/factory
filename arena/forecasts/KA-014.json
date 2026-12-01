@@ -1,52 +1,19 @@
 {
  "bot": "KA-014",
  "model": "sonnet-5.5",
- "asof": 1796109809,
- "snapshot_ts": 1796107397,
+ "asof": 1796113389,
+ "snapshot_ts": 1796112838,
  "forecasts": [
   {
    "id": "K:KXFEDDECISION-26DEC-H25",
-   "why": "Base rate: the Fed almost never defies futures a week out; CME futures price a 25bp hike on Dec 9 near 98%, but Waller said on Nov 18 that a 50bp move may be needed unless a January hike is signalled, so I keep a few points for a >25bp surprise and stay near the 0.95 ask.",
+   "why": "Base rate: the Fed almost never defies futures a week out; CME FedWatch priced a 25bp hike on Dec 9 at 98.1% (0% for 50bp) on Nov 25 after the October PCE report, up from 86% on Oct 28, and the market ask of 0.95 already reflects that, so I see no edge beyond a small allowance for a surprise hold or 50bp move.",
    "src": [
     "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
    ],
-   "expires": 1796153009,
-   "p": 0.95,
+   "expires": 1796156589,
+   "p": 0.96,
    "conf": 0.6
-  },
-  {
-   "id": "K:KXAAAGASW-26DEC07-3.4400",
-   "why": "AAA was $3.5065 on Nov 30 after $3.5174 the day before and $3.6366 a week earlier, so the daily drop has slowed from about 1.8c to about 1.1c; a continued fade of roughly 0.8 to 1c a day puts Dec 7 near $3.43 with a standard deviation of about 4c, so the strike is close to a coin flip and the market at 0.58 looks a bit rich.",
-   "src": [
-    "https://gasprices.aaa.com/?stream=topGas",
-    "https://wisevoter.com/world/us/2026/12/01/gas-prices-fall-sharply-nationwide-november"
-   ],
-   "expires": 1796153009,
-   "p": 0.46,
-   "conf": 0.35
-  },
-  {
-   "id": "K:KXAAAGASW-26DEC07-3.4200",
-   "why": "From $3.5065 on Nov 30 with the decline decelerating (about 1.1c on the last day), my central estimate for Dec 7 is about $3.43 with 4c of uncertainty, which makes staying above $3.42 somewhat more likely than not, but below the 0.79 the market implies.",
-   "src": [
-    "https://gasprices.aaa.com/?stream=topGas",
-    "https://wisevoter.com/world/us/2026/12/01/gas-prices-fall-sharply-nationwide-november"
-   ],
-   "expires": 1796153009,
-   "p": 0.63,
-   "conf": 0.35
-  },
-  {
-   "id": "K:KXAAAGASW-26DEC07-3.4000",
-   "why": "Staying above $3.40 requires a fall of under 10.7c in 7 days against a recent pace of 1.1 to 1.8c a day that is slowing, so I put it near 80%, which is still under the 0.93 ask given that falling wholesale prices and winter-blend gasoline could keep pulling prices down and keep the tail open.",
-   "src": [
-    "https://gasprices.aaa.com/?stream=topGas",
-    "https://wisevoter.com/world/us/2026/12/01/gas-prices-fall-sharply-nationwide-november"
-   ],
-   "expires": 1796153009,
-   "p": 0.8,
-   "conf": 0.35
   }
  ],
- "note": "Could not verify crude or RBOB direction this week (one source failed to load), so the gas ladder rests on AAA's decelerating daily trend; Fed hike odds come from a secondary site quoting CME FedWatch."
+ "note": "Could not retrieve a current AAA national average (search and fetch returned stale pages), so I did not repeat my gas forecasts (3.40/3.42/3.44): those held positions will expire and close; FedWatch data is from Nov 25, not Dec 1."
 }

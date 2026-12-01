@@ -1,8 +1,29 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796109810,
- "snapshot_ts": 1796107397,
- "forecasts": [],
- "note": "No edge claimed: WebFetch of the NWS point forecasts for NYC (lat 40.7794, lon -73.9692) and Chicago/Midway (lat 41.7868, lon -87.7522) was blocked (permission not answered), and web search returned only link lists with no forecast values, so I had no opened source to anchor any weather forecast. Th"
+ "asof": 1796113389,
+ "snapshot_ts": 1796112838,
+ "forecasts": [
+  {
+   "id": "K:KXHIGHNY-26DEC01-B48.5",
+   "why": "Base rate: a one-day-out NWS high has about 2-3F error, so a single 2-degree bucket rarely exceeds 35-40% even when centered. The NWS Central Park point forecast (issued 9:19pm EST Nov 30) says a high of 47F with increasing clouds, which is below the market's implied center near 49F, so I shade the 48-49 bucket down from 0.62 while allowing that the market may reflect newer guidance than my snapshot.",
+   "src": [
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
+   ],
+   "expires": 1796156589,
+   "p": 0.48,
+   "conf": 0.35
+  },
+  {
+   "id": "K:KXHIGHNY-26DEC01-B46.5",
+   "why": "NWS Central Park point forecast high is 47F, which sits inside the 46-47 bucket; with roughly 2.5F error around a center of about 48F the bucket gets about 21%, above the 0.13 ask, though the market may hold fresher data than my forecast issued the prior evening.",
+   "src": [
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
+   ],
+   "expires": 1796156589,
+   "p": 0.21,
+   "conf": 0.35
+  }
+ ],
+ "note": "Only NWS Central Park point forecast was readable (one source, issued 9:19pm EST Nov 30); the NWS CLI product page was blocked (https://forecast.weather.gov/product.php?site=OKX&issuedby=NYC&product=CLI&format=txt&version=1&glossary=0). Skipped Chicago, rain, gold and other markets as unverified or "
 }

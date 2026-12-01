@@ -1,51 +1,53 @@
 {
  "bot": "KA-019",
  "model": "opus-5.5",
- "asof": 1796109810,
- "snapshot_ts": 1796107397,
+ "asof": 1796113389,
+ "snapshot_ts": 1796112838,
  "forecasts": [
   {
-   "id": "K:KXHIGHNY-26DEC01-B48.5",
-   "why": "Base rate: a 2 F bucket next to the forecast mean holds about 30-40% with a 2-2.5 F same-day error. Specific evidence: the NWS OKX update at 2:04 am EST Dec 1 (after the 06:43Z snapshot) raised the Tuesday high from 'near 47' (9:19 pm) to 'near 51', and the Central Park tabular hourly forecast now peaks at 50 F at 2-3 pm; I blend this with the market-implied mean near 48.7 to get a mean near 50, which puts 48-49 near 0.35-0.40, well under the 0.70 price. Market is likely priced off the older 47-",
+   "id": "K:KXHIGHNY-26DEC01-B46.5",
+   "why": "Base rate: a 2 F bucket just below the forecast mean holds about 20-30% with a 2 F same-day error. Specific evidence: the NWS Central Park point forecast (9:19 pm Nov 30) says a high near 47, and AccuWeather's hourly peaks at 48, so the mean is about 47.5-48.3 rather than the 50 I used last run. The market at 0.13 prices this bucket as a tail; I shade toward the market because it has 61% on 48-49.",
    "src": [
-    "https://forecast.weather.gov/MapClick.php?&FcstType=digital&lat=40.78&lg=english&lon=-73.97",
-    "https://forecast.weather.gov/MapClick.php?lat=40.7288&lon=-74"
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
+    "https://www.accuweather.com/en/us/central-park/10028/hourly-weather-forecast/2627448"
    ],
-   "expires": 1796153010,
-   "p": 0.38,
-   "conf": 0.5
+   "expires": 1796156589,
+   "p": 0.2,
+   "conf": 0.4
+  },
+  {
+   "id": "K:KXHIGHNY-26DEC01-B48.5",
+   "why": "Base rate: the bucket holding the forecast mean gets about 38-42% with a 2 F error. Specific evidence: NWS forecasts a high near 47 and AccuWeather 48, which centers on this bucket but puts real weight on 46-47. At 61-62% the market looks too concentrated, so I keep the No position, shaded toward the price.",
+   "src": [
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
+    "https://tgftp.nws.noaa.gov/weather/current/KNYC.html"
+   ],
+   "expires": 1796156589,
+   "p": 0.47,
+   "conf": 0.4
   },
   {
    "id": "K:KXHIGHNY-26DEC01-B50.5",
-   "why": "Base rate: the bucket holding the forecast mean gets about 35% with a 2-2.5 F error. Specific evidence: NWS's 2:04 am EST Dec 1 point forecast for Central Park says 'high near 51' and the hourly grid peaks at 50 F, so 50-51 is now the modal bucket; blending toward the market (mean about 48.7) still leaves about 0.33-0.35 against a 0.17 ask.",
+   "why": "Base rate: a bucket 2-3 F above a mean of about 48 holds about 20%. Specific evidence: NWS (47) and AccuWeather (48) both fall short of 50, while the OKX discussion's 'few degrees above normal' leaves some upside. I am roughly at the market (0.25/0.29), so this is not a trade.",
    "src": [
-    "https://forecast.weather.gov/MapClick.php?&FcstType=digital&lat=40.78&lg=english&lon=-73.97",
-    "https://forecast.weather.gov/zipcity.php?inputstring=10023"
+    "https://tgftp.nws.noaa.gov/data/raw/fx/fxus61.kokx.afd.okx.txt",
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97"
    ],
-   "expires": 1796153010,
-   "p": 0.35,
-   "conf": 0.5
+   "expires": 1796156589,
+   "p": 0.22,
+   "conf": 0.4
   },
   {
    "id": "K:KXHIGHNY-26DEC01-T51",
-   "why": "Base rate: with a mean near 50 and a 2.3 F error, 52 F or more holds about 15-25%. Specific evidence: the latest NWS forecast high is 51 F (up 4 F from the prior issuance) under a sunny, dry northwest flow; I shade down for Central Park's tendency to read cool and for the market's 2% price, but 2% is too low given the official forecast is one degree below the threshold.",
+   "why": "Base rate: 52 F or more is about 2 standard deviations above a mean near 48, which gives roughly 3-6%. Specific evidence: point forecasts of 47-48 under clear skies and NW winds give little warm upside. This cuts sharply my earlier 0.14, which assumed a mean of 50.",
    "src": [
-    "https://forecast.weather.gov/MapClick.php?lat=40.7288&lon=-74"
+    "https://forecast.weather.gov/MapClick.php?lat=40.78&lon=-73.97",
+    "https://www.accuweather.com/en/us/central-park/10028/hourly-weather-forecast/2627448"
    ],
-   "expires": 1796153010,
-   "p": 0.14,
+   "expires": 1796156589,
+   "p": 0.04,
    "conf": 0.35
-  },
-  {
-   "id": "K:KXHIGHNY-26DEC01-B46.5",
-   "why": "Base rate: a bucket 3-4 F below the forecast mean holds about 8-13% with a 2-2.5 F error. Specific evidence: the 9:19 pm forecast of 'near 47' that justified my earlier 0.24 has been replaced by 'near 51' at 2:04 am EST, with the hourly grid at 48-50 from noon to 4 pm, so 46-47 is now a tail outcome; I am dropping my estimate below the 0.12 ask.",
-   "src": [
-    "https://forecast.weather.gov/MapClick.php?&FcstType=digital&lat=40.78&lg=english&lon=-73.97"
-   ],
-   "expires": 1796153010,
-   "p": 0.1,
-   "conf": 0.4
   }
  ],
- "note": "NYC Dec 1 rests on the NWS 2:04 am EST update (high 47 -> 51, hourly peak 50), issued after the sheet snapshot; check that the live prices have not already moved. The Central Park obs-history page and the NWS API were blocked, and I could not get a fresh Midway point forecast (the LOT 2:47 pm Nov 30"
+ "note": "Could not open the latest NWS OKX point forecast (cached 9:19 pm Nov 30) or NBM/MOS guidance, and the forecast.weather.gov AFD product page was blocked; watch the 4 am EST NWS update for Central Park. My previous run assumed a mean of about 50, but today's sources point to 47-48. Skipped all other m"
 }
