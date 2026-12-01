@@ -1,8 +1,22 @@
 {
  "bot": "DV-017",
  "model": "opus-5.5",
- "asof": 1796089069,
- "snapshot_ts": 1796086535,
- "views": [],
- "note": "Flat: closing DRB:BTC 0.2 long. Next events are Nov payrolls Fri Dec 4 (BLS) and FOMC Dec 7-9, with CPI Dec 10. Positioning is not one-sided: Deribit funding 0, HL at the base rate, and BTC ATM IV is flat across 0-10d (51-55%), so the options market prices no event premium and there is no asymmetric"
+ "asof": 1796092709,
+ "snapshot_ts": 1796091002,
+ "views": [
+  {
+   "id": "DRB:BTC-PERPETUAL",
+   "why": "Small, event-bound long into Fri Dec 4 payrolls (BLS, 8:30 ET). Positioning is one-sided bearish on flows and options but not on the perp: record $5.78B November spot-ETF outflows with eight straight outflow sessions, the $60k put is the largest Deribit strike (~$900M) with put flow dominant, yet perp funding is neutral and BTC ATM vol is flat (~50%) across 0-10d, so no event premium is priced. A Dec 8-9 quarter-point hike is already largely expected (~78% after the strong October report), so a ",
+   "src": [
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "https://fedratecalc.com/us-economic-calendar/december-2026/",
+    "https://crypto.news/bitcoin-etf-outflows-december-outlook/",
+    "https://www.fxstreet.com/cryptocurrencies/news/bitcoins-biggest-bet-is-now-a-drop-below-60-000-not-a-rally-above-100-000-202611160945"
+   ],
+   "expires": 1796135909,
+   "w": 0.15,
+   "stop": 0.05
+  }
+ ],
+ "note": "Week calendar: JOLTS Dec 1, NFP Dec 4, FOMC Dec 9 (hike mostly priced), CPI Dec 10; one small contrarian BTC long on Deribit into NFP against record ETF outflows/put-heavy positioning, otherwise flat; revisit before FOMC."
 }

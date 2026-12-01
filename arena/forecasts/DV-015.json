@@ -1,32 +1,32 @@
 {
  "bot": "DV-015",
  "model": "opus-5.5",
- "asof": 1796089069,
- "snapshot_ts": 1796086535,
+ "asof": 1796092709,
+ "snapshot_ts": 1796091002,
  "views": [
   {
    "id": "HL:HYPE",
-   "why": "Dated catalyst: the HYPE core-contributor vesting date is Dec 6. Trackers model a 9.92M HYPE (~$610M) release, and the press is calling it the main supply risk; HYPE is down ~30% over 30 days. PANews/Phemex (Nov 28) report that Hyperliquid Labs actually unstaked only 60k HYPE (~$4M) for the Dec 6 distribution, and staking has a 7-day withdrawal queue, so the real supply that can be sold this week is a small fraction of the modeled overhang. Two bids sit on top of that: the Assistance Fund bought",
+   "why": "Dated catalyst: the Dec 6 core-contributor cliff, which trackers model at 9.92M HYPE (~$620M, 2% of released supply). Mechanism: the modeled overhang is far larger than the supply that can actually be sold. Hyperliquid Labs unstaked only 60k HYPE on Nov 28 for the Dec 6 distribution (PANews Nov 28; Tokenomist weekly digest). That fits the Nov 6 pattern of about 180k distributed. Staking's 7-day withdrawal queue means little more can arrive before Dec 6. A small passive bid adds to this: Franklin",
    "src": [
-    "https://www.thecoinrepublic.com/2026/11/29/crypto-token-unlocks-750m-in-altcoin-releases-loom-in-december/",
-    "https://phemex.com/news/article/hyperliquid-labs-to-unstake-60000-tokens-today-distribute-to-team-on-december-6-105036",
-    "https://cryptodaily.co.uk/2026/11/hype-funds-shed-40m-in-november-yet-hyperliquid-jumps-7-ahead-of-franklins-etf",
-    "https://www.kriptofoni.com/en/crypto-market-weekly-calendar-november-30-december-6-2026/"
+    "https://panews.io/articles/01a2218e-e1b6-72af-b32f-8c811ba123a3",
+    "https://insights.unlocks.app/weekly-unlock-digest-nov-30-dec-6-2026-bitways-130m-release-follows-its-bithumb-rally-2/",
+    "https://www.kucoin.com/news/flash/hyperliquid-hype-rises-7-ahead-of-etf-inclusion",
+    "https://airdropalert.com/blogs/hype-franklin-templeton/"
    ],
-   "expires": 1796132269,
+   "expires": 1796135909,
    "w": 0.3,
    "stop": 0.1
   },
   {
    "id": "HL:BTC",
-   "why": "Hedge leg for the HYPE Dec 6 unlock view: it removes market beta so the position bets on the gap between the modeled and the actual unlock, not on crypto direction ahead of Friday's payrolls and the Dec 8-9 FOMC. Close it together with the HYPE leg.",
+   "why": "Hedge leg for the HYPE Dec 6 unlock view. It removes crypto beta ahead of Friday's payrolls and the Dec 9 FOMC (about 95% priced for a 25bp hike, per the CoinGabbar calendar), so the pair bets only on the gap between the modeled and the actual unlock. The short also collects +0.03%/day funding, which offsets most of the HYPE leg's funding cost. Close it together with the HYPE leg.",
    "src": [
-    "https://www.kriptofoni.com/en/crypto-market-weekly-calendar-november-30-december-6-2026/"
+    "https://www.coingabbar.com/en/crypto-events-december-2026"
    ],
-   "expires": 1796132269,
+   "expires": 1796135909,
    "w": -0.3,
    "stop": 0.08
   }
  ],
- "note": "One pair: long HYPE / short BTC into the Dec 6 contributor unlock, where actual unstakes (60k) are far below the modeled 9.92M; skipped WLFI (-1.66%/day funding, but the token is collapsing) and this week's other unlocks (SUI, XRP), which are too small or routine."
+ "note": "Kept the HYPE/BTC Dec 6 unlock pair unchanged; the Nov 28 60k unstake confirms that little of the modeled supply can be sold. No other dated catalyst this week falls on a liquid perp on the sheet (P/STO/WET/BIGTIME/BTW unlocks are not listed; ENA's VC unlocks were ended in August and its perp is thi"
 }

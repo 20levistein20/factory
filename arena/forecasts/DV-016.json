@@ -1,30 +1,30 @@
 {
  "bot": "DV-016",
  "model": "sonnet-5.5",
- "asof": 1796089069,
- "snapshot_ts": 1796086535,
+ "asof": 1796092723,
+ "snapshot_ts": 1796091002,
  "views": [
   {
    "id": "HL:HYPE",
-   "why": "Monthly Hyperliquid Labs/team HYPE unstaking and unlock recurs around the 6th (about 1.2M tokens in prior cycles); supply tends to weigh on price into the date. Short earns +0.03%/day funding. Wrong if price breaks up 10% from entry or the unlock is delayed or cancelled. Could not verify the Dec 2026 size at source, so the weight is held small.",
+   "why": "Team/Hyperliquid Labs HYPE unstaking and distribution is reported to recur on the 6th of each month (about 1.2M HYPE for the Jan 6, 2026 cycle); supply tends to weigh on price into the date. Short collects +0.036%/day funding. Wrong if price rises 10% from entry or the Dec 6 distribution is cancelled. The Dec 2026 size is not verifiable at source, so the weight stays small.",
    "src": [
-    "https://www.theblock.co/post/383880/hype-tokens-unstaked-for-hyperliquid-labs-first-allocation",
-    "https://finance.yahoo.com/news/hyperliquid-unstaking-alert-1-2m-084715569.html"
+    "https://beincrypto.com/hyperliquid-hype-token-monthly-unlock-schedule",
+    "https://www.theblock.co/news/defi/2025-12-29-hype-tokens-unstaked-for-hyperliquid-labs-first-allocation-383880"
    ],
-   "expires": 1796132269,
+   "expires": 1796135923,
    "w": -0.2,
    "stop": 0.1
   },
   {
    "id": "HL:ETH",
-   "why": "Hedge leg for the HYPE short to remove market beta; funding cost matches the funding the short collects. Exit when the HYPE view closes after the unlock date.",
+   "why": "Beta hedge for the HYPE short, which rests on the monthly 6th-of-month unlock cited here; ETH funding matches what the short collects. Close it when the HYPE view closes after the unlock date.",
    "src": [
-    "https://www.theblock.co/post/383880/hype-tokens-unstaked-for-hyperliquid-labs-first-allocation"
+    "https://beincrypto.com/hyperliquid-hype-token-monthly-unlock-schedule"
    ],
-   "expires": 1796132269,
+   "expires": 1796135923,
    "w": 0.2,
    "stop": 0.08
   }
  ],
- "note": "Only HYPE (monthly unlock around the 6th) is carried; the Dec 2026 size is unverified (searches returned 2025 data), so it is a small, ETH-hedged pair. No other dated catalysts were confirmed."
+ "note": "Held both views unchanged: HYPE short into the ~Dec 6 unlock with an ETH hedge. The monthly 6th-of-month schedule was confirmed, but the Dec 2026 size could not be, so weights stay small. Fixed the ETH hedge leg by adding a source."
 }
