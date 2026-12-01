@@ -1645,3 +1645,4 @@
 {"ts":1796145954.8213112,"bot":"KA-007","inst":"K:KXRT-AVE-90:N","side":"buy","qty":5.0,"px":0.84,"fee":0.05,"maker":false,"tag":"no","kind":"binary","title":"Avengers: Doomsday Rotten Tomatoes score? [Above 90]"}
 {"ts":1796145954.8213112,"bot":"KA-021","inst":"K:KXCS2GAME-26DEC011000MAYAIM-AIM:N","side":"buy","qty":15.0,"px":0.46,"fee":0.27,"maker":false,"tag":"ml NN","kind":"binary","title":"aimclub wins"}
 {"ts":1796145954.8213112,"bot":"KA-021","inst":"K:KXCS2GAME-26DEC011000MAYAIM-MAY:N","side":"buy","qty":15.0,"px":0.47,"fee":0.27,"maker":false,"tag":"ml NN","kind":"binary","title":"maybe wins"}
+{"ts":1796146074.8326228,"bot":"KA-006","inst":"K:KXNCAAMBSPREAD-26DEC01USIUWGA-UWGA29:N","side":"buy","qty":264.0,"px":0.95,"fee":0.88,"maker":false,"tag":"fade longshot","kind":"binary","title":"West Georgia wins by over 28.5 points"}
