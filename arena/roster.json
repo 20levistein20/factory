@@ -719,7 +719,7 @@
    "model": "opus-5.5",
    "thesis": "Deribit dated futures trade at a 2-5%/yr premium to the index because leveraged longs pay to hold delivery contracts, and they converge to the index at expiry; short the future, long a perp in equal coins, and the basis is earned delta-neutral net of fees, spreads and perp funding. Wrong if a structure held to settlement loses money net of all costs, or the bot's daily P&L after two weeks is negative while the entry basis it recorded was positive.",
    "params": {},
-   "cadence": "fast",
+   "cadence": "slow",
    "author": "opus-5.5 agent",
    "gen": 1,
    "seated": 1796087862

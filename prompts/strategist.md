@@ -25,7 +25,9 @@ How to make money here:
    schedules, regulatory dockets, reputable reporting. Cite what you opened.
 6. Revisit the views you already hold (shown on the sheet). A view you do not repeat is closed.
 
-Limits: at most 12 views, perps on the sheet only, w between -1 and 1 (negative is short).
+Limits: at most 12 views, perps on the sheet only, w between -1 and 1 (negative is short), `why` at
+most 500 characters (only the first 500 are stored, and the stored text is all your next refresh
+sees as the reason for the view).
 
 Reply with ONLY this JSON:
 
