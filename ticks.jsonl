@@ -607,3 +607,4 @@
 {"ts":1796159904,"n":45,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":2,"bots":49,"errs":0,"ms":1500,"f":1}
 {"ts":1796160024,"n":45,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":2,"bots":49,"errs":0,"ms":1558,"f":1}
 {"ts":1796160145,"n":46,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":12,"bots":49,"errs":0,"ms":11273}
+{"ts":1796160264,"n":46,"ok":{"kalshi":true,"polymarket":true,"derivs":true},"fills":6,"bots":49,"errs":0,"ms":1593,"f":1}
