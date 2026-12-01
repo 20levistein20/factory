@@ -1803,3 +1803,4 @@
 {"ts":1796157488.5821323,"bot":"KA-010","inst":"K:KXCLAUDE-CLAUDE6-26DEC31:N","side":"buy","qty":5.0,"px":0.81,"fee":0.0,"maker":true,"tag":"mk bidN","kind":"binary","title":"Will Anthropic release Claude 6+ (any family) before Dec 31, 2026?"}
 {"ts":1796157488.5821323,"bot":"PO-011","inst":"P:7468897:Y","side":"sell","qty":10.0,"px":0.64,"fee":0.02304,"maker":false,"tag":"stop","kind":"binary","title":"Will Bitcoin reach $62,000 November 30-December 6?"}
 {"ts":1796157488.5821323,"bot":"DV-008","inst":"HL:TRUMP","side":"sell","qty":3494.182186,"px":0.8532,"fee":1.34156,"maker":false,"tag":"normalised","kind":"perp","title":"TRUMP perp (Hyperliquid)"}
+{"ts":1796157848.4755926,"bot":"KA-003","inst":"K:KXEPLSPREAD-26DEC01COVIPS-COV3:N","side":"sell","qty":5.0,"px":0.86,"fee":0.05,"maker":false,"tag":"crack","kind":"binary","title":"Coventry wins by more than 2.5 goals?"}
