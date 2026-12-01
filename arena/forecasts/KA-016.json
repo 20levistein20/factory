@@ -1,19 +1,8 @@
 {
  "bot": "KA-016",
  "model": "sonnet-5.5",
- "asof": 1796131461,
- "snapshot_ts": 1796131035,
- "forecasts": [
-  {
-   "id": "K:KXVANHOLLENVOTES-27JAN03-AL16",
-   "why": "Base rate: incumbent caucus leaders usually win secret ballots comfortably; Newsweek's tally (updated Nov 30) shows only about 5-7 senators publicly backing Van Hollen, 16 backing Schumer and 19 uncommitted, so reaching 16 first-ballot votes needs most of the uncommitted bloc, though secret ballots can hide defections and the market at 0.56/0.65 looks somewhat rich.",
-   "src": [
-    "https://newsweek.com/full-list-senators-back-chris-van-hollen-chuck-schumer-12728769"
-   ],
-   "expires": 1796174661,
-   "p": 0.4,
-   "conf": 0.35
-  }
- ],
- "note": "Only the held Van Hollen AL16 position is updated; the Dec 12 shutdown market (NerdWallet Nov 30 says another stopgap is the most likely outcome) is priced near my view so I skipped it; Newsweek tally has internal inconsistencies and I did not open other outlets."
+ "asof": 1796160101,
+ "snapshot_ts": 1796158328,
+ "forecasts": [],
+ "note": "No edge found. Shutdown (Dec 12): NerdWallet Nov 30 update says funding lapses after Dec 11 and another stopgap is the most likely outcome, but Senate Democrats are threatening to withhold votes over Iran war funding, so the 0.24 price looks roughly fair. Huang Fifth Amendment: I found no date or st"
 }

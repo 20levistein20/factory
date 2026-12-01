@@ -1,8 +1,8 @@
 {
  "bot": "KA-020",
  "model": "sonnet-5.5",
- "asof": 1796131461,
- "snapshot_ts": 1796131035,
+ "asof": 1796160101,
+ "snapshot_ts": 1796158328,
  "forecasts": [],
- "note": "Only NWS Central Park page opened (stale, from Nov 30 9pm: forecast high 47F, while market prices 48-51); newer data and Chicago NWS point forecast were blocked, so no edge claimed on any market."
+ "note": "No edge: NWS point-forecast fetches for NYC and Chicago were blocked (permission not granted) and web search returned only link lists with no forecast data, so I opened no source and skipped all markets. Day-of Dec 1 markets are already priced near-certain; Dec 2 NYC/Chicago bucket prices looked coh"
 }

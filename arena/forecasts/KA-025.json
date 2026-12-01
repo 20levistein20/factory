@@ -1,0 +1,8 @@
+{
+ "bot": "KA-025",
+ "model": "sonnet-5.5",
+ "asof": 1796160101,
+ "snapshot_ts": 1796158328,
+ "forecasts": [],
+ "note": "No edge claimed: NWS point-forecast pages (forecast.weather.gov for Central Park and Midway) were blocked by a permission timeout and web search returned no usable forecast text, so I opened no source to cite. Dec 1 markets are already near-settled in price and Dec 2 NYC/Chicago buckets could not be"
+}
